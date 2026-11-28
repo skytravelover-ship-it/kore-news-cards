@@ -1,22 +1,23 @@
-// 2026-11-27 한국 뉴스 (언어별 1건, 하루 한도 1개). 출처: 연합뉴스
-//  - 261127-gangneung (TR): 11/27 08:58 '강릉시 "12월엔 겨울 바다로"…도깨비촬영지·정동진역 추천' (AKR20261127026100062)
-//    '2026∼2027 강릉 방문의 해' 12월 추천 여행지 = 도깨비 촬영지(주문진 방파제) + 정동진역. 주제: 겨울 바다.
-//    추천 순서: 도깨비 촬영지 → 사근진 해중공원 전망대 → 안목커피거리 → 정동진역.
-//    12/23 제6회 강릉크리스마스겨울축제(월화거리·안목해변 등), 12/31 1/1 주문진·경포·정동진 2027년 해맞이 행사.
-//    '서울 강릉 KTX 약 2시간'은 기사 밖 일반 정보. 철도 준법투쟁(11/26 )은 어제 게시물과 같은 연합 기사 기준.
-//  - 261127-tempdrop (ES): 11/27 08:51 '오늘 낮 최고 21도 포근…중부 약한 비·저녁부터 서쪽 미세먼지' (AKR20261127026000530)
-//    + 11/27 09:00 '[내일날씨] 다시 추워지는 주말…충청·호남·제주 비나 눈' (AKR20261127004300004). 원 데이터는 기상청 예보.
-//    27일 낮 15 21도(08시 서울 10.6, 부산 12.7). 28일 최저 0 9·최고 7 13, 수도권 아침 5 8도 하락·강풍, 서울 4 8.
-//    29일 최저 -6 4·최고 6 13. 원인: 기압골 전면 남서풍 → 후면 북서풍 + 대륙고기압 확장.
-//    28일 충청·호남·제주 비/눈, 적설 전북 동부·전남광주 북동부 1 3cm, 제주 높은 산지(1천m 이상) 1 5cm.
-//    미세먼지: 수도권·충남 27일 저녁부터 '나쁨', 대전·세종·충북·광주·전북 늦은 밤부터.
-// 사진: Wikimedia Commons(최광모, 2015년 정동진역, CC0) / Unsplash(rawkkim, 겨울 밤 거리, 자료 사진).
-// 인사이트(11/27): 새 변경 없음. 11/25에 넣은 '릴스 3번째 줄 = 보는 사람이 바로 쓸 정보'를 유지(바뀐 뒤 표본 TR 2개·ES 2개, 도달만 있고 반응 0이라 판단 불가).
+// 2026-11-29 한국 뉴스 (언어별 1건, 하루 한도 1개). 출처: 연합뉴스
+//  - 261129-tmoney (TR): 11/29 08:15 '신세계免, 외국인 전용 티머니 교통카드 출시…쇼핑혜택 제공' (AKR20261129011600030)
+//    11/23부터 인천공항 제1·2터미널역 공항철도 탑승 게이트 앞 티머니 자판기 3대에서 판매. 29일 발표. 면세업계 최초.
+//    1만원 사전 충전, 별도 충전 없이 구매 즉시 대중교통 이용. 카드 5천원 + 충전금 1만원 = 1만5천원. 향후 서울역 확대.
+//    구매 고객: 골드 멤버십, 쇼핑지원금, 구매 금액별 사은품.
+//    '티머니는 지하철·버스에서 쓰고 역·편의점에서 충전'은 기사 밖 일반 정보.
+//  - 261129-leegol (ES): 11/29 06:54 '이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리' (AKR20261129007100007)
+//    라리가 14R 엘체 원정(마르티네스 발레로), 한국시간 29일 새벽 = 스페인 28일(토) 저녁.
+//    전5 그리말도 PK, 전7 이강인(압박 후 공 탈취, 왼발), 전26 마르팀 네투(엘체), 전41 알바레스(시메오네 크로스→바에나), 후3 부바 상가레(굴절).
+//    이강인 25세, 알바레스와 4-4-2 투톱 선발, 후반 25분 로드리고 멘도사와 교체(70분). 리그 14경기 전부 출전(11선발) 3골 1도움.
+//    득점은 6R 오사수나전(4-0) 이후 73일 만(리그 8경기, 공식전 11경기 만). 날짜(9/17)는 한국시간 기준이라 원고에 쓰지 않음.
+//    아틀레티코 2연승, 승점 34(11승1무2패) 2위. 바르셀로나 36(12승1패) 선두. 엘체 승점 11(2승5무7패) 19위 강등권.
+//    다음 경기: 바르셀로나 원정(한국시간 12/3, 현지 날짜 불확실해 날짜는 쓰지 않음).
+// 사진: Wikimedia Commons(Kanchi1979, 2007년 인천공항역 개찰구, CC BY 2.5) / Wikimedia Commons(Raquel López Cuartero, 2007년 엘체 마르티네스 발레로 경기장, CC BY 3.0, 자료 사진).
+// 인사이트(11/29): 새 변경 없음. TR 1위 GEZİ·ES 1위 CLIMA 모두 묶음당 1개라 표본 부족. 11/25의 '릴스 3번째 줄 = 바로 쓸 정보' 유지.
 window.NEWS = {
   tr: {
     brand: "KORE'DE BUGÜN",
     handle: "korede.bugun",
-    date: "27 KASIM 2026",
+    date: "29 KASIM 2026",
     srcLabel: "Kaynak",
     swipe: "KAYDIR",
     wordLabel: "GÜNÜN KORECESİ",
@@ -26,42 +27,42 @@ window.NEWS = {
     digestTap: "Dokun, oku",
     posts: [
       {
-        id: "261127-gangneung",
-        hook: "'Goblin' dizisinin çekildiği sahil <em>Aralık</em> ayının rotası seçildi",
+        id: "261129-tmoney",
+        hook: "Incheon Havalimanı'nda turistlere özel <em>hazır yüklü</em> ulaşım kartı",
         reel: [
-          "Gangneung şehri Aralık için iki yer önerdi: Jumunjin dalgakıranı ve deniz kenarındaki Jeongdongjin İstasyonu.",
-          "<b>23 Aralık</b>'ta Noel kış festivali, <b>31 Aralık</b>'ta yeni yılın ilk gün doğumu etkinliği var.",
-          "Önerilen sıra: dalgakıran, Anmok kahve sokağı, Jeongdongjin. Kışın deniz kenarı soğuk olur, kalın giyin.",
+          "Kart, Incheon Havalimanı'nın iki terminalindeki havalimanı treni girişinde <b>3 otomatta</b> satılıyor.",
+          "Fiyatı <b>15.000 won</b>: 5.000 won kart ücreti, 10.000 won hazır bakiye.",
+          "Yükleme yapmadan hemen kullanılıyor. Bakiye bitince metro istasyonlarında ve marketlerde yeniden yüklenir.",
         ],
         cat: "GEZİ",
-        photo: "jeongdongjin.jpg",
+        photo: "arexgate.jpg",
         pos: "center center",
         source: "Yonhap Haber Ajansı",
-        credit: "Foto: Choi Kwang-mo / Wikimedia Commons, CC0 · arşiv, Jeongdongjin İstasyonu",
-        headline: "'Goblin' sahili ve deniz kenarındaki istasyon: Gangneung'un <em>Aralık</em> rotası",
-        sub: "Kore'nin doğu kıyısındaki Gangneung, Aralık ayı için 'Goblin' dizisinin çekildiği Jumunjin dalgakıranını ve Jeongdongjin İstasyonu'nu önerdi. Yıl sonunda iki etkinlik var.",
-        short: "Gangneung'un Aralık gezi rotası",
+        credit: "Foto: Kanchi1979 / Wikimedia Commons, CC BY 2.5 · arşiv, Incheon Havalimanı tren istasyonu",
+        headline: "Incheon Havalimanı'nda turistlere özel ulaşım kartı: <em>10.000 won</em> yüklü geliyor",
+        sub: "Shinsegae Duty Free, yabancı ziyaretçiler için hazır bakiyeli bir T-money kartı çıkardı. Kart, Incheon Havalimanı'ndaki havalimanı treni istasyonlarında otomatlardan alınıyor.",
+        short: "Turistlere hazır yüklü ulaşım kartı",
         slides: [
           {
             label: "NE OLDU?",
             items: [
-              "Gangneung Belediyesi, '2026-2027 Gangneung'u Ziyaret Yılı' kapsamında <b>Aralık</b> ayının önerilen gezi noktalarını açıkladı: 'Goblin' dizisinin çekim yeri ve Jeongdongjin İstasyonu. Tema kış denizi.",
-              "Çekim yeri, Jumunjin'deki dalgakıran. Dizi yayınlandıktan sonra Koreli ve yabancı ziyaretçiler buraya gelmeye devam ediyor. Çoğu, dizideki sahneyi canlandırıp fotoğraf çekiyor.",
-              "Jeongdongjin İstasyonu'nda raylar denizin hemen yanından geçiyor. Burası Kore'de gün doğumunu izlemek için en bilinen yerlerden biri. Bu yüzden yılbaşı döneminde çok ziyaretçi alıyor.",
+              "Shinsegae Duty Free, yabancı turistlere özel bir T-money ulaşım kartı çıkardı. Satış <b>23 Kasım</b>'da başladı. Şirket bunu 29 Kasım'da duyurdu.",
+              "Kart, Incheon Havalimanı 1. ve 2. Terminal istasyonlarında, havalimanı treni (AREX) turnikelerinin önündeki <b>3 otomatta</b> satılıyor. İleride Seul İstasyonu da eklenecek.",
+              "Şirkete göre bu, Kore'de bir duty free şirketinin yabancılara özel çıkardığı ilk T-money kartı.",
             ],
           },
           {
             label: "GİDECEKSEN",
             items: [
-              "Belediyenin önerdiği sıra: önce dalgakıran, sonra Sageunjin'deki deniz seyir terası ve Anmok kahve sokağı, en son Jeongdongjin İstasyonu.",
-              "Takvim: <b>23 Aralık</b>'ta Wolhwa Sokağı ve Anmok Sahili'nde 6. Gangneung Noel Kış Festivali var. <b>31 Aralık</b>'tan 1 Ocak'a kadar Jumunjin, Gyeongpo ve Jeongdongjin'de 2027'nin ilk gün doğumu etkinliği düzenlenecek.",
-              "Seul'den Gangneung'a KTX hızlı treniyle yaklaşık <b>2 saatte</b> gidiliyor. 26 Kasım'da başlayan demiryolu eylemi nedeniyle binmeden önce sefer durumuna bak. Kışın deniz kenarı soğuk olur, kalın giyin.",
+              "Fiyat <b>15.000 won</b>. Bunun 5.000 wonu kart ücreti, 10.000 wonu içine yüklenmiş bakiye. Yani ayrıca yükleme yapmadan, alır almaz toplu taşımada kullanabilirsin.",
+              "Kartı alanlara Shinsegae Duty Free'de Gold üyelik, alışveriş desteği ve harcama tutarına göre hediye veriliyor. Şirketin amacı, kart alan turisti mağazaya da çekmek.",
+              "T-money, Kore'de metro ve otobüste kullanılan ulaşım kartı. Bakiye bitince metro istasyonlarında ve marketlerde yeniden yüklenir. Alırken hesabını yap: ödediğin 15.000 wonun <b>10.000 wonu</b> yolculukta kullanılır.",
             ],
           },
         ],
-        reelWhy: "Seul'den Gangneung'a KTX hızlı treniyle yaklaşık 2 saatte gidiliyor. Demiryolu eylemi nedeniyle binmeden önce sefer durumuna bak. Kışın deniz kenarı soğuk olur, kalın giyin.",
-        word: { ko: "겨울 바다", rom: "gyeoul bada", mean: "kış denizi", exKo: "겨울 바다를 보러 강릉에 가요.", exTr: "Kış denizini görmeye Gangneung'a gidiyorum." },
-        question: "Kore'de bir dizi mekânına gitsen, ilk hangisini seçerdin?",
+        reelWhy: "T-money, Kore'de metro ve otobüste kullanılan ulaşım kartı. Bakiye bitince metro istasyonlarında ve marketlerde yeniden yüklenir.",
+        word: { ko: "교통카드", rom: "gyotong kadeu", mean: "ulaşım kartı", exKo: "교통카드는 어디에서 사요?", exTr: "Ulaşım kartı nereden alınır?" },
+        question: "Yeni bir ülkeye inince ilk işin ne olur: SIM kart mı, ulaşım kartı mı?",
       },
     ],
   },
@@ -69,7 +70,7 @@ window.NEWS = {
   es: {
     brand: "HOY EN COREA",
     handle: "hoy.encorea",
-    date: "27 NOV 2026",
+    date: "29 NOV 2026",
     srcLabel: "Fuente",
     swipe: "DESLIZA",
     wordLabel: "PALABRA DEL DÍA",
@@ -79,42 +80,42 @@ window.NEWS = {
     digestTap: "Toca para leer",
     posts: [
       {
-        id: "261127-tempdrop",
-        hook: "Corea pasa de <em>21 °C</em> a -6 °C en dos días",
+        id: "261129-leegol",
+        hook: "Lee Kang-in vuelve a marcar tras <em>73 días</em>",
         reel: [
-          "Para el viernes 27 se pronosticaron máximas de hasta <b>21 °C</b>, más de lo habitual.",
-          "El sábado 28 las máximas bajan a 7-13 °C. En Seúl se esperan entre <b>4 y 8 °C</b>.",
-          "El domingo 29 las mínimas irán de <b>-6</b> a 4 °C. Si viajas a Corea, lleva abrigo.",
+          "El surcoreano anotó en el <b>minuto 7</b> del Elche 2-3 Atlético de Madrid.",
+          "Es su <b>tercer gol</b> de la temporada. Ha jugado los 14 partidos de liga.",
+          "El Atlético es segundo con <b>34 puntos</b>, a dos del Barcelona, su próximo rival.",
         ],
-        cat: "CLIMA",
-        photo: "street.jpg",
+        cat: "FÚTBOL",
+        photo: "elchestadium.jpg",
         pos: "center center",
         source: "Agencia Yonhap",
-        credit: "Foto: rawkkim / Unsplash · imagen ilustrativa",
-        headline: "Corea pasa de <em>21 °C</em> a -6 °C en dos días",
-        sub: "Tras un viernes templado, con máximas previstas de hasta 21 °C, el aire frío del noroeste hará caer las temperaturas el fin de semana. Para el domingo se esperan mínimas de hasta -6 °C.",
-        short: "De 21 °C a -6 °C en dos días",
+        credit: "Foto: Raquel López Cuartero / Wikimedia Commons, CC BY 3.0 · imagen de archivo, estadio Martínez Valero (Elche)",
+        headline: "Lee Kang-in vuelve a marcar tras <em>73 días</em> y el Atlético gana en Elche",
+        sub: "El surcoreano firmó su tercer gol de la temporada en la victoria por 3-2 del Atlético de Madrid en Elche. El equipo queda segundo, a dos puntos del Barcelona.",
+        short: "Lee Kang-in marca tras 73 días",
         slides: [
           {
             label: "¿QUÉ PASÓ?",
             items: [
-              "Para el viernes 27 de noviembre, la agencia meteorológica de Corea pronosticó máximas de 15 a <b>21 °C</b>, por encima de lo habitual en estas fechas. A las 8 de la mañana Seúl ya tenía 10,6 °C y Busan 12,7 °C.",
-              "El sábado 28 las mínimas serán de 0 a 9 °C y las máximas de 7 a 13 °C. En Seúl y alrededores la mañana será entre 5 y 8 grados más fría que la del viernes, con viento fuerte. Para Seúl se esperan entre <b>4 y 8 °C</b>.",
-              "El domingo 29 baja todavía más: mínimas de <b>-6</b> a 4 °C y máximas de 6 a 13 °C en todo el país.",
+              "El Atlético de Madrid ganó <b>3-2</b> al Elche en el estadio Martínez Valero, en la jornada 14 de LaLiga. El partido se jugó el sábado 28 en España, ya madrugada del domingo en Corea.",
+              "Alejandro Grimaldo abrió el marcador de penalti en el minuto 5. Dos minutos después, Lee Kang-in robó el balón cerca del área tras la presión del equipo y definió con la zurda.",
+              "Lee, de 25 años, fue titular en punta junto a Julián Álvarez y jugó <b>70 minutos</b>. Álvarez marcó el tercero antes del descanso. El Elche recortó dos veces, pero no llegó al empate.",
             ],
           },
           {
             label: "¿POR QUÉ IMPORTA?",
             items: [
-              "La causa es una vaguada que cruza por el norte de la península. Por delante empuja viento templado del suroeste. Por detrás entra viento frío y seco del noroeste, reforzado por el anticiclón continental.",
-              "El sábado se espera lluvia o nieve en el centro y el suroeste del país y en Jeju. Podrían acumularse de <b>1 a 3 cm</b> de nieve en el este de Jeonbuk y de 1 a 5 cm en las zonas altas de Jeju, por encima de los 1.000 metros.",
-              "Con el viento del noroeste también llega polvo fino: para la noche del viernes se preveía un nivel 'malo' en Seúl y alrededores. Si estás de viaje, vístete por capas, lleva abrigo y revisa la calidad del aire antes de salir.",
+              "Lee no marcaba desde la jornada 6, ante Osasuna: <b>73 días</b> sin gol. Suma 3 goles y 1 asistencia, y ha jugado los 14 partidos de liga, 11 como titular.",
+              "Con dos victorias seguidas, el Atlético tiene <b>34 puntos</b> y es segundo. El líder, el Barcelona, tiene 36. El Elche es 19.º con 11 puntos, en zona de descenso.",
+              "El próximo partido de liga del Atlético es justamente en el campo del Barcelona. En Corea, por la diferencia horaria, los partidos de Lee se ven de madrugada.",
             ],
           },
         ],
-        reelWhy: "Con el viento del noroeste también llega polvo fino. Si estás de viaje en Corea, vístete por capas, lleva abrigo y revisa la calidad del aire antes de salir.",
-        word: { ko: "겉옷", rom: "geodot", mean: "abrigo, prenda de abrigo", exKo: "겉옷을 꼭 챙기세요.", exTr: "No olvides llevar abrigo." },
-        question: "¿Cuál es el cambio de temperatura más brusco que has vivido?",
+        reelWhy: "El próximo partido de liga del Atlético es en el campo del Barcelona, el líder. En Corea, por la diferencia horaria, los partidos de Lee se ven de madrugada.",
+        word: { ko: "골", rom: "gol", mean: "gol", exKo: "이강인이 골을 넣었어요.", exTr: "Lee Kang-in marcó un gol." },
+        question: "¿Lee Kang-in debe ser titular contra el Barcelona?",
       },
     ],
   },

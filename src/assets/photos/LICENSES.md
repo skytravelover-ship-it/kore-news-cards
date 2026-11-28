@@ -45,3 +45,5 @@
 | babyfeet.jpg | Evan-Amos (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Newborn-Baby-Feet.jpg | Public domain (작가가 퍼블릭 도메인으로 공개, Wikimedia Commons), 폭 1600 축소본. 자료 사진 | 11/26 9월 출생아 12.2% 증가·27개월 연속 (ES) |
 | jeongdongjin.jpg | Choi Kwang-mo (최광모, Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Jeongdongjin_Station_1.jpg | CC0 (Wikimedia Commons), sips -Z 1600 축소. 2015년 정동진역 자료 사진 | 11/27 강릉시 12월 추천 여행지 도깨비 촬영지·정동진역 (TR) |
 | street.jpg (재사용) | rawkkim | https://unsplash.com/photos/9klnaHaMi84 | Unsplash License, 자료 사진 | 11/27 낮 21도에서 주말 -6도로 급강하 (ES) |
+| arexgate.jpg | Kanchi1979 (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:AREX-Incheon-International-Airport-Station-Gates.JPG | CC BY 2.5 (Wikimedia Commons), sips -Z 1600 축소. 2007년 인천공항역 개찰구 자료 사진 | 11/29 신세계면세점 외국인 전용 티머니 카드 (TR) |
+| elchestadium.jpg | Raquel López Cuartero (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Mart%C3%ADnez_Valero_desde_un_fondo.JPG | CC BY 3.0 (Wikimedia Commons), sips -Z 1600 축소. 2007년 엘체 마르티네스 발레로 경기장 자료 사진 | 11/29 이강인 73일 만에 시즌 3호골, 아틀레티코 3-2 엘체 (ES) |
