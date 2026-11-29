@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-28T20:09:12+00:00",
+ "collected_at": "2026-11-29T07:32:29+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -406,8 +406,8 @@
     "media_count": 50
    },
    "account_day": {
-    "reach": 119,
-    "views": 129,
+    "reach": 120,
+    "views": 131,
     "accounts_engaged": 4,
     "total_interactions": 5,
     "profile_views": 0,
@@ -529,8 +529,8 @@
      "like_count": 0,
      "comments_count": 1,
      "metrics": {
-      "reach": 0,
-      "views": 0,
+      "reach": 1,
+      "views": 2,
       "saved": 0,
       "shares": 0,
       "likes": 0,
