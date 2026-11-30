@@ -1,23 +1,19 @@
-// 2026-11-29 한국 뉴스 (언어별 1건, 하루 한도 1개). 출처: 연합뉴스
-//  - 261129-tmoney (TR): 11/29 08:15 '신세계免, 외국인 전용 티머니 교통카드 출시…쇼핑혜택 제공' (AKR20261129011600030)
-//    11/23부터 인천공항 제1·2터미널역 공항철도 탑승 게이트 앞 티머니 자판기 3대에서 판매. 29일 발표. 면세업계 최초.
-//    1만원 사전 충전, 별도 충전 없이 구매 즉시 대중교통 이용. 카드 5천원 + 충전금 1만원 = 1만5천원. 향후 서울역 확대.
-//    구매 고객: 골드 멤버십, 쇼핑지원금, 구매 금액별 사은품.
-//    '티머니는 지하철·버스에서 쓰고 역·편의점에서 충전'은 기사 밖 일반 정보.
-//  - 261129-leegol (ES): 11/29 06:54 '이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리' (AKR20261129007100007)
-//    라리가 14R 엘체 원정(마르티네스 발레로), 한국시간 29일 새벽 = 스페인 28일(토) 저녁.
-//    전5 그리말도 PK, 전7 이강인(압박 후 공 탈취, 왼발), 전26 마르팀 네투(엘체), 전41 알바레스(시메오네 크로스→바에나), 후3 부바 상가레(굴절).
-//    이강인 25세, 알바레스와 4-4-2 투톱 선발, 후반 25분 로드리고 멘도사와 교체(70분). 리그 14경기 전부 출전(11선발) 3골 1도움.
-//    득점은 6R 오사수나전(4-0) 이후 73일 만(리그 8경기, 공식전 11경기 만). 날짜(9/17)는 한국시간 기준이라 원고에 쓰지 않음.
-//    아틀레티코 2연승, 승점 34(11승1무2패) 2위. 바르셀로나 36(12승1패) 선두. 엘체 승점 11(2승5무7패) 19위 강등권.
-//    다음 경기: 바르셀로나 원정(한국시간 12/3, 현지 날짜 불확실해 날짜는 쓰지 않음).
-// 사진: Wikimedia Commons(Kanchi1979, 2007년 인천공항역 개찰구, CC BY 2.5) / Wikimedia Commons(Raquel López Cuartero, 2007년 엘체 마르티네스 발레로 경기장, CC BY 3.0, 자료 사진).
-// 인사이트(11/29): 새 변경 없음. TR 1위 GEZİ·ES 1위 CLIMA 모두 묶음당 1개라 표본 부족. 11/25의 '릴스 3번째 줄 = 바로 쓸 정보' 유지.
+// 2026-11-30 한국 뉴스 (언어별 1건, 하루 한도 1개). 출처: 연합뉴스
+//  - 261130-icerink (TR·ES 같은 뉴스): 11/29 11:15 '서울광장 스케이트장 내달 18일 개장…금·토 자정 넘어까지' (AKR20261127146800004)
+//    서울시 29일 발표. 12/18 개장, 2027/2/9까지 54일. 1회 1천원(스케이트화·헬멧·무릎보호대 대여 포함), 2004년 첫 개장 때와 동일.
+//    금요일(전년보다 +3시간)·토요일(+1시간 30분) 다음 날 00:30까지. 12/24·12/31은 다음 날 01:00까지. 평일 시간은 기사에 없어 쓰지 않음.
+//    덕수궁 방면 개방. 외국인은 네이버 예약 여권 본인인증으로 사전 예약. 회차당 최대 600명.
+//    기상 악화·미세먼지 비상저감조치·초미세먼지 경보 때 운영 중단.
+//    지난 시즌 18만701명(+6.3%), 외국인 4만9천693명(+30.4%).
+//    '서울광장은 시청 앞'은 기사 밖 일반 정보. 원화 환산(리라·달러)은 환율이 불확실해 쓰지 않음.
+//    점수: 놀라움 2(22년째 1천원) + 시사성 1 + 쓸모 2(날짜·가격·예약법) + 현지 연결 0 + 그림 2 = 7.
+// 사진: Wikimedia Commons(LWY, 2007년 서울광장 스케이트장, CC BY 2.0, 자료 사진).
+// 인사이트(11/30): 새 변경 없음. TR GEZİ 2개·ES CLIMA 1개로 묶음당 3개 미만. 11/25의 '릴스 3번째 줄 = 바로 쓸 정보' 유지.
 window.NEWS = {
   tr: {
     brand: "KORE'DE BUGÜN",
     handle: "korede.bugun",
-    date: "29 KASIM 2026",
+    date: "30 KASIM 2026",
     srcLabel: "Kaynak",
     swipe: "KAYDIR",
     wordLabel: "GÜNÜN KORECESİ",
@@ -27,42 +23,42 @@ window.NEWS = {
     digestTap: "Dokun, oku",
     posts: [
       {
-        id: "261129-tmoney",
-        hook: "Incheon Havalimanı'nda turistlere özel <em>hazır yüklü</em> ulaşım kartı",
+        id: "261130-icerink",
+        hook: "Seul'ün göbeğinde buz pateni: <em>1.000 won</em>",
         reel: [
-          "Kart, Incheon Havalimanı'nın iki terminalindeki havalimanı treni girişinde <b>3 otomatta</b> satılıyor.",
-          "Fiyatı <b>15.000 won</b>: 5.000 won kart ücreti, 10.000 won hazır bakiye.",
-          "Yükleme yapmadan hemen kullanılıyor. Bakiye bitince metro istasyonlarında ve marketlerde yeniden yüklenir.",
+          "Seul Meydanı buz pisti <b>18 Aralık</b>'ta açılıyor, 9 Şubat'a kadar sürüyor.",
+          "Giriş <b>1.000 won</b>. Paten, kask ve dizlik dahil. Fiyat 2004'ten beri aynı.",
+          "Cuma ve cumartesi <b>00.30</b>'a kadar açık. Turistler pasaportla Naver'dan önceden yer ayırtabiliyor.",
         ],
         cat: "GEZİ",
-        photo: "arexgate.jpg",
+        photo: "icerink.jpg",
         pos: "center center",
         source: "Yonhap Haber Ajansı",
-        credit: "Foto: Kanchi1979 / Wikimedia Commons, CC BY 2.5 · arşiv, Incheon Havalimanı tren istasyonu",
-        headline: "Incheon Havalimanı'nda turistlere özel ulaşım kartı: <em>10.000 won</em> yüklü geliyor",
-        sub: "Shinsegae Duty Free, yabancı ziyaretçiler için hazır bakiyeli bir T-money kartı çıkardı. Kart, Incheon Havalimanı'ndaki havalimanı treni istasyonlarında otomatlardan alınıyor.",
-        short: "Turistlere hazır yüklü ulaşım kartı",
+        credit: "Foto: LWY / Wikimedia Commons, CC BY 2.0 · arşiv, Seul Meydanı buz pisti (2007)",
+        headline: "Seul Meydanı buz pisti 18 Aralık'ta açılıyor: giriş hâlâ <em>1.000 won</em>",
+        sub: "Seul Belediyesi'nin pisti 9 Şubat'a kadar 54 gün açık kalacak. Ücrete paten, kask ve dizlik kirası dahil. Fiyat, pistin ilk açıldığı 2004'ten beri değişmedi.",
+        short: "Seul'de buz pateni 1.000 won",
         slides: [
           {
             label: "NE OLDU?",
             items: [
-              "Shinsegae Duty Free, yabancı turistlere özel bir T-money ulaşım kartı çıkardı. Satış <b>23 Kasım</b>'da başladı. Şirket bunu 29 Kasım'da duyurdu.",
-              "Kart, Incheon Havalimanı 1. ve 2. Terminal istasyonlarında, havalimanı treni (AREX) turnikelerinin önündeki <b>3 otomatta</b> satılıyor. İleride Seul İstasyonu da eklenecek.",
-              "Şirkete göre bu, Kore'de bir duty free şirketinin yabancılara özel çıkardığı ilk T-money kartı.",
+              "Seul Belediyesi, belediye binasının önündeki Seul Meydanı'nda buz pistinin kurulumuna başladığını <b>29 Kasım</b>'da duyurdu. Pist 18 Aralık'ta açılacak ve 9 Şubat'a kadar <b>54 gün</b> sürecek.",
+              "Bir seans <b>1.000 won</b>. Buna paten, kask ve dizlik kirası dahil. Fiyat, pistin ilk açıldığı 2004 yılındakiyle aynı.",
+              "Geçen sezon pisti <b>180.701</b> kişi kullandı. Bunların 49.693'ü yabancıydı. Yabancı ziyaretçi sayısı bir önceki sezona göre yüzde 30,4 arttı.",
             ],
           },
           {
             label: "GİDECEKSEN",
             items: [
-              "Fiyat <b>15.000 won</b>. Bunun 5.000 wonu kart ücreti, 10.000 wonu içine yüklenmiş bakiye. Yani ayrıca yükleme yapmadan, alır almaz toplu taşımada kullanabilirsin.",
-              "Kartı alanlara Shinsegae Duty Free'de Gold üyelik, alışveriş desteği ve harcama tutarına göre hediye veriliyor. Şirketin amacı, kart alan turisti mağazaya da çekmek.",
-              "T-money, Kore'de metro ve otobüste kullanılan ulaşım kartı. Bakiye bitince metro istasyonlarında ve marketlerde yeniden yüklenir. Alırken hesabını yap: ödediğin 15.000 wonun <b>10.000 wonu</b> yolculukta kullanılır.",
+              "Bu yıl gece saatleri uzadı. Cuma ve cumartesi pist ertesi gün <b>00.30</b>'a kadar açık. 24 Aralık ve 31 Aralık gecelerinde kapanış 01.00.",
+              "Yabancı turistler Naver rezervasyon sayfasında pasaportla kimlik doğrulayıp önceden yer ayırtabiliyor. Her seansa en fazla <b>600 kişi</b> alınıyor.",
+              "Hava kötüleşirse ya da ince toz uyarısı verilirse pist kapanıyor. Gitmeden önce hava durumuna bak. Bu yıl pistin Deoksugung Sarayı tarafı açık bırakılıyor; sarayı görerek kayabilirsin.",
             ],
           },
         ],
-        reelWhy: "T-money, Kore'de metro ve otobüste kullanılan ulaşım kartı. Bakiye bitince metro istasyonlarında ve marketlerde yeniden yüklenir.",
-        word: { ko: "교통카드", rom: "gyotong kadeu", mean: "ulaşım kartı", exKo: "교통카드는 어디에서 사요?", exTr: "Ulaşım kartı nereden alınır?" },
-        question: "Yeni bir ülkeye inince ilk işin ne olur: SIM kart mı, ulaşım kartı mı?",
+        reelWhy: "Geçen sezon pisti 180.701 kişi kullandı; 49.693'ü yabancıydı. Hava kötüleşirse ya da ince toz uyarısı verilirse pist kapanıyor.",
+        word: { ko: "스케이트장", rom: "seukeiteujang", mean: "buz pateni pisti", exKo: "스케이트장은 몇 시까지 해요?", exTr: "Buz pateni pisti saat kaça kadar açık?" },
+        question: "Kışın Seul'e gitsen ilk ne yapardın: buz pateni mi, sıcak sokak yemeği mi?",
       },
     ],
   },
@@ -70,7 +66,7 @@ window.NEWS = {
   es: {
     brand: "HOY EN COREA",
     handle: "hoy.encorea",
-    date: "29 NOV 2026",
+    date: "30 NOV 2026",
     srcLabel: "Fuente",
     swipe: "DESLIZA",
     wordLabel: "PALABRA DEL DÍA",
@@ -80,42 +76,42 @@ window.NEWS = {
     digestTap: "Toca para leer",
     posts: [
       {
-        id: "261129-leegol",
-        hook: "Lee Kang-in vuelve a marcar tras <em>73 días</em>",
+        id: "261130-icerink",
+        hook: "Patinar en el centro de Seúl por <em>1.000 wones</em>",
         reel: [
-          "El surcoreano anotó en el <b>minuto 7</b> del Elche 2-3 Atlético de Madrid.",
-          "Es su <b>tercer gol</b> de la temporada. Ha jugado los 14 partidos de liga.",
-          "El Atlético es segundo con <b>34 puntos</b>, a dos del Barcelona, su próximo rival.",
+          "La pista de hielo de la Plaza de Seúl abre el <b>18 de diciembre</b>.",
+          "La entrada cuesta <b>1.000 wones</b> con patines, casco y rodilleras. El precio no cambia desde 2004.",
+          "Viernes y sábados cierra a las <b>00:30</b>. Los turistas pueden reservar con su pasaporte en Naver.",
         ],
-        cat: "FÚTBOL",
-        photo: "elchestadium.jpg",
+        cat: "TURISMO",
+        photo: "icerink.jpg",
         pos: "center center",
         source: "Agencia Yonhap",
-        credit: "Foto: Raquel López Cuartero / Wikimedia Commons, CC BY 3.0 · imagen de archivo, estadio Martínez Valero (Elche)",
-        headline: "Lee Kang-in vuelve a marcar tras <em>73 días</em> y el Atlético gana en Elche",
-        sub: "El surcoreano firmó su tercer gol de la temporada en la victoria por 3-2 del Atlético de Madrid en Elche. El equipo queda segundo, a dos puntos del Barcelona.",
-        short: "Lee Kang-in marca tras 73 días",
+        credit: "Foto: LWY / Wikimedia Commons, CC BY 2.0 · imagen de archivo, pista de hielo de la Plaza de Seúl (2007)",
+        headline: "Patinar en el centro de Seúl sigue costando <em>1.000 wones</em>",
+        sub: "La pista de hielo de la Plaza de Seúl abre el 18 de diciembre y funcionará 54 días, hasta el 9 de febrero. El precio incluye patines, casco y rodilleras, y es el mismo que en 2004.",
+        short: "Patinar en Seúl por 1.000 wones",
         slides: [
           {
             label: "¿QUÉ PASÓ?",
             items: [
-              "El Atlético de Madrid ganó <b>3-2</b> al Elche en el estadio Martínez Valero, en la jornada 14 de LaLiga. El partido se jugó el sábado 28 en España, ya madrugada del domingo en Corea.",
-              "Alejandro Grimaldo abrió el marcador de penalti en el minuto 5. Dos minutos después, Lee Kang-in robó el balón cerca del área tras la presión del equipo y definió con la zurda.",
-              "Lee, de 25 años, fue titular en punta junto a Julián Álvarez y jugó <b>70 minutos</b>. Álvarez marcó el tercero antes del descanso. El Elche recortó dos veces, pero no llegó al empate.",
+              "El Ayuntamiento de Seúl anunció el <b>29 de noviembre</b> que ya monta la pista de hielo de la Plaza de Seúl, frente a su sede. Abrirá el 18 de diciembre y funcionará <b>54 días</b>, hasta el 9 de febrero.",
+              "Cada sesión cuesta <b>1.000 wones</b>, con el alquiler de patines, casco y rodilleras incluido. Es el mismo precio que cuando la pista abrió por primera vez, en 2004.",
+              "La temporada pasada la usaron <b>180.701</b> personas. De ellas, 49.693 eran extranjeras, un 30,4 % más que la temporada anterior.",
             ],
           },
           {
-            label: "¿POR QUÉ IMPORTA?",
+            label: "SI VAS",
             items: [
-              "Lee no marcaba desde la jornada 6, ante Osasuna: <b>73 días</b> sin gol. Suma 3 goles y 1 asistencia, y ha jugado los 14 partidos de liga, 11 como titular.",
-              "Con dos victorias seguidas, el Atlético tiene <b>34 puntos</b> y es segundo. El líder, el Barcelona, tiene 36. El Elche es 19.º con 11 puntos, en zona de descenso.",
-              "El próximo partido de liga del Atlético es justamente en el campo del Barcelona. En Corea, por la diferencia horaria, los partidos de Lee se ven de madrugada.",
+              "Este año abre hasta más tarde. Los viernes y sábados cierra a las <b>00:30</b> del día siguiente. En Nochebuena y el 31 de diciembre, a la 01:00.",
+              "Los turistas extranjeros pueden reservar con antelación en Naver, verificando su identidad con el pasaporte. Cada sesión admite como máximo <b>600 personas</b>.",
+              "La pista cierra si el tiempo empeora o si hay alerta por polvo fino, así que revisa el pronóstico antes de ir. Este año queda abierta hacia el palacio Deoksugung: patinas con el palacio a la vista.",
             ],
           },
         ],
-        reelWhy: "El próximo partido de liga del Atlético es en el campo del Barcelona, el líder. En Corea, por la diferencia horaria, los partidos de Lee se ven de madrugada.",
-        word: { ko: "골", rom: "gol", mean: "gol", exKo: "이강인이 골을 넣었어요.", exTr: "Lee Kang-in marcó un gol." },
-        question: "¿Lee Kang-in debe ser titular contra el Barcelona?",
+        reelWhy: "La temporada pasada la usaron 180.701 personas; 49.693 eran extranjeras. La pista cierra si el tiempo empeora o si hay alerta por polvo fino.",
+        word: { ko: "스케이트장", rom: "seukeiteujang", mean: "pista de patinaje", exKo: "스케이트장은 몇 시까지 해요?", exTr: "¿Hasta qué hora abre la pista de patinaje?" },
+        question: "Si viajaras a Seúl en invierno, ¿qué harías primero: patinar o probar la comida callejera?",
       },
     ],
   },

@@ -47,3 +47,4 @@
 | street.jpg (재사용) | rawkkim | https://unsplash.com/photos/9klnaHaMi84 | Unsplash License, 자료 사진 | 11/27 낮 21도에서 주말 -6도로 급강하 (ES) |
 | arexgate.jpg | Kanchi1979 (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:AREX-Incheon-International-Airport-Station-Gates.JPG | CC BY 2.5 (Wikimedia Commons), sips -Z 1600 축소. 2007년 인천공항역 개찰구 자료 사진 | 11/29 신세계면세점 외국인 전용 티머니 카드 (TR) |
 | elchestadium.jpg | Raquel López Cuartero (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Mart%C3%ADnez_Valero_desde_un_fondo.JPG | CC BY 3.0 (Wikimedia Commons), sips -Z 1600 축소. 2007년 엘체 마르티네스 발레로 경기장 자료 사진 | 11/29 이강인 73일 만에 시즌 3호골, 아틀레티코 3-2 엘체 (ES) |
+| icerink.jpg | LWY (Flickr, Wikimedia Commons 경유) | https://commons.wikimedia.org/wiki/File:Korea-Seoul-City_Hall_ice_rink-01.jpg | CC BY 2.0 (Wikimedia Commons), sips -Z 1600 축소. 2007년 서울광장 스케이트장 자료 사진 | 11/30 서울광장 스케이트장 12/18 개장·1회 1천원 (TR·ES) |
