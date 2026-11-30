@@ -1016,5 +1016,19 @@
    "ig_reels_video_view_total_time": 301588
   },
   "at": "2026-11-29T18:49:10+00:00"
+ },
+ "es/261129-leegol/reel": {
+  "metrics": {
+   "reach": 105,
+   "views": 118,
+   "saved": 0,
+   "shares": 0,
+   "likes": 1,
+   "comments": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4251,
+   "ig_reels_video_view_total_time": 454891
+  },
+  "at": "2026-11-30T09:19:12+00:00"
  }
 }
