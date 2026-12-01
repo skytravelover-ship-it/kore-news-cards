@@ -1044,5 +1044,19 @@
    "ig_reels_video_view_total_time": 316522
   },
   "at": "2026-11-30T22:46:39+00:00"
+ },
+ "es/261130-icerink/reel": {
+  "metrics": {
+   "reach": 34,
+   "views": 39,
+   "saved": 1,
+   "shares": 1,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 3142,
+   "ig_reels_video_view_total_time": 106849
+  },
+  "at": "2026-12-01T11:20:47+00:00"
  }
 }
