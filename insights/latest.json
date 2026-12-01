@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-11-30T08:27:44+00:00",
+ "collected_at": "2026-12-01T02:10:45+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 0,
     "follows_count": 0,
-    "media_count": 19
+    "media_count": 20
    },
    "account_day": {
-    "reach": 111,
-    "views": 123,
-    "accounts_engaged": 0,
-    "total_interactions": 0,
+    "reach": 212,
+    "views": 236,
+    "accounts_engaged": 1,
+    "total_interactions": 1,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18108920987329636",
+     "key": "tr/261130-icerink/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-11-30T09:19:03+0000",
+     "permalink": "https://www.instagram.com/reel/DgXENOxis7Z/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 102,
+      "views": 114,
+      "saved": 1,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3073,
+      "ig_reels_video_view_total_time": 316522
+     }
+    },
     {
      "id": "18201449401346977",
      "key": "tr/261129-tmoney/reel",
@@ -424,17 +445,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 51
+    "media_count": 52
    },
    "account_day": {
-    "reach": 105,
-    "views": 118,
-    "accounts_engaged": 1,
-    "total_interactions": 1,
+    "reach": 129,
+    "views": 145,
+    "accounts_engaged": 3,
+    "total_interactions": 4,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18653089780049747",
+     "key": "es/261130-icerink/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-11-30T22:46:30+0000",
+     "permalink": "https://www.instagram.com/reel/DgYgnCtv-oW/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 24,
+      "views": 30,
+      "saved": 1,
+      "shares": 1,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3458,
+      "ig_reels_video_view_total_time": 82995
+     }
+    },
     {
      "id": "18079402244756632",
      "key": "es/261129-leegol/reel",
