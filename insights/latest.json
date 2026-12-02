@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-01T02:10:45+00:00",
+ "collected_at": "2026-12-02T02:38:17+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 0,
     "follows_count": 0,
-    "media_count": 20
+    "media_count": 21
    },
    "account_day": {
-    "reach": 212,
-    "views": 236,
+    "reach": 213,
+    "views": 231,
     "accounts_engaged": 1,
     "total_interactions": 1,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18038317127908385",
+     "key": "tr/261201-superstark/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-01T11:20:40+0000",
+     "permalink": "https://www.instagram.com/reel/DgZ27HPh5Wr/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 112,
+      "views": 118,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1686,
+      "ig_reels_video_view_total_time": 192225
+     }
+    },
     {
      "id": "18108920987329636",
      "key": "tr/261130-icerink/reel",
@@ -448,10 +469,10 @@
     "media_count": 52
    },
    "account_day": {
-    "reach": 129,
-    "views": 145,
-    "accounts_engaged": 3,
-    "total_interactions": 4,
+    "reach": 40,
+    "views": 47,
+    "accounts_engaged": 2,
+    "total_interactions": 3,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
@@ -466,15 +487,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 24,
-      "views": 30,
+      "reach": 40,
+      "views": 47,
       "saved": 1,
       "shares": 1,
       "likes": 0,
       "comments": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3458,
-      "ig_reels_video_view_total_time": 82995
+      "ig_reels_avg_watch_time": 3502,
+      "ig_reels_video_view_total_time": 140097
      }
     },
     {
