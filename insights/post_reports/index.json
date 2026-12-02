@@ -1058,5 +1058,19 @@
    "ig_reels_video_view_total_time": 106849
   },
   "at": "2026-12-01T11:20:47+00:00"
+ },
+ "tr/261201-superstark/reel": {
+  "metrics": {
+   "reach": 114,
+   "views": 121,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1803,
+   "ig_reels_video_view_total_time": 209242
+  },
+  "at": "2026-12-02T09:14:05+00:00"
  }
 }
