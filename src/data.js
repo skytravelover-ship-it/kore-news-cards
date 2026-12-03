@@ -1,22 +1,26 @@
-// 2026-12-02 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
-//  - 261202-palacecoffee (TR·ES): 12/2 09:24 "동서식품, 한국 궁궐 담은 맥심 커피믹스 한정판 출시" (AKR20261202044900030)
-//    12/2 한정판 4종. 모카골드=근정전, 화이트골드=부용정, 슈프림골드=광화문, 모카골드 스테비아 제로슈거=경회루.
-//    포장에 건축물 이미지 + 한국어·영어 설명. 이마트 12/3, 롯데마트 12/17부터. 가격·판매 종료일은 기사에 없음.
-//    (근정전·경회루·광화문=경복궁, 부용정=창덕궁 후원: 기사 밖 일반 사실, 두 번째 장에만 사용)
-//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(기념품·판매처·날짜) + 현지 연결 1 + 그림 2 = 7.
-//  - 261202-dilly (TR·ES): 12/2 09:38 "배민 배달로봇 '딜리', 월 주행거리 7천km…자율주행 비율 99%" (AKR20261202038000030)
-//    우아한형제들 발표. 월 7천km 이상, 무개입 주행 99.2%. 2025년 2월 B마트 강남논현점 중심 시작, 4대 → 20대 이상, 반경 1.5km → 약 2.5km.
-//    월 자율주행 56km → 7천km(100배 이상). 건당 원격 개입 약 1/8. 관제사 1명 2~3대 → 20대 이상. 건당 배달 시간 17% 단축.
-//    자체 설문 1,400여명: 만족 93%, 재이용 의향 95%. 계획: 공동현관 통과해 세대 현관 앞까지.
-//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 1 + 그림 2 = 6.
-//  - 제외: 챗GPT 인앱결제 1위(6점이나 쓸 사진 없음), 에번스·헴스워스 유퀴즈(배우 사진 라이선스 불확실), 제주 감귤(5점), '가능한 사랑' 뉴욕비평가상(5점), 11월 물가 2.7%(4점). 날씨: 특보 계기 확인 안 됨(기상청 페이지 오류 응답).
-// 사진: Wikimedia Commons. geunjeongjeon.jpg(Brady Bellini, CC0, 2015 근정전), deliveryrobot.jpg(Ypsilon from Finland, CC0, 자료·기사 속 로봇 아님).
-// 인사이트(12/2): TR 'GEZİ' 묶음(3건)이 점수 1위 → 커피믹스 뉴스를 소비자 뉴스가 아니라 GEZİ/TURISMO(기념품·어디서 사나) 각도로 씀. 그 외 변경 없음.
+// 2026-12-03 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
+//  - 261203-samgyetang (TR·ES): 12/3 09:54 "농심, 역직구로 인기 끈 '삼계탕라면' 14일 국내 출시" (AKR20261203053300030)
+//    외국인 관광객 겨냥 봉지면, 12/14 출시. 6월 일본 수출용 '삼계탕사발면'의 봉지면판. 일본 간 국내 소비자가 사 오는 역직구, 중고 웃돈.
+//    8월부터 두 차례 온라인 약 50만개 한정 판매. 닭 육수+인삼, 마늘·파·청경채 건더기. 명동·부산·제주 등 대형마트·편의점 약 60개 매장 우선, 농심몰은 내년 초. 가격은 기사에 없음.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 2(언제·어디서) + 현지 연결 1 + 그림 2 = 8.
+//  - 261203-jeonjucart (TR): 12/3 09:49 "전주한옥마을서 쌩쌩 달리는 전동카트 단속 강화한다" (AKR20261203054500055)
+//    연 1천만명 방문. 전주시+완산경찰서: 차 없는 거리 무단 진입·과속·역주행 단속, 도로·인도 주정차 견인, 미등록 차량 합동 점검, 범칙금.
+//    전동카트는 자동차 등록이 안 되는 비도로용, 공도 주행 불가. 보행자 충돌·조작 미숙 전복 사고. 기린대로·팔달로까지 운행.
+//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(여행 주의) + 현지 연결 0 + 그림 2 = 6.
+//  - 261203-babymonster (ES): 12/3 09:56 "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어" (AKR20261203059200005)
+//    YG 12/3 발표. 두 번째 월드투어 'CHOOM'(춤): 멕시코시티·보고타·산티아고·상파울루 + 런던·브뤼셀·암스테르담. 26개 도시 43회차로 확대.
+//    중남미·유럽 단독 콘서트는 처음. 내년 4월 사이타마, 5월 서울 KSPO돔 앙코르. 중남미 날짜·공연장은 기사에 없음.
+//    점수: 놀라움 1 + 시사성 1 + 쓸모 1 + 현지 연결 2 + 그림 1 = 6.
+//  - 제외: 주 4.5일제 347곳(5점, 쓸 사진 없음), BTS 스포티파이 5위(5점), 스팸 티셔츠(5점), 섭지코지 지질명소(4점), 정치·북중 정상회담(제외 대상).
+//    날씨: 12/3 09:50 기상청 서울 특보 없음(기온 9.7도). 초미세먼지 한 지점 '나쁨'이나 예보·기사 계기 없어 쓰지 않음.
+// 사진: Wikimedia Commons. samgyetang.jpg(wizdata, CC0, 삼계탕 요리 자료 사진·제품 아님), jeonjuhanok.jpg(Bernard Gagnon, CC0, 2022 전주한옥마을),
+//       babymonster.jpg(David Lee, CC BY 4.0, 2025-09-12 시애틀 공연).
+// 인사이트(12/3): 저장률 낮음 제안 → 릴스 세 번째 줄을 '언제·어디서/무엇을 조심' 같은 행동 정보로 끝냄. 그 외 변경 없음.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "2 ARALIK 2026",
+    "date": "3 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -26,99 +30,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261202-palacecoffee",
-        "hook": "Kore'nin hazır kahvesi <em>saray</em> ambalajına girdi",
+        "id": "261203-samgyetang",
+        "hook": "Korelilerin <em>Japonya'dan</em> getirdiği ramyeon Kore raflarına geliyor",
         "reel": [
-          "Dongsuh Foods, Maxim hazır kahvesinin <b>4</b> sınırlı sayıda saray ambalajını 2 Aralık'ta çıkardı.",
-          "Paketlerde Geunjeongjeon, Buyongjeong, Gwanghwamun ve Gyeonghoeru var. Açıklamalar Korece ve <b>İngilizce</b>.",
-          "Satış <b>3 Aralık</b>'ta Emart'ta, 17 Aralık'ta Lotte Mart'ta başlıyor."
+          "Nongshim, ginsengli tavuk çorbası tadındaki Samgyetang Ramyeon'u <b>14 Aralık</b>'ta satışa çıkarıyor.",
+          "Kase versiyonu haziranda yalnızca Japonya için çıkmıştı. Koreliler onu <b>Japonya'dan</b> alıp getiriyordu.",
+          "İlk etapta Myeongdong, Busan ve Jeju'daki yaklaşık <b>60 mağazada</b> satılacak."
         ],
         "cat": "GEZİ",
-        "photo": "geunjeongjeon.jpg",
+        "photo": "samgyetang.jpg",
         "pos": "center top",
         "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: Brady Bellini / Wikimedia Commons, CC0 · temsili görsel, Geunjeongjeon (2015)",
-        "headline": "Kore'nin hazır kahvesi Maxim, <em>4 saray</em> ambalajıyla raflarda",
-        "sub": "Dongsuh Foods, kahve karışımının sınırlı sayıda dört paketine Seul saraylarından yapılar koydu. Satış 3 Aralık'ta Emart'ta başlıyor.",
-        "short": "Maxim kahvesi saray ambalajında",
+        "credit": "Foto: wizdata / Wikimedia Commons, CC0 · temsili görsel, samgyetang çorbası (ürün değil)",
+        "headline": "Turistler için ramyeon: <em>samgyetang</em> tadı 14 Aralık'ta raflarda",
+        "sub": "Nongshim, Japonya için çıkardığı kase noodle'ın paket versiyonunu yabancı turistlere yönelik olarak Kore'de satışa sunuyor. İlk adresler Myeongdong, Busan ve Jeju.",
+        "short": "Turistlere samgyetang ramyeonu",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Dongsuh Foods, <b>2 Aralık</b>'ta Maxim kahve karışımının sınırlı sayıda dört paketini çıkardı. Her pakette bir Kore sarayı yapısı var.",
-              "Mocha Gold'da <b>Geunjeongjeon</b>, White Gold'da Buyongjeong, Supreme Gold'da Gwanghwamun, şekersiz Mocha Gold Stevia'da Gyeonghoeru yer alıyor.",
-              "Paketlerde yapının görseli ve <b>Korece-İngilizce</b> açıklaması birlikte basılı."
+              "Nongshim <b>3 Aralık</b>'ta duyurdu: yabancı turistleri hedefleyen paket ramyeon Samgyetang Ramyeon 14 Aralık'ta çıkıyor.",
+              "Ürün, haziranda Japonya'ya ihracat için çıkan kase noodle'ın paket hali. Japonya'ya giden Koreliler onu oradan alıp getirdi. İkinci elde <b>fiyatının üstünde</b> satıldı.",
+              "Şirket ağustostan itibaren iki kez, toplam yaklaşık <b>500.000</b> adedi Kore'de internetten sınırlı olarak sattı."
             ]
           },
           {
-            "label": "HEDİYELİK ARIYORSAN",
+            "label": "NEREDE BULURSUN?",
             "items": [
-              "Sınırlı paketler <b>3 Aralık</b>'tan itibaren Emart'ta, 17 Aralık'tan itibaren Lotte Mart'ta satılıyor.",
-              "Geunjeongjeon, Gyeonghoeru ve Gwanghwamun <b>Gyeongbokgung</b> Sarayı'nda. Buyongjeong ise Changdeokgung'un bahçesinde. İki saray da Seul'de.",
-              "Haberde fiyat ve satışın ne zaman biteceği yazmıyor. Sınırlı sayıda olduğu için gitmeden önce markete sor."
+              "İlk aşamada Seul Myeongdong, Busan ve Jeju gibi turistin yoğun olduğu yerlerde, yaklaşık <b>60 mağazada</b> satılacak: büyük marketler ve küçük marketler.",
+              "İçinde yoğun tavuk suyu ve <b>ginseng</b> var. Sarımsak, yeşil soğan ve pak choi kurutulmuş olarak ekli.",
+              "Şirkete göre paket olarak tasarlandı; turistler farklı şekillerde pişirebilsin ve <b>hediyelik</b> alabilsin diye. Haberde fiyat yazmıyor."
             ]
           }
         ],
-        "reelWhy": "Kahve karışımı; kahve, krema ve şekerin tek pakette satıldığı hazır kahve. Paketlerdeki üç yapı Gyeongbokgung Sarayı'nda.",
+        "reelWhy": "Samgyetang, bütün tavuğun ginsengle kaynatıldığı Kore çorbası. Haberde ürünün fiyatı yazmıyor.",
         "word": {
-          "ko": "궁궐",
-          "rom": "gunggwol",
-          "mean": "saray",
-          "exKo": "궁궐에 가 보고 싶어요.",
-          "exTr": "Sarayı görmeye gitmek istiyorum."
+          "ko": "기념품",
+          "rom": "ginyeompum",
+          "mean": "hediyelik eşya",
+          "exKo": "기념품으로 라면을 샀어요.",
+          "exTr": "Hediyelik olarak ramyeon aldım."
         },
-        "question": "Kore'den hediyelik olarak ne getirirdin: kahve mi, atıştırmalık mı, kozmetik mi?"
+        "question": "Kore'den dönerken valizine hangi ramyeonu koyardın?"
       },
       {
-        "id": "261202-dilly",
-        "hook": "Seul'de teslimat robotu yolun <em>%99,2</em>'sini kendi gidiyor",
+        "id": "261203-jeonjucart",
+        "hook": "Jeonju Hanok Köyü'nde elektrikli arabalara <em>sıkı denetim</em>",
         "reel": [
-          "Baemin'in teslimat robotu Dilly ayda <b>7.000 km</b>'den fazla yol yapıyor.",
-          "Yolun <b>%99,2</b>'sini insan müdahalesi olmadan gidiyor. Robot sayısı 4'ten 20'nin üzerine çıktı.",
-          "Ankete katılan 1.400'den fazla kullanıcının <b>%95</b>'i tekrar kullanmak istiyor."
+          "Jeonju Hanok Köyü'nü yılda <b>10 milyon</b> kişi geziyor. Golf arabası benzeri elektrikli araçlarla tur yapılıyor.",
+          "Yayalara çarpma ve devrilme kazaları sürünce belediye ve polis <b>denetimi sıkılaştırıyor</b>.",
+          "Trafiğe kapalı sokağa girmek, hız yapmak, ters yöne girmek: <b>para cezası</b>. Yola park edilen araç çekiliyor."
         ],
-        "cat": "TEKNOLOJİ",
-        "photo": "deliveryrobot.jpg",
+        "cat": "GEZİ",
+        "photo": "jeonjuhanok.jpg",
         "pos": "center top",
         "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: Ypsilon from Finland / Wikimedia Commons, CC0 · temsili görsel (haberdeki robot değil)",
-        "headline": "Seul'de teslimat robotu ayda <em>7.000 km</em> yol yapıyor, %99,2'si insansız",
-        "sub": "Baemin'i işleten Woowa Brothers'a göre Dilly, Şubat 2025'te 4 robotla başladı. Bugün 20'den fazla robot yaklaşık 2,5 km uzağa kadar teslimat yapıyor.",
-        "short": "Teslimat robotu ayda 7.000 km",
+        "credit": "Foto: Bernard Gagnon / Wikimedia Commons, CC0 · arşiv, Jeonju Hanok Köyü (2022)",
+        "headline": "Jeonju Hanok Köyü'nde elektrikli tur arabalarına <em>sıkı denetim</em>",
+        "sub": "Yılda 10 milyon kişinin gezdiği köyde kazalar bitmeyince Jeonju Belediyesi ve polis; hız, ters yön ve yasak bölge ihlallerine ceza kesecek.",
+        "short": "Hanok Köyü'nde araba denetimi",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Baemin'i işleten Woowa Brothers <b>2 Aralık</b>'ta açıkladı: teslimat robotu Dilly'nin aylık yolu 7.000 km'yi geçti. Yolun %99,2'sinde insan müdahalesi yok.",
-              "Hizmet Şubat 2025'te Gangnam'daki B Mart Nonhyeon şubesi çevresinde <b>4 robotla</b> başladı. Şimdi 20'den fazla robot var. Teslimat mesafesi 1,5 km'den yaklaşık 2,5 km'ye çıktı.",
-              "Aylık otonom yol başlangıçta <b>56 km</b>'ydi. Bugün bunun 100 katından fazla."
+              "Jeonju Belediyesi <b>3 Aralık</b>'ta duyurdu: Wansan polisiyle birlikte Hanok Köyü'ndeki elektrikli araç denetimini sıkılaştırıyor.",
+              "Hedef: araçsız sokak ilan edilen bölüme <b>izinsiz girmek</b>, hız yapmak ve ters yönde gitmek. Kuralı çiğneyene para cezası kesilecek.",
+              "Yola ya da kaldırıma bırakılan araçlar <b>çekilecek</b>. Kayıtsız araçlar da ortak denetimle kontrol edilecek."
             ]
           },
           {
-            "label": "NE DEĞİŞTİ?",
+            "label": "GİDERSEN BİL",
             "items": [
-              "Başta bir operatör 2-3 robota bakıyordu. Şimdi bir operatör <b>20'den fazla</b> robotu yönetiyor. Teslimat başına uzaktan müdahale yaklaşık sekizde bire indi.",
-              "Ortalama teslimat süresi ilk döneme göre <b>%17</b> kısaldı. Şirketin 1.400'den fazla kullanıcıyla yaptığı ankette memnuniyet %93, tekrar kullanma isteği %95.",
-              "Sıradaki hedef: robotun apartmanın ortak girişinden geçip <b>daire kapısına</b> kadar gelmesi. Rakamların hepsi şirketin kendi açıklaması."
+              "Bu araçlar golf arabasına benziyor. Habere göre taşıt olarak tescil edilemiyor ve <b>trafiğe açık yolda</b> kullanılamıyor.",
+              "Son dönemde dar sokaklarda hız, <b>yayalara çarpma</b> ve acemi kullanım yüzünden devrilme kazaları yaşandı. Bazı araçlar köyün dışındaki ana caddelere kadar çıktı.",
+              "Ortak ekip turistlere ve işletmecilere güvenlik kurallarını anlatacak. Köyü <b>yürüyerek</b> gezmek en sorunsuz yol."
             ]
           }
         ],
-        "reelWhy": "Şubat 2025'te ayda 56 km gidiyordu. Rakamların hepsi şirketin kendi açıklaması.",
+        "reelWhy": "Bu araçlar taşıt olarak tescil edilemiyor ve trafiğe açık yolda kullanılamıyor.",
         "word": {
-          "ko": "배달",
-          "rom": "baedal",
-          "mean": "teslimat, eve servis",
-          "exKo": "배달 시켰어요.",
-          "exTr": "Eve sipariş verdim."
+          "ko": "한옥",
+          "rom": "hanok",
+          "mean": "geleneksel Kore evi",
+          "exKo": "한옥마을에 가 봤어요?",
+          "exTr": "Hanok köyüne gittin mi?"
         },
-        "question": "Yemeğini kapına bir robot getirse güvenir miydin?"
+        "question": "Böyle bir köyü yürüyerek mi gezerdin, araçla mı?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "2 DIC 2026",
+    "date": "3 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -128,92 +132,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261202-palacecoffee",
-        "hook": "El café instantáneo coreano se viste de <em>palacio</em>",
+        "id": "261203-babymonster",
+        "hook": "Babymonster llega por primera vez a <em>Latinoamérica</em>",
         "reel": [
-          "Dongsuh Foods lanzó el 2 de diciembre <b>4</b> ediciones limitadas de su café Maxim.",
-          "Los paquetes muestran Geunjeongjeon, Buyongjeong, Gwanghwamun y Gyeonghoeru, con textos en coreano e <b>inglés</b>.",
-          "Se venden desde el <b>3 de diciembre</b> en Emart y desde el 17 en Lotte Mart."
+          "Babymonster actuará en <b>Ciudad de México</b>, Bogotá, Santiago y São Paulo, anunció YG.",
+          "Son sus primeros conciertos propios en la región. También suma Londres, Bruselas y Ámsterdam.",
+          "La gira «CHOOM» crece a <b>26 ciudades</b> y 43 conciertos. La noticia no indica los días."
         ],
-        "cat": "TURISMO",
-        "photo": "geunjeongjeon.jpg",
+        "cat": "K-POP",
+        "photo": "babymonster.jpg",
         "pos": "center top",
         "source": "Agencia Yonhap",
-        "credit": "Foto: Brady Bellini / Wikimedia Commons, CC0 · imagen ilustrativa, Geunjeongjeon (2015)",
-        "headline": "El café instantáneo Maxim sale con <em>4 palacios</em> coreanos en el paquete",
-        "sub": "Dongsuh Foods puso edificios de los palacios de Seúl en cuatro paquetes de edición limitada de su café en sobres. La venta empieza el 3 de diciembre en Emart.",
-        "short": "Café Maxim con palacios coreanos",
+        "credit": "Foto: David Lee / Wikimedia Commons, CC BY 4.0 · foto de archivo, Seattle (2025)",
+        "headline": "Babymonster llega a <em>Latinoamérica</em>: México, Bogotá, Santiago y São Paulo",
+        "sub": "YG Entertainment amplió la segunda gira mundial del grupo, «CHOOM», a 26 ciudades y 43 conciertos. También irá por primera vez a Europa.",
+        "short": "Babymonster llega a Latinoamérica",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "Dongsuh Foods lanzó el <b>2 de diciembre</b> cuatro paquetes de edición limitada de su café en sobres Maxim. Cada uno lleva un edificio de un palacio coreano.",
-              "Mocha Gold muestra <b>Geunjeongjeon</b>; White Gold, Buyongjeong; Supreme Gold, Gwanghwamun; y Mocha Gold Stevia sin azúcar, Gyeonghoeru.",
-              "Cada paquete incluye la imagen del edificio y una explicación en <b>coreano e inglés</b>."
+              "YG Entertainment anunció el <b>3 de diciembre</b> que Babymonster llevará su segunda gira mundial, «CHOOM», a Ciudad de México, Bogotá, Santiago y São Paulo.",
+              "En Europa suma <b>Londres, Bruselas y Ámsterdam</b>. Es la primera vez que el grupo da conciertos propios en Latinoamérica y en Europa.",
+              "Con estas paradas, la gira crece a <b>26 ciudades</b> y 43 conciertos."
             ]
           },
           {
-            "label": "SI BUSCAS UN RECUERDO",
+            "label": "SI QUIERES IR",
             "items": [
-              "La edición limitada se vende desde el <b>3 de diciembre</b> en Emart y desde el 17 de diciembre en Lotte Mart.",
-              "Geunjeongjeon, Gyeonghoeru y Gwanghwamun están en el palacio <b>Gyeongbokgung</b>. Buyongjeong está en el jardín de Changdeokgung. Los dos palacios están en Seúl.",
-              "La noticia no indica el precio ni hasta cuándo se venderá. Al ser una edición limitada, pregunta en la tienda antes de ir."
+              "La noticia no indica las <b>fechas ni los recintos</b> de las ciudades latinoamericanas. Para las entradas, espera el anuncio oficial de YG.",
+              "Lo que sí tiene mes: conciertos de cierre en <b>abril de 2027</b> en Saitama, Japón, y en mayo en el KSPO Dome de Seúl.",
+              "Según YG, la ampliación responde a los <b>pedidos de los fans</b> de todo el mundo."
             ]
           }
         ],
-        "reelWhy": "El «coffee mix» es café instantáneo con crema y azúcar en un solo sobre. Tres de los edificios están en Gyeongbokgung.",
+        "reelWhy": "«CHOOM» viene de 춤, «baile» en coreano. La noticia no indica fechas ni recintos.",
         "word": {
-          "ko": "궁궐",
-          "rom": "gunggwol",
-          "mean": "palacio",
-          "exKo": "궁궐에 가 보고 싶어요.",
-          "exTr": "Quiero ir a ver el palacio."
+          "ko": "춤",
+          "rom": "chum",
+          "mean": "baile",
+          "exKo": "춤을 좋아해요.",
+          "exTr": "Me gusta bailar."
         },
-        "question": "¿Qué traerías de recuerdo de Corea: café, snacks o cosméticos?"
+        "question": "¿En qué ciudad te gustaría verlas?"
       },
       {
-        "id": "261202-dilly",
-        "hook": "Un robot repartidor en Seúl: <em>99,2 %</em> sin ayuda humana",
+        "id": "261203-samgyetang",
+        "hook": "Corea lanza un ramyeon de <em>samgyetang</em> para turistas",
         "reel": [
-          "Dilly, el robot repartidor de Baemin, ya recorre más de <b>7.000 km</b> al mes.",
-          "Hace el <b>99,2 %</b> del trayecto sin intervención humana. Ya son más de 20 robots.",
-          "En una encuesta a más de 1.400 usuarios, el <b>95 %</b> volvería a usarlo."
+          "Nongshim lanza el <b>14 de diciembre</b> Samgyetang Ramyeon, con sabor a sopa de pollo con ginseng.",
+          "La versión en vaso salió en junio solo para Japón. Los coreanos la traían <b>de allí</b>.",
+          "Primero se venderá en unas <b>60 tiendas</b> de Myeongdong, Busan y Jeju."
         ],
-        "cat": "TECNOLOGÍA",
-        "photo": "deliveryrobot.jpg",
+        "cat": "TURISMO",
+        "photo": "samgyetang.jpg",
         "pos": "center top",
         "source": "Agencia Yonhap",
-        "credit": "Foto: Ypsilon from Finland / Wikimedia Commons, CC0 · imagen ilustrativa (no es el robot de la noticia)",
-        "headline": "Un robot repartidor en Seúl recorre <em>7.000 km</em> al mes, el 99,2 % sin ayuda humana",
-        "sub": "Según Woowa Brothers, la empresa de la app Baemin, el servicio Dilly empezó en febrero de 2025 con 4 robots. Hoy tiene más de 20 y reparte hasta unos 2,5 km.",
-        "short": "Robot repartidor: 7.000 km al mes",
+        "credit": "Foto: wizdata / Wikimedia Commons, CC0 · imagen ilustrativa, sopa samgyetang (no es el producto)",
+        "headline": "Corea lanza un ramyeon de <em>samgyetang</em> pensado para turistas",
+        "sub": "Nongshim vende desde el 14 de diciembre la versión en paquete de un producto creado para Japón. Empieza en Myeongdong, Busan y Jeju.",
+        "short": "Ramyeon de samgyetang para turistas",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "Woowa Brothers, la empresa de la app Baemin, informó el <b>2 de diciembre</b> que su robot repartidor Dilly supera los 7.000 km al mes. En el 99,2 % del trayecto no interviene ninguna persona.",
-              "El servicio empezó en febrero de 2025 con <b>4 robots</b> alrededor de la tienda B Mart de Nonhyeon, en Gangnam. Hoy hay más de 20 y el radio de reparto pasó de 1,5 km a unos 2,5 km.",
-              "Al inicio, la distancia autónoma mensual era de <b>56 km</b>. Hoy es más de 100 veces mayor."
+              "Nongshim anunció el <b>3 de diciembre</b> que el 14 de diciembre lanza Samgyetang Ramyeon, un ramyeon en paquete dirigido a turistas extranjeros.",
+              "Es la versión en paquete de un ramyeon en vaso que salió en junio para exportar a Japón. Coreanos que viajaban a Japón lo compraban allí y lo traían. Se revendía <b>más caro</b>.",
+              "Desde agosto, la empresa vendió en Corea, en dos tandas y solo por internet, unas <b>500.000</b> unidades."
             ]
           },
           {
-            "label": "¿QUÉ CAMBIÓ?",
+            "label": "¿DÓNDE COMPRARLO?",
             "items": [
-              "Al principio un operador vigilaba 2 o 3 robots. Ahora uno solo supervisa <b>más de 20</b>. Las intervenciones remotas por entrega bajaron a cerca de una octava parte.",
-              "El tiempo medio de entrega se redujo un <b>17 %</b>. En una encuesta de la empresa a más de 1.400 usuarios, el 93 % quedó satisfecho y el 95 % volvería a usarlo.",
-              "El siguiente paso: que el robot cruce la entrada común del edificio y llegue hasta la <b>puerta de cada apartamento</b>. Todas las cifras son de la propia empresa."
+              "Primero llega a unas <b>60 tiendas</b> de zonas con muchos turistas, como Myeongdong en Seúl, Busan y Jeju: hipermercados y tiendas de conveniencia.",
+              "Lleva caldo de pollo concentrado y <b>ginseng</b>, con ajo, cebollín y pak choi deshidratados.",
+              "Según la empresa, viene en paquete para que los turistas lo cocinen de distintas formas y lo compren como <b>recuerdo</b>. La noticia no indica el precio."
             ]
           }
         ],
-        "reelWhy": "En febrero de 2025 recorría 56 km al mes. Todas las cifras son de la propia empresa.",
+        "reelWhy": "El samgyetang es una sopa coreana de pollo entero cocido con ginseng. La noticia no indica el precio.",
         "word": {
-          "ko": "배달",
-          "rom": "baedal",
-          "mean": "reparto a domicilio",
-          "exKo": "배달 시켰어요.",
-          "exTr": "Pedí a domicilio."
+          "ko": "기념품",
+          "rom": "ginyeompum",
+          "mean": "recuerdo, souvenir",
+          "exKo": "기념품으로 라면을 샀어요.",
+          "exTr": "Compré ramyeon de recuerdo."
         },
-        "question": "¿Confiarías en un robot para que te lleve la comida?"
+        "question": "¿Qué ramyeon te llevarías en la maleta al volver de Corea?"
       }
     ]
   }
