@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-02T02:38:17+00:00",
+ "collected_at": "2026-12-03T07:28:23+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 0,
     "follows_count": 0,
-    "media_count": 21
+    "media_count": 22
    },
    "account_day": {
-    "reach": 213,
-    "views": 231,
-    "accounts_engaged": 1,
-    "total_interactions": 1,
+    "reach": 221,
+    "views": 237,
+    "accounts_engaged": 3,
+    "total_interactions": 3,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18120029513117795",
+     "key": "tr/261202-palacecoffee/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-02T09:13:58+0000",
+     "permalink": "https://www.instagram.com/reel/DgcNODkToy9/",
+     "like_count": 2,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 105,
+      "views": 115,
+      "saved": 1,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3130,
+      "ig_reels_video_view_total_time": 328719
+     }
+    },
     {
      "id": "18038317127908385",
      "key": "tr/261201-superstark/reel",
@@ -27,15 +48,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 112,
-      "views": 118,
+      "reach": 116,
+      "views": 123,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1686,
-      "ig_reels_video_view_total_time": 192225
+      "ig_reels_avg_watch_time": 1824,
+      "ig_reels_video_view_total_time": 215312
      }
     },
     {
@@ -469,10 +490,10 @@
     "media_count": 52
    },
    "account_day": {
-    "reach": 40,
-    "views": 47,
-    "accounts_engaged": 2,
-    "total_interactions": 3,
+    "reach": 9,
+    "views": 11,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
