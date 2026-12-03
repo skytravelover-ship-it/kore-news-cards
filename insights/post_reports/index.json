@@ -1072,5 +1072,19 @@
    "ig_reels_video_view_total_time": 209242
   },
   "at": "2026-12-02T09:14:05+00:00"
+ },
+ "tr/261202-palacecoffee/reel": {
+  "metrics": {
+   "reach": 105,
+   "views": 115,
+   "saved": 1,
+   "shares": 0,
+   "likes": 2,
+   "comments": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 3130,
+   "ig_reels_video_view_total_time": 328719
+  },
+  "at": "2026-12-03T11:33:50+00:00"
  }
 }
