@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-03T07:28:23+00:00",
+ "collected_at": "2026-12-04T07:58:28+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 0,
     "follows_count": 0,
-    "media_count": 22
+    "media_count": 23
    },
    "account_day": {
-    "reach": 221,
-    "views": 237,
+    "reach": 209,
+    "views": 227,
     "accounts_engaged": 3,
     "total_interactions": 3,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18135239788697005",
+     "key": "tr/261203-samgyetang/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-03T11:33:47+0000",
+     "permalink": "https://www.instagram.com/reel/DgfB--QxaO_/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 105,
+      "views": 111,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3530,
+      "ig_reels_video_view_total_time": 377767
+     }
+    },
     {
      "id": "18120029513117795",
      "key": "tr/261202-palacecoffee/reel",
@@ -27,15 +48,15 @@
      "like_count": 2,
      "comments_count": 0,
      "metrics": {
-      "reach": 105,
+      "reach": 106,
       "views": 115,
       "saved": 1,
       "shares": 0,
       "likes": 2,
       "comments": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 3130,
-      "ig_reels_video_view_total_time": 328719
+      "ig_reels_avg_watch_time": 3104,
+      "ig_reels_video_view_total_time": 329109
      }
     },
     {
@@ -490,8 +511,8 @@
     "media_count": 52
    },
    "account_day": {
-    "reach": 9,
-    "views": 11,
+    "reach": 1,
+    "views": 1,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -515,8 +536,8 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3502,
-      "ig_reels_video_view_total_time": 140097
+      "ig_reels_avg_watch_time": 3472,
+      "ig_reels_video_view_total_time": 142357
      }
     },
     {
@@ -1411,15 +1432,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 11,
-      "views": 12,
+      "reach": 12,
+      "views": 13,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5110,
-      "ig_reels_video_view_total_time": 66437
+      "ig_reels_avg_watch_time": 6141,
+      "ig_reels_video_view_total_time": 85980
      }
     },
     {
