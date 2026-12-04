@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-04T07:58:28+00:00",
+ "collected_at": "2026-12-04T20:54:49+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 0,
     "follows_count": 0,
-    "media_count": 23
+    "media_count": 24
    },
    "account_day": {
-    "reach": 209,
-    "views": 227,
-    "accounts_engaged": 3,
+    "reach": 174,
+    "views": 186,
+    "accounts_engaged": 2,
     "total_interactions": 3,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "17975261979207101",
+     "key": "tr/261204-airfare/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-04T16:11:49+0000",
+     "permalink": "https://www.instagram.com/reel/DgiGnPtC_XK/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 69,
+      "views": 89,
+      "saved": 0,
+      "shares": 1,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 4191,
+      "ig_reels_video_view_total_time": 276656
+     }
+    },
     {
      "id": "18135239788697005",
      "key": "tr/261203-samgyetang/reel",
