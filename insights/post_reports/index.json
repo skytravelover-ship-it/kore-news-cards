@@ -1100,5 +1100,19 @@
    "ig_reels_video_view_total_time": 377767
   },
   "at": "2026-12-04T07:24:27+00:00"
+ },
+ "tr/261204-airfare/reel": {
+  "metrics": {
+   "reach": 115,
+   "views": 126,
+   "saved": 0,
+   "shares": 1,
+   "likes": 1,
+   "comments": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 4209,
+   "ig_reels_video_view_total_time": 471454
+  },
+  "at": "2026-12-04T23:13:25+00:00"
  }
 }
