@@ -1086,5 +1086,19 @@
    "ig_reels_video_view_total_time": 328719
   },
   "at": "2026-12-03T11:33:50+00:00"
+ },
+ "tr/261203-samgyetang/reel": {
+  "metrics": {
+   "reach": 105,
+   "views": 111,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3530,
+   "ig_reels_video_view_total_time": 377767
+  },
+  "at": "2026-12-04T07:24:27+00:00"
  }
 }
