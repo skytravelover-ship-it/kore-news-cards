@@ -1128,5 +1128,19 @@
    "ig_reels_video_view_total_time": 530426
   },
   "at": "2026-12-05T04:18:34+00:00"
+ },
+ "tr/261205-winterrain/reel": {
+  "metrics": {
+   "reach": 80,
+   "views": 93,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3150,
+   "ig_reels_video_view_total_time": 255188
+  },
+  "at": "2026-12-05T21:31:04+00:00"
  }
 }
