@@ -1,24 +1,24 @@
-// 2026-12-04 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
-//  - 261204-lanterns (TR·ES): 12/4 09:30 "청계천에 등장하는 '쿠키런'…서울빛초롱축제 참가" (AKR20261204034000017)
-//    2026 서울빛초롱축제 12/11~내년 1/31 청계천. 지난해 383만명 방문. 주제 '서울의 낭만: 빛의 교향곡'.
-//    데브시스터즈 '쿠키런의 달콤한 밤': 한지 등 4종, LED 조형물 5종, 높이 10m 대형 등. 하이커 그라운드 1층 미디어월(같은 기간), 12/29부터 5층 특별전(작품 10점, 세계유산 17건 포스터).
-//    온라인 전시 12/11부터(가상 청계천에 소원 등). 입장료는 기사에 없음.
-//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(언제·어디서) + 현지 연결 0 + 그림 2 = 6.
-//  - 261204-airfare (TR·ES): 12/4 영문판 "15 foreign airlines fined over airfare disclosure violations" (AEN20261204000900320)
-//    국토부, 외국 항공사 15곳에 각 200만원(1,514달러) 과태료. 9~10월 항공사·여행사·총판 308곳 첫 전수 점검.
-//    13곳 유류할증료 별도 미표시, 2곳 결제 단계에서 총액의 0.6% 추가 수수료. 지역만 공개: 유럽 5, 동남아 3, 미주 3, 동북아 2, 서남아 1, 중앙아 1.
-//    8곳은 지난달까지 시정, 7곳은 내년 1월까지. 총액 = 운임+유류할증료+공항시설사용료+출국납부금+기타 수수료.
-//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(표 살 때 확인) + 현지 연결 1(유럽·미주 항공사 포함, 이름 비공개) + 그림 2 = 7.
-//  - 제외: BTS 진 생일 1억 후원(6점이나 쓸 수 있는 사진이 언론사 영상 캡처뿐이라 제외), 노로바이러스(4점), 고궁박물관 야외결혼 80쌍(4점),
-//    영화 '폭설' 100만(4점), 코스피 7일 랠리(3점), 정치·북중 정상회담(제외 대상).
-//    날씨: 12/4 10:00 기상청 육상 특보 없음(서울 6.6도, 최고 12도). 초미세먼지 한 지점 '나쁨'이나 예보·기사 계기 없어 쓰지 않음.
-// 사진: Wikimedia Commons. lanterns.jpg(Bp456x, 퍼블릭 도메인, 2011 서울등축제 청계천), incheongate.jpg(Twotwo2019, CC BY 4.0, 2026-09-10 인천공항 2터미널 출국장·자료 사진).
-// 운영(12/4): 게시 워크플로가 12/1~12/3 하루 1번(09~11:30Z)만 돌아 ES가 11/30 이후 0건 → 오늘 ES 첫 슬롯만 마드리드 09:30대로 옮김(queue.json의 그 항목만 수정).
+// 2026-12-05 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
+//  - 261205-winterrain (TR·ES): 12/5 08:36 "주말 내내 전국에 요란한 비…수도권 최대 100㎜" (AKR20261205019300530),
+//    06:38 "제주 비에 강풍까지…항공편 운항 차질 전망" (AKR20261205010200056), 10:00 "[내주날씨]" (AKR20261205019700530). 모두 기상청 예보 인용.
+//    5~6일 전국 비. 서울·인천·경기 30~80mm(많은 곳 100 이상), 강원 30~100, 전북 50~100(많은 곳 120 이상), 제주 20~80(산지 120 이상).
+//    시간당 20mm 안팎, 순간풍속 시속 55km(초속 15m) 안팎. 6일 최저 7~17도·최고 12~19도(평년 낮 4~11도). 제주 5일 낮 21~23도(평년 12~14도).
+//    제주 강풍 예비특보, 항공기·여객선 차질 가능. 동해안 5일 밤부터 너울. 다음 주 9~10일 비, 9일 오후부터 수도권·강원 눈으로 바뀌는 곳.
+//    점수: 놀라움 2(12월에 100mm·제주 23도) + 시사성 2 + 쓸모 2 + 현지 연결 0 + 그림 2 = 8.
+//  - 261205-barpencil (TR·ES): 12/5 07:00 "'변시냥이' 어떻게 막을까…형광펜·색연필·지우개도 금지" (AKR20261204160700004)
+//    법무부 11/30 제16회 변호사시험 준수사항 공고. 시험 내달 12~13일, 15~16일(나흘). 좌석에는 금속 없는 흑색 연필만, 지우개·메모지·필통·색연필·형광펜 금지.
+//    휴대전화·노트북·스마트워치·밴드·스마트 안경·반지·무선 이어폰은 건물 전체(복도·화장실 포함) 반입 금지. 매 교시 안경 검사, 금속탐지기, 머리·귀 가리기 금지, 담요·방석·핫팩 금지.
+//    배경: 세무사시험·리트(법학적성시험) AI 부정행위. 최근 5년 논술 시험 전수조사 검토. 개인 이름·별명은 쓰지 않음(한 명은 고인).
+//    점수: 놀라움 2(지우개도 금지) + 시사성 2 + 쓸모 0 + 현지 연결 0 + 그림 2 = 6.
+//  - 제외: 한-메르코수르 협상 재개(5점, 정치 인물 포함), 김민재 풀타임(4점), 스트레이 키즈 새 앨범(5점, 쓸 사진 없음), 마운자로 원정구매(11월에 '스시자로'로 이미 다룸),
+//    음주단속 646건(4점), 젠슨 황 청문회·F-16·북한(제외 대상).
+// 사진: Wikimedia Commons. seoulrain.jpg(Tony, CC BY 2.0, 2020-08 서울 양화로 비 오는 밤·자료 사진), pencilpaper.jpg(Thomaseagle, CC BY 3.0, 연필과 종이·자료 사진).
+// 인사이트 반영(12/5): TR 카테고리 점수 1위가 GEZİ(여행 실용) → 오늘 첫 슬롯을 두 언어 모두 여행자용 날씨 정보로 배치.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "4 ARALIK 2026",
+    "date": "5 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -28,99 +28,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261204-lanterns",
-        "hook": "<em>3,83 milyon</em> kişinin gezdiği Seul fener festivali dönüyor",
+        "id": "261205-winterrain",
+        "hook": "Aralıkta Kore'de <em>100 mm</em> yağmur, Jeju'da 23 derece",
         "reel": [
-          "Seul Fener Festivali <b>11 Aralık</b>'ta Cheonggyecheon deresinde başlıyor, <b>31 Ocak</b>'a kadar sürüyor.",
-          "Bu yıl Koreli mobil oyun Cookie Run da var: <b>10 metrelik</b> dev fener kuruluyor.",
-          "Kışın Seul'deysen bir akşamını Cheonggyecheon'a ayır. Gelemeyenler için <b>çevrim içi sergi</b> var."
+          "Kore'de hafta sonu her yerde yağmur var. Seul'de <b>30-80 mm</b>, bazı yerlerde 100 mm üzeri.",
+          "Hava kış için ılık: pazar günü en yüksek <b>12-19 derece</b>. Jeju'da cumartesi 21-23 derece.",
+          "Rüzgâr saatte <b>55 km</b>'ye çıkabilir. Jeju uçuşun varsa yola çıkmadan sefer durumuna bak."
         ],
-        "cat": "GEZİ",
-        "photo": "lanterns.jpg",
+        "cat": "HAVA",
+        "photo": "seoulrain.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: Bp456x / Wikimedia Commons, kamu malı · arşiv, Seul Fener Festivali (2011)",
-        "headline": "Seul Fener Festivali <em>11 Aralık</em>'ta başlıyor: bu yıl Cookie Run da var",
-        "sub": "Geçen yıl 3,83 milyon kişinin gezdiği festival 31 Ocak'a kadar Cheonggyecheon deresinde. Oyun şirketi Devsisters 10 metrelik fenerle katılıyor.",
-        "short": "Seul Fener Festivali başlıyor",
+        "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
+        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · temsili görsel, Seul (2020)",
+        "headline": "Aralıkta yağmur uyarısı: Kore'de hafta sonu <em>100 mm</em>'ye kadar yağış",
+        "sub": "Meteoroloji 5-6 Aralık için tüm ülkede kuvvetli yağmur ve rüzgâr bekliyor. Sıcaklıklar mevsim normallerinin üstünde; Jeju'da 21-23 derece.",
+        "short": "Hafta sonu kuvvetli yağmur",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Oyun şirketi Devsisters <b>4 Aralık</b>'ta duyurdu: Cookie Run, 2026 Seul Fener Festivali'ne özel bir sergiyle katılıyor.",
-              "Festival <b>11 Aralık</b>'tan 31 Ocak'a kadar Seul'ün merkezindeki Cheonggyecheon deresinde. Geçen yıl <b>3,83 milyon</b> kişi gezdi.",
-              "Sergide karakterlerin geleneksel hanji kâğıdından <b>4 feneri</b>, oyundaki koşu parkurunu canlandıran 5 LED heykel ve yeni yıl mesajı taşıyan <b>10 metrelik</b> dev fener var."
+              "Kore Meteoroloji İdaresi'ne göre <b>5-6 Aralık</b> hafta sonu ülke genelinde yağmur var. Yağış cumartesi öğleden sonra tüm ülkeye yayılıyor.",
+              "Beklenen yağış: Seul, Incheon ve Gyeonggi'de <b>30-80 mm</b> (yer yer 100 mm üzeri), Gangwon'da 30-100 mm, Jeonbuk'ta 50-100 mm (yer yer <b>120 mm</b> üzeri).",
+              "Bazı bölgelerde saatte yaklaşık <b>20 mm</b> yağış ve saatte 55 km'yi bulan rüzgâr bekleniyor. Yer yer gök gürültüsü de olabilir."
             ]
           },
           {
             "label": "GİDERSEN BİL",
             "items": [
-              "Festival bir gece etkinliği; fenerler derede sergileniyor. Bu yılın teması: <b>Seul'ün romantizmi, ışığın senfonisi</b>.",
-              "Kore Turizm Örgütü'nün mekânı HiKR Ground'da da aynı tarihlerde Cookie Run işleri gösteriliyor. <b>29 Aralık</b>'tan itibaren 5. katta ayrı bir sergi açılıyor.",
-              "Gelemeyenler için <b>11 Aralık</b>'tan itibaren çevrim içi sergi var: sanal Cheonggyecheon'da yeni yıl dileğini yazıp dilek feneri bırakabilirsin."
+              "Hava kış için ılık. Pazar günü en düşük <b>7-17</b>, en yüksek 12-19 derece. Mevsim normali gündüz 4-11 derece. Jeju'da cumartesi 21-23 derece bekleniyor.",
+              "Jeju için kuvvetli rüzgâr ön uyarısı var. Meteoroloji, uçak ve feribot seferlerinde aksama olabileceğini söylüyor; yola çıkmadan <b>sefer durumunu</b> kontrol et.",
+              "Doğu kıyısında cumartesi gecesinden itibaren yüksek dalga bekleniyor, sahile inme. Gelecek hafta <b>9-10 Aralık</b>'ta yine yağış var; Seul çevresinde kara dönebilir."
             ]
           }
         ],
-        "reelWhy": "Cheonggyecheon, Seul'ün merkezinden geçen dere. Haberde giriş ücreti yazmıyor.",
+        "reelWhy": "Normalde aralıkta gündüz 4-11 derece olur. Gelecek hafta 9-10 Aralık'ta yağış kara dönebilir.",
         "word": {
-          "ko": "축제",
-          "rom": "chukje",
-          "mean": "festival",
-          "exKo": "축제에 가고 싶어요.",
-          "exTr": "Festivale gitmek istiyorum."
+          "ko": "비",
+          "rom": "bi",
+          "mean": "yağmur",
+          "exKo": "비가 와요.",
+          "exTr": "Yağmur yağıyor."
         },
-        "question": "Kışın Seul'e gitsen ilk nereye giderdin?"
+        "question": "Yağmurlu bir günde Seul'de ne yapardın?"
       },
       {
-        "id": "261204-airfare",
-        "hook": "Kore, <em>15 yabancı havayoluna</em> bilet fiyatı cezası kesti",
+        "id": "261205-barpencil",
+        "hook": "Kore'de avukatlık sınavında <em>silgi bile yasak</em>",
         "reel": [
-          "Kore Ulaştırma Bakanlığı <b>15 yabancı havayoluna</b> ikişer milyon won ceza kesti.",
-          "<b>13'ü</b> yakıt ek ücretini ayrı göstermedi. 2'si ödeme adımında ek ücret ekledi.",
-          "Kore'de bilet fiyatı tüm ücretler dahil gösterilmek zorunda. Ödemeden önce <b>toplam tutara</b> bak."
+          "Kore'de avukatlık sınavına girenler yalnızca <b>siyah kurşun kalem</b> kullanabilecek. Silgi ve fosforlu kalem yasak.",
+          "Telefon, akıllı saat ve kulaklık binaya giremiyor. Her oturumdan önce <b>gözlük kontrolü</b> var.",
+          "Sebep: yakın zamanda başka sınavlarda ortaya çıkan <b>yapay zekâlı kopya</b> olayları. Sınav ocakta, dört gün."
         ],
-        "cat": "ULAŞIM",
-        "photo": "incheongate.jpg",
+        "cat": "TOPLUM",
+        "photo": "pencilpaper.jpg",
         "pos": "center top",
         "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: Twotwo2019 / Wikimedia Commons, CC BY 4.0 · temsili görsel, Incheon Havalimanı (2026)",
-        "headline": "Kore'den <em>15 yabancı havayoluna</em> ceza: bilet fiyatı eksik gösterildi",
-        "sub": "Ulaştırma Bakanlığı ilk kapsamlı denetiminde 308 havayolu, seyahat acentesi ve satış acentesini inceledi. Ceza şirket başına 2 milyon won.",
-        "short": "15 havayoluna fiyat cezası",
+        "credit": "Foto: Thomaseagle / Wikimedia Commons, CC BY 3.0 · temsili görsel",
+        "headline": "Yapay zekâlı kopyaya karşı: Kore'de avukatlık sınavında <em>yalnızca kurşun kalem</em>",
+        "sub": "Adalet Bakanlığı ocaktaki sınav için kuralları sıkılaştırdı. Silgi, fosforlu kalem, telefon ve akıllı saat yasak; her oturumdan önce gözlük kontrolü var.",
+        "short": "Sınavda yalnızca kurşun kalem",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Kore Ulaştırma Bakanlığı <b>4 Aralık</b>'ta açıkladı: toplam bilet fiyatını gösterme kuralını çiğneyen 15 yabancı havayoluna ikişer milyon won (yaklaşık <b>1.514 dolar</b>) ceza kesildi.",
-              "Eylül ve ekimde yapılan ilk kapsamlı denetimde <b>308</b> havayolu, seyahat acentesi ve satış acentesi incelendi.",
-              "15 şirketin <b>13'ü</b> yakıt ek ücretini ayrı göstermedi. 2'si ödeme aşamasında toplam tutarın <b>yüzde 0,6'sı</b> kadar ek ücret aldı."
+              "Kore Adalet Bakanlığı <b>30 Kasım</b>'da 16. avukatlık sınavının kurallarını yayımladı. Sınav <b>12-13 ve 15-16 Ocak</b>'ta, dört gün sürecek.",
+              "Adaylar sırada yalnızca metal parçası olmayan <b>siyah kurşun kalem</b> bulundurabilecek. Silgi, not kâğıdı, kalemlik, renkli kalem ve fosforlu kalem yasak.",
+              "Telefon, dizüstü bilgisayar, akıllı saat, akıllı gözlük, akıllı yüzük ve kablosuz kulaklık sınav binasının <b>tamamında</b> yasak: koridor ve tuvalet dahil."
             ]
           },
           {
-            "label": "BİLET ALIRKEN",
+            "label": "NEDEN ÖNEMLİ?",
             "items": [
-              "Kurala göre toplam fiyat; temel ücreti, yakıt ek ücretini, havalimanı kullanım ücretini, çıkış harcını ve diğer hizmet bedellerini <b>birlikte</b> içermeli.",
-              "Bakanlık şirket adı vermedi, yalnızca bölgeleri açıkladı: Avrupa <b>5</b>, Güneydoğu Asya 3, Amerika kıtası 3, Kuzeydoğu Asya 2, Güneybatı Asya 1, Orta Asya 1.",
-              "8 şirket ihlali geçen aya kadar düzeltti. Kalan 7'sinin <b>ocak ayına</b> kadar düzeltmesi bekleniyor. Ödeme ekranındaki son tutarı ilk gördüğün fiyatla karşılaştır."
+              "Kuralların sebebi, yakın zamanda vergi müşavirliği sınavında ve hukuk okulu giriş sınavında ortaya çıkan <b>yapay zekâ destekli kopya</b> olayları.",
+              "Her oturumdan önce <b>akıllı gözlük kontrolü</b> yapılacak. Metal dedektörü kullanılacak; sınav sırasında baş ve kulaklar kapatılamayacak. Battaniye, minder ve ısıtıcı ped de yasak.",
+              "Adaylar amacı anlıyor ama zorlanıyor: onlarca sayfalık dosyaları fosforlu kalemle işaretlemeye alışkınlar. Bakanlık son <b>5 yılın</b> yazılı sınavlarını baştan incelemeyi de değerlendiriyor."
             ]
           }
         ],
-        "reelWhy": "Bakanlık şirket adlarını açıklamadı, yalnızca bölgeleri verdi: 5'i Avrupa'dan.",
+        "reelWhy": "Yasak yalnızca sınav salonu için değil: koridor ve tuvalet dahil bütün bina.",
         "word": {
-          "ko": "항공권",
-          "rom": "hanggonggwon",
-          "mean": "uçak bileti",
-          "exKo": "항공권을 예약했어요.",
-          "exTr": "Uçak bileti ayırttım."
+          "ko": "시험",
+          "rom": "siheom",
+          "mean": "sınav",
+          "exKo": "내일 시험이 있어요.",
+          "exTr": "Yarın sınavım var."
         },
-        "question": "Bilet alırken son ekranda fiyatın arttığını hiç gördün mü?"
+        "question": "Silgisiz bir sınava girer miydin?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "4 DIC 2026",
+    "date": "5 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -130,92 +130,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261204-lanterns",
-        "hook": "Seúl enciende sus faroles el <em>11 de diciembre</em>",
+        "id": "261205-winterrain",
+        "hook": "Corea: <em>100 mm</em> de lluvia en pleno diciembre",
         "reel": [
-          "El Festival de Faroles de Seúl va del <b>11 de diciembre</b> al <b>31 de enero</b>.",
-          "Se celebra en el arroyo Cheonggyecheon. El año pasado fueron <b>3,83 millones</b> de personas.",
-          "Este año se suma Cookie Run con un farol de <b>10 metros</b>. También hay exposición en línea."
+          "Este fin de semana llueve en toda Corea. En Seúl se esperan <b>30 a 80 mm</b>.",
+          "Tiempo templado para diciembre: máximas de <b>12 a 19 grados</b> el domingo. Jeju, 21-23 el sábado.",
+          "Viento de hasta <b>55 km/h</b>. Si vuelas a Jeju, revisa tu vuelo antes de salir."
         ],
-        "cat": "TURISMO",
-        "photo": "lanterns.jpg",
+        "cat": "CLIMA",
+        "photo": "seoulrain.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap",
-        "credit": "Foto: Bp456x / Wikimedia Commons, dominio público · foto de archivo, Festival de Faroles de Seúl (2011)",
-        "headline": "Seúl enciende sus faroles el <em>11 de diciembre</em>, este año con Cookie Run",
-        "sub": "El festival, que el año pasado recibió 3,83 millones de visitas, dura hasta el 31 de enero en el arroyo Cheonggyecheon. Devsisters participa con un farol de 10 metros.",
-        "short": "Festival de Faroles de Seúl",
+        "source": "Agencia Yonhap / Administración Meteorológica de Corea",
+        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa, Seúl (2020)",
+        "headline": "Aviso de lluvia en diciembre: Corea espera hasta <em>100 mm</em> este fin de semana",
+        "sub": "La agencia meteorológica prevé lluvia fuerte y viento en todo el país el 5 y 6 de diciembre. Las temperaturas están por encima de lo normal: 21 a 23 grados en Jeju.",
+        "short": "Fin de semana de lluvia fuerte",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "La empresa de videojuegos Devsisters anunció el <b>4 de diciembre</b> que Cookie Run participará con una muestra especial en el Festival de Faroles de Seúl 2026.",
-              "El festival va del <b>11 de diciembre</b> al 31 de enero en el arroyo Cheonggyecheon, en el centro de Seúl. El año pasado lo visitaron <b>3,83 millones</b> de personas.",
-              "La muestra tiene <b>4 faroles</b> de papel tradicional hanji con los personajes, 5 esculturas LED que recrean el recorrido del juego y un farol de <b>10 metros</b> con un mensaje de Año Nuevo."
+              "Según la Administración Meteorológica de Corea, el fin de semana del <b>5 y 6 de diciembre</b> llueve en todo el país. La lluvia se extiende a todo el territorio desde la tarde del sábado.",
+              "Lluvia prevista: <b>30 a 80 mm</b> en Seúl, Incheon y Gyeonggi (más de 100 mm en algunos puntos), 30 a 100 mm en Gangwon y 50 a 100 mm en Jeonbuk (más de <b>120 mm</b>).",
+              "En algunas zonas pueden caer unos <b>20 mm por hora</b>, con viento de hasta 55 km/h y tormentas eléctricas aisladas."
             ]
           },
           {
             "label": "SI VAS A IR",
             "items": [
-              "Es un evento nocturno: los faroles se exponen en el arroyo. El lema de este año es <b>«El romance de Seúl: sinfonía de luz»</b>.",
-              "HiKR Ground, el espacio de la Organización de Turismo de Corea, también muestra obras de Cookie Run en las mismas fechas. Desde el <b>29 de diciembre</b> abre una exposición en su quinto piso.",
-              "Si no puedes ir, desde el <b>11 de diciembre</b> hay una exposición en línea: en un Cheonggyecheon virtual puedes escribir tu deseo de Año Nuevo y soltar un farol."
+              "Templado para diciembre. El domingo: mínimas de <b>7 a 17 grados</b> y máximas de 12 a 19. Lo normal de día son 4 a 11. En Jeju se esperan 21 a 23 grados el sábado.",
+              "Jeju tiene aviso previo por viento fuerte. La agencia meteorológica advierte de posibles alteraciones en vuelos y ferris: <b>revisa el estado de tu viaje</b> antes de salir.",
+              "En la costa este se espera oleaje alto desde la noche del sábado; evita la playa. El <b>9 y 10 de diciembre</b> vuelve la lluvia y cerca de Seúl puede convertirse en nieve."
             ]
           }
         ],
-        "reelWhy": "Cheonggyecheon es un arroyo que cruza el centro de Seúl. La noticia no indica precio de entrada.",
+        "reelWhy": "Lo normal en diciembre son 4 a 11 grados de día. El 9 y 10 la lluvia puede volverse nieve.",
         "word": {
-          "ko": "축제",
-          "rom": "chukje",
-          "mean": "festival",
-          "exKo": "축제에 가고 싶어요.",
-          "exTr": "Quiero ir al festival."
+          "ko": "비",
+          "rom": "bi",
+          "mean": "lluvia",
+          "exKo": "비가 와요.",
+          "exTr": "Está lloviendo."
         },
-        "question": "Si fueras a Seúl en invierno, ¿qué harías primero?"
+        "question": "¿Qué harías en Seúl en un día de lluvia?"
       },
       {
-        "id": "261204-airfare",
-        "hook": "Corea multa a <em>15 aerolíneas extranjeras</em> por sus precios",
+        "id": "261205-barpencil",
+        "hook": "Examen en Corea: prohibida <em>hasta la goma de borrar</em>",
         "reel": [
-          "El Ministerio de Transporte multó a <b>15 aerolíneas extranjeras</b> con 2 millones de wones cada una.",
-          "<b>13</b> no mostraron aparte el recargo por combustible. 2 sumaron un cargo al pagar.",
-          "En Corea el precio debe incluir todos los cargos. Antes de pagar, revisa el <b>total</b>."
+          "En el examen de abogacía de Corea solo se permite un <b>lápiz negro</b>.",
+          "Prohibidos: goma de borrar, resaltadores, teléfonos y relojes inteligentes. Hay <b>revisión de gafas</b> en cada sesión.",
+          "El motivo: casos recientes de <b>trampas con IA</b> en otros exámenes. Será en enero, cuatro días."
         ],
-        "cat": "TRANSPORTE",
-        "photo": "incheongate.jpg",
+        "cat": "SOCIEDAD",
+        "photo": "pencilpaper.jpg",
         "pos": "center top",
         "source": "Agencia Yonhap",
-        "credit": "Foto: Twotwo2019 / Wikimedia Commons, CC BY 4.0 · imagen ilustrativa, aeropuerto de Incheon (2026)",
-        "headline": "Corea multa a <em>15 aerolíneas extranjeras</em> por no mostrar bien el precio",
-        "sub": "El Ministerio de Transporte revisó a 308 aerolíneas, agencias de viajes y agentes de ventas en su primera inspección general. La multa: 2 millones de wones por empresa.",
-        "short": "Multa a 15 aerolíneas",
+        "credit": "Foto: Thomaseagle / Wikimedia Commons, CC BY 3.0 · imagen ilustrativa",
+        "headline": "Examen de abogacía en Corea: <em>solo lápiz negro</em>, por las trampas con IA",
+        "sub": "El Ministerio de Justicia endureció las reglas del examen de enero. Prohibidos la goma de borrar, los resaltadores, el teléfono y el reloj inteligente; habrá revisión de gafas en cada sesión.",
+        "short": "Examen: solo lápiz negro",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "El Ministerio de Transporte de Corea informó el <b>4 de diciembre</b> que multó a 15 aerolíneas extranjeras con 2 millones de wones cada una (unos <b>1.514 dólares</b>) por incumplir la norma de mostrar el precio total.",
-              "Fue su primera inspección general: entre septiembre y octubre revisó a <b>308</b> aerolíneas, agencias de viajes y agentes de ventas.",
-              "De las 15, <b>13</b> no mostraron por separado el recargo por combustible. Las otras 2 cobraron al pagar un cargo extra del <b>0,6 %</b> del total."
+              "El Ministerio de Justicia de Corea publicó el <b>30 de noviembre</b> las reglas del 16.º examen de abogacía. Será el <b>12, 13, 15 y 16 de enero</b>: cuatro días.",
+              "En el pupitre solo se permite un <b>lápiz negro</b> sin partes metálicas. Quedan prohibidos la goma de borrar, el papel para notas, el estuche, los lápices de colores y los resaltadores.",
+              "Teléfonos, portátiles, relojes, gafas y anillos inteligentes y auriculares inalámbricos están prohibidos en <b>todo el edificio</b>, incluidos pasillos y baños."
             ]
           },
           {
-            "label": "AL COMPRAR TU VUELO",
+            "label": "¿POR QUÉ IMPORTA?",
             "items": [
-              "Según la norma, el precio total incluye la tarifa base, el recargo por combustible, la tasa de aeropuerto, la tasa de salida y los demás cargos de servicio, <b>todo junto</b>.",
-              "El ministerio no dio nombres, solo regiones: Europa <b>5</b>, Sudeste Asiático 3, América 3, Noreste de Asia 2, Suroeste de Asia 1 y Asia Central 1.",
-              "8 aerolíneas ya lo corrigieron el mes pasado. Se espera que las otras 7 lo hagan antes de <b>enero</b>. En la pantalla de pago, compara el total con el primer precio que viste."
+              "Las reglas llegan tras casos recientes de <b>trampas con ayuda de IA</b> en el examen de asesor fiscal y en la prueba de acceso a las escuelas de derecho.",
+              "Antes de cada sesión habrá <b>revisión de gafas inteligentes</b>. Se usarán detectores de metales y no se podrá cubrir la cabeza ni las orejas. Tampoco se permiten mantas, cojines ni calentadores de manos.",
+              "Los aspirantes entienden el motivo, pero les cuesta: suelen marcar con resaltador expedientes de decenas de páginas. El ministerio también estudia revisar los exámenes escritos de los últimos <b>5 años</b>."
             ]
           }
         ],
-        "reelWhy": "El ministerio no publicó los nombres, solo las regiones: 5 son de Europa y 3 de América.",
+        "reelWhy": "La prohibición no es solo en el aula: vale para todo el edificio, pasillos y baños incluidos.",
         "word": {
-          "ko": "항공권",
-          "rom": "hanggonggwon",
-          "mean": "boleto (billete) de avión",
-          "exKo": "항공권을 예약했어요.",
-          "exTr": "Reservé un boleto de avión."
+          "ko": "시험",
+          "rom": "siheom",
+          "mean": "examen",
+          "exKo": "내일 시험이 있어요.",
+          "exTr": "Mañana tengo un examen."
         },
-        "question": "¿Te ha subido el precio de un vuelo justo al pagar?"
+        "question": "¿Harías un examen sin goma de borrar?"
       }
     ]
   }
