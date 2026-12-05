@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-04T20:54:49+00:00",
+ "collected_at": "2026-12-05T07:51:40+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,11 +9,11 @@
     "media_count": 24
    },
    "account_day": {
-    "reach": 174,
-    "views": 186,
+    "reach": 223,
+    "views": 238,
     "accounts_engaged": 2,
     "total_interactions": 3,
-    "profile_views": 0,
+    "profile_views": 1,
     "follows_and_unfollows": null
    },
    "media": [
@@ -27,15 +27,15 @@
      "like_count": 1,
      "comments_count": 0,
      "metrics": {
-      "reach": 69,
-      "views": 89,
+      "reach": 118,
+      "views": 128,
       "saved": 0,
       "shares": 1,
       "likes": 1,
       "comments": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 4191,
-      "ig_reels_video_view_total_time": 276656
+      "ig_reels_avg_watch_time": 4155,
+      "ig_reels_video_view_total_time": 473714
      }
     },
     {
@@ -529,17 +529,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 52
+    "media_count": 53
    },
    "account_day": {
-    "reach": 1,
-    "views": 1,
-    "accounts_engaged": 0,
-    "total_interactions": 0,
+    "reach": 110,
+    "views": 118,
+    "accounts_engaged": 1,
+    "total_interactions": 1,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18112682753578832",
+     "key": "es/261204-airfare/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-04T23:13:16+0000",
+     "permalink": "https://www.instagram.com/reel/Dgi22rLhrH6/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 109,
+      "views": 118,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4866,
+      "ig_reels_video_view_total_time": 530426
+     }
+    },
     {
      "id": "18653089780049747",
      "key": "es/261130-icerink/reel",
