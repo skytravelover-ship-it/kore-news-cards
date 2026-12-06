@@ -1,24 +1,24 @@
-// 2026-12-05 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
-//  - 261205-winterrain (TR·ES): 12/5 08:36 "주말 내내 전국에 요란한 비…수도권 최대 100㎜" (AKR20261205019300530),
-//    06:38 "제주 비에 강풍까지…항공편 운항 차질 전망" (AKR20261205010200056), 10:00 "[내주날씨]" (AKR20261205019700530). 모두 기상청 예보 인용.
-//    5~6일 전국 비. 서울·인천·경기 30~80mm(많은 곳 100 이상), 강원 30~100, 전북 50~100(많은 곳 120 이상), 제주 20~80(산지 120 이상).
-//    시간당 20mm 안팎, 순간풍속 시속 55km(초속 15m) 안팎. 6일 최저 7~17도·최고 12~19도(평년 낮 4~11도). 제주 5일 낮 21~23도(평년 12~14도).
-//    제주 강풍 예비특보, 항공기·여객선 차질 가능. 동해안 5일 밤부터 너울. 다음 주 9~10일 비, 9일 오후부터 수도권·강원 눈으로 바뀌는 곳.
-//    점수: 놀라움 2(12월에 100mm·제주 23도) + 시사성 2 + 쓸모 2 + 현지 연결 0 + 그림 2 = 8.
-//  - 261205-barpencil (TR·ES): 12/5 07:00 "'변시냥이' 어떻게 막을까…형광펜·색연필·지우개도 금지" (AKR20261204160700004)
-//    법무부 11/30 제16회 변호사시험 준수사항 공고. 시험 내달 12~13일, 15~16일(나흘). 좌석에는 금속 없는 흑색 연필만, 지우개·메모지·필통·색연필·형광펜 금지.
-//    휴대전화·노트북·스마트워치·밴드·스마트 안경·반지·무선 이어폰은 건물 전체(복도·화장실 포함) 반입 금지. 매 교시 안경 검사, 금속탐지기, 머리·귀 가리기 금지, 담요·방석·핫팩 금지.
-//    배경: 세무사시험·리트(법학적성시험) AI 부정행위. 최근 5년 논술 시험 전수조사 검토. 개인 이름·별명은 쓰지 않음(한 명은 고인).
-//    점수: 놀라움 2(지우개도 금지) + 시사성 2 + 쓸모 0 + 현지 연결 0 + 그림 2 = 6.
-//  - 제외: 한-메르코수르 협상 재개(5점, 정치 인물 포함), 김민재 풀타임(4점), 스트레이 키즈 새 앨범(5점, 쓸 사진 없음), 마운자로 원정구매(11월에 '스시자로'로 이미 다룸),
-//    음주단속 646건(4점), 젠슨 황 청문회·F-16·북한(제외 대상).
-// 사진: Wikimedia Commons. seoulrain.jpg(Tony, CC BY 2.0, 2020-08 서울 양화로 비 오는 밤·자료 사진), pencilpaper.jpg(Thomaseagle, CC BY 3.0, 연필과 종이·자료 사진).
-// 인사이트 반영(12/5): TR 카테고리 점수 1위가 GEZİ(여행 실용) → 오늘 첫 슬롯을 두 언어 모두 여행자용 날씨 정보로 배치.
+// 2026-12-06 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
+//  - 261206-namdaemun (TR·ES): 12/6 07:00 "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나" (AKR20261205044700004)
+//    신한카드: 올해 1~9월 남대문시장 자유상가 일대 관광 연관업종 외국인 카드 매출 95억1,400만 → 157억5,800만원(작년 동기 대비 +65.6%).
+//    1~8월 주말·공휴일 카드 결제 건수 2024년 동기 대비 20대 이하 +44%, 30대 +53%. 스카프 6장 1만원 상인이 SNS 화제(11/13에 다룬 상인, 오늘은 상권·임대료 관점).
+//    잘 팔리는 것: 호떡·만두·꽈배기, 1만원 이하 소품, 때수건·스카프. 옷·가방은 매출 증가 미미, 바깥 골목은 예전과 같음.
+//    13년 차 상인이 약국 입점 이유로 퇴거 요구받음. 부동산중개사무소 두 곳은 월세 상승 추세가 뚜렷하다고 보기 어렵다는 평가. 명동 약국 2024년 초 13곳 → 올해 25곳 신규, 총 49곳.
+//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(관광지·가격) + 현지 연결 0 + 그림 2 = 6.
+//  - 261206-meringue (TR·ES): 12/6 07:00 "'반차 쓰고 오픈런'…두바이초콜릿 잇는 '머랭롤'에 유통가 총력" (AKR20261205031800030)
+//    12/4 신세계백화점 강남점 스위트파크 팝업: 오전 10시30분 첫 판매 300개가 2시간여 만에 매진, 오후 2시 2차 판매 전 60여 명 대기. 오후 반차 내고 온 직장인 사례.
+//    구글 트렌드 검색 관심도 11/21 11 → 12/4 100(기간 최고, 제목 '2주 새 9배'). 한 조각 1만~1만3천원. 강남점 팝업 12/4~12/19.
+//    10월 말 서울 동대문구 디저트 가게 영상으로 시작. GS25 시제품 테스트, 이마트24·CU 검토. 과제는 머랭 시트 파손 방지·바삭함 유지.
+//    점수: 놀라움 2 + 시사성 2 + 쓸모 1(가격·파는 곳) + 현지 연결 0 + 그림 2 = 7.
+//  - 제외: 12월 강수량 기록·대설에 비(7점이지만 어제 겨울비를 이미 다룸), 금융자산 10억 이상 54만5천명(5점), AI 아이돌(4점, 쓸 사진 없음),
+//    이재성 결승골(4점), 한-메르코수르 협상 재개(5점, 어제도 제외), 제주 52편 결항(어제 예고한 내용의 결과, 5점), 정치·북한·재판 기사(제외 대상).
+// 사진: Wikimedia Commons. namdaemunalley.jpg(ccfarmer, CC BY 3.0, 2011-12 남대문시장 골목·자료 사진), pavlova.jpg(brett jordan, CC BY 2.0, 2011 파블로바·자료 사진, 머랭롤 아님).
+// 인사이트 반영(12/6): TR 카테고리 점수 1위 GEZİ(5개, 17.3) 유지 → 첫 슬롯에 여행지 뉴스(남대문시장)를 두고, '왜 중요한가' 장을 "GİDERSEN BİL / SI VAS A IR"(가면 알아둘 것)로 실용화.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "5 ARALIK 2026",
+    "date": "6 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -28,99 +28,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261205-winterrain",
-        "hook": "Aralıkta Kore'de <em>100 mm</em> yağmur, Jeju'da 23 derece",
+        "id": "261206-namdaemun",
+        "hook": "Seul'de Namdaemun Pazarı'nda turist harcaması <em>yüzde 65</em> arttı",
         "reel": [
-          "Kore'de hafta sonu her yerde yağmur var. Seul'de <b>30-80 mm</b>, bazı yerlerde 100 mm üzeri.",
-          "Hava kış için ılık: pazar günü en yüksek <b>12-19 derece</b>. Jeju'da cumartesi 21-23 derece.",
-          "Rüzgâr saatte <b>55 km</b>'ye çıkabilir. Jeju uçuşun varsa yola çıkmadan sefer durumuna bak."
+          "Namdaemun Pazarı'nda yabancıların kartla harcaması ocak-eylül döneminde <b>yüzde 65,6</b> arttı.",
+          "Pazarın yıldızı sosyal medyada ünlenen bir satıcı: <b>6 eşarp 10.000 won</b>.",
+          "Esnaf kiraların arttığını söylüyor. Bir dükkân sahibinden, yerine <b>eczane</b> açılsın diye çıkması istendi."
         ],
-        "cat": "HAVA",
-        "photo": "seoulrain.jpg",
+        "cat": "GEZİ",
+        "photo": "namdaemunalley.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
-        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · temsili görsel, Seul (2020)",
-        "headline": "Aralıkta yağmur uyarısı: Kore'de hafta sonu <em>100 mm</em>'ye kadar yağış",
-        "sub": "Meteoroloji 5-6 Aralık için tüm ülkede kuvvetli yağmur ve rüzgâr bekliyor. Sıcaklıklar mevsim normallerinin üstünde; Jeju'da 21-23 derece.",
-        "short": "Hafta sonu kuvvetli yağmur",
+        "source": "Yonhap Haber Ajansı / Shinhan Card",
+        "credit": "Foto: ccfarmer / Wikimedia Commons, CC BY 3.0 · temsili görsel, Namdaemun Pazarı (2011)",
+        "headline": "Namdaemun Pazarı'nda turist akını: yabancı harcaması <em>yüzde 65,6</em> arttı",
+        "sub": "Seul'ün geleneksel pazarı sosyal medya sayesinde yeniden canlandı. Esnaf ise artan kiralardan ve yerini kaybetmekten endişeli.",
+        "short": "Namdaemun'da turist akını",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Kore Meteoroloji İdaresi'ne göre <b>5-6 Aralık</b> hafta sonu ülke genelinde yağmur var. Yağış cumartesi öğleden sonra tüm ülkeye yayılıyor.",
-              "Beklenen yağış: Seul, Incheon ve Gyeonggi'de <b>30-80 mm</b> (yer yer 100 mm üzeri), Gangwon'da 30-100 mm, Jeonbuk'ta 50-100 mm (yer yer <b>120 mm</b> üzeri).",
-              "Bazı bölgelerde saatte yaklaşık <b>20 mm</b> yağış ve saatte 55 km'yi bulan rüzgâr bekleniyor. Yer yer gök gürültüsü de olabilir."
+              "Shinhan Card verilerine göre Namdaemun Pazarı'nda Jayu Sangga çevresinde yabancıların turizmle ilgili kart harcaması <b>ocak-eylül</b> döneminde yaklaşık 9,5 milyar wondan <b>15,8 milyar wona</b> çıktı: yüzde 65,6 artış.",
+              "Pazarı yeniden gündeme getirenlerden biri, esprili satışlarıyla sosyal medyada ünlenen bir eşarp satıcısı. Fiyatı: <b>6 eşarp 10.000 won</b>.",
+              "Gençler de geliyor. Ocak-ağustos döneminde hafta sonu ve tatil günlerindeki kartlı ödeme sayısı 2024'e göre 20'li yaşlar ve altında <b>yüzde 44</b>, 30'lu yaşlarda yüzde 53 arttı."
             ]
           },
           {
             "label": "GİDERSEN BİL",
             "items": [
-              "Hava kış için ılık. Pazar günü en düşük <b>7-17</b>, en yüksek 12-19 derece. Mevsim normali gündüz 4-11 derece. Jeju'da cumartesi 21-23 derece bekleniyor.",
-              "Jeju için kuvvetli rüzgâr ön uyarısı var. Meteoroloji, uçak ve feribot seferlerinde aksama olabileceğini söylüyor; yola çıkmadan <b>sefer durumunu</b> kontrol et.",
-              "Doğu kıyısında cumartesi gecesinden itibaren yüksek dalga bekleniyor, sahile inme. Gelecek hafta <b>9-10 Aralık</b>'ta yine yağış var; Seul çevresinde kara dönebilir."
+              "En çok satanlar hemen yenen sokak lezzetleri ve <b>10.000 wonun altındaki</b> küçük ürünler: hotteok, mandu, burgulu çörek, eşarp ve kese.",
+              "Esnafa göre kalabalık pazarın merkezinde toplanıyor. Giysi ve çanta dükkânlarında satışlar pek artmadı; arka sokaklar eskisi gibi sakin.",
+              "Esnaf kiraların arttığını söylüyor; emlakçılar belirgin bir artış görmüyor. 13 yıllık bir dükkân sahibinden, yerine eczane açılacağı için çıkması istendi. Komşu Myeongdong'da eczane sayısı 2024 başında <b>13</b>'tü, şimdi 49."
             ]
           }
         ],
-        "reelWhy": "Normalde aralıkta gündüz 4-11 derece olur. Gelecek hafta 9-10 Aralık'ta yağış kara dönebilir.",
+        "reelWhy": "Komşu Myeongdong'da 2024 başında 13 eczane vardı. Bugün 49.",
         "word": {
-          "ko": "비",
-          "rom": "bi",
-          "mean": "yağmur",
-          "exKo": "비가 와요.",
-          "exTr": "Yağmur yağıyor."
+          "ko": "시장",
+          "rom": "sijang",
+          "mean": "pazar",
+          "exKo": "시장에 가요.",
+          "exTr": "Pazara gidiyorum."
         },
-        "question": "Yağmurlu bir günde Seul'de ne yapardın?"
+        "question": "Seul'e gitsen Namdaemun Pazarı'ndan ne alırdın?"
       },
       {
-        "id": "261205-barpencil",
-        "hook": "Kore'de avukatlık sınavında <em>silgi bile yasak</em>",
+        "id": "261206-meringue",
+        "hook": "Kore'nin yeni tatlı çılgınlığı: <em>2 saatte 300</em> beze rulosu",
         "reel": [
-          "Kore'de avukatlık sınavına girenler yalnızca <b>siyah kurşun kalem</b> kullanabilecek. Silgi ve fosforlu kalem yasak.",
-          "Telefon, akıllı saat ve kulaklık binaya giremiyor. Her oturumdan önce <b>gözlük kontrolü</b> var.",
-          "Sebep: yakın zamanda başka sınavlarda ortaya çıkan <b>yapay zekâlı kopya</b> olayları. Sınav ocakta, dört gün."
+          "Seul'de bir mağazada <b>300 beze rulosu</b> yaklaşık iki saatte tükendi.",
+          "Tatlı beze, krema ve meyveden yapılıyor. Bir dilimi <b>10.000-13.000 won</b>.",
+          "Arama ilgisi iki haftada <b>9 kat</b> arttı. Market zinciri GS25 kendi versiyonunu deniyor."
         ],
-        "cat": "TOPLUM",
-        "photo": "pencilpaper.jpg",
+        "cat": "LEZZET",
+        "photo": "pavlova.jpg",
         "pos": "center top",
         "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: Thomaseagle / Wikimedia Commons, CC BY 3.0 · temsili görsel",
-        "headline": "Yapay zekâlı kopyaya karşı: Kore'de avukatlık sınavında <em>yalnızca kurşun kalem</em>",
-        "sub": "Adalet Bakanlığı ocaktaki sınav için kuralları sıkılaştırdı. Silgi, fosforlu kalem, telefon ve akıllı saat yasak; her oturumdan önce gözlük kontrolü var.",
-        "short": "Sınavda yalnızca kurşun kalem",
+        "credit": "Foto: brett jordan / Wikimedia Commons, CC BY 2.0 · temsili görsel (pavlova)",
+        "headline": "Dubai çikolatasından sonra sıra beze rulosunda: <em>300 adet 2 saatte</em> tükendi",
+        "sub": "Kore'de yeni tatlı modası beze rulosu. Mağazalarda açılış kuyruğu var; bir dilimi 10.000-13.000 won.",
+        "short": "Yeni moda: beze rulosu",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Kore Adalet Bakanlığı <b>30 Kasım</b>'da 16. avukatlık sınavının kurallarını yayımladı. Sınav <b>12-13 ve 15-16 Ocak</b>'ta, dört gün sürecek.",
-              "Adaylar sırada yalnızca metal parçası olmayan <b>siyah kurşun kalem</b> bulundurabilecek. Silgi, not kâğıdı, kalemlik, renkli kalem ve fosforlu kalem yasak.",
-              "Telefon, dizüstü bilgisayar, akıllı saat, akıllı gözlük, akıllı yüzük ve kablosuz kulaklık sınav binasının <b>tamamında</b> yasak: koridor ve tuvalet dahil."
+              "<b>4 Aralık</b>'ta Seul'de Shinsegae mağazasının Gangnam şubesindeki geçici bir tatlı standı satışa <b>300 beze rulosu</b> ile başladı. Hepsi yaklaşık iki saatte tükendi.",
+              "Öğleden sonraki ikinci satış için <b>60'tan fazla</b> kişi sıraya girdi. Bir ofis çalışanı, tatlıyı alabilmek için yarım gün izin kullandığını söyledi.",
+              "Google Trends'e göre Kore'de 'beze rulosu' aramalarının ilgi puanı 21 Kasım'da <b>11</b>'di; 4 Aralık'ta dönemin en yükseği olan 100'e çıktı."
             ]
           },
           {
             "label": "NEDEN ÖNEMLİ?",
             "items": [
-              "Kuralların sebebi, yakın zamanda vergi müşavirliği sınavında ve hukuk okulu giriş sınavında ortaya çıkan <b>yapay zekâ destekli kopya</b> olayları.",
-              "Her oturumdan önce <b>akıllı gözlük kontrolü</b> yapılacak. Metal dedektörü kullanılacak; sınav sırasında baş ve kulaklar kapatılamayacak. Battaniye, minder ve ısıtıcı ped de yasak.",
-              "Adaylar amacı anlıyor ama zorlanıyor: onlarca sayfalık dosyaları fosforlu kalemle işaretlemeye alışkınlar. Bakanlık son <b>5 yılın</b> yazılı sınavlarını baştan incelemeyi de değerlendiriyor."
+              "Beze rulosu, ince pişirilmiş beze tabakasına krema ve meyve konup sarılarak yapılıyor: pavlova tatlısının rulo hâli. Bir dilimi <b>10.000-13.000 won</b>.",
+              "Akım ekim sonunda Seul'deki bir tatlıcının videosuyla başladı. Shinsegae'nin Gangnam şubesindeki stant <b>19 Aralık</b>'a kadar açık.",
+              "Market zincirleri de yarışta: GS25 deneme ürününü test ediyor, CU ve Emart24 değerlendiriyor. Zorluk, ince bezenin taşınırken <b>kırılmaması</b> ve çıtırlığını koruması."
             ]
           }
         ],
-        "reelWhy": "Yasak yalnızca sınav salonu için değil: koridor ve tuvalet dahil bütün bina.",
+        "reelWhy": "Kore'de tatlı modaları hızla değişiyor: önce Dubai çikolatası, şimdi beze rulosu.",
         "word": {
-          "ko": "시험",
-          "rom": "siheom",
-          "mean": "sınav",
-          "exKo": "내일 시험이 있어요.",
-          "exTr": "Yarın sınavım var."
+          "ko": "줄",
+          "rom": "jul",
+          "mean": "sıra, kuyruk",
+          "exKo": "줄을 서요.",
+          "exTr": "Sıraya giriyorum."
         },
-        "question": "Silgisiz bir sınava girer miydin?"
+        "question": "Bir tatlı için kaç dakika sıra beklersin?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "5 DIC 2026",
+    "date": "6 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -130,92 +130,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261205-winterrain",
-        "hook": "Corea: <em>100 mm</em> de lluvia en pleno diciembre",
+        "id": "261206-namdaemun",
+        "hook": "El gasto de turistas en Namdaemun sube <em>65 %</em>",
         "reel": [
-          "Este fin de semana llueve en toda Corea. En Seúl se esperan <b>30 a 80 mm</b>.",
-          "Tiempo templado para diciembre: máximas de <b>12 a 19 grados</b> el domingo. Jeju, 21-23 el sábado.",
-          "Viento de hasta <b>55 km/h</b>. Si vuelas a Jeju, revisa tu vuelo antes de salir."
+          "En el mercado de Namdaemun, en Seúl, el gasto extranjero con tarjeta subió <b>65,6 %</b>.",
+          "La estrella es un vendedor viral: <b>6 pañuelos por 10.000 wones</b>.",
+          "Los comerciantes dicen que el alquiler sube. A uno le pidieron irse por una <b>farmacia</b>."
         ],
-        "cat": "CLIMA",
-        "photo": "seoulrain.jpg",
+        "cat": "TURISMO",
+        "photo": "namdaemunalley.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Administración Meteorológica de Corea",
-        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa, Seúl (2020)",
-        "headline": "Aviso de lluvia en diciembre: Corea espera hasta <em>100 mm</em> este fin de semana",
-        "sub": "La agencia meteorológica prevé lluvia fuerte y viento en todo el país el 5 y 6 de diciembre. Las temperaturas están por encima de lo normal: 21 a 23 grados en Jeju.",
-        "short": "Fin de semana de lluvia fuerte",
+        "source": "Agencia Yonhap / Shinhan Card",
+        "credit": "Foto: ccfarmer / Wikimedia Commons, CC BY 3.0 · imagen ilustrativa, mercado de Namdaemun (2011)",
+        "headline": "Seúl: el gasto de turistas en el mercado de Namdaemun sube <em>65,6 %</em>",
+        "sub": "El mercado tradicional revive gracias a las redes sociales. Sus comerciantes temen el alza de los alquileres y perder sus locales.",
+        "short": "Auge turístico en Namdaemun",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "Según la Administración Meteorológica de Corea, el fin de semana del <b>5 y 6 de diciembre</b> llueve en todo el país. La lluvia se extiende a todo el territorio desde la tarde del sábado.",
-              "Lluvia prevista: <b>30 a 80 mm</b> en Seúl, Incheon y Gyeonggi (más de 100 mm en algunos puntos), 30 a 100 mm en Gangwon y 50 a 100 mm en Jeonbuk (más de <b>120 mm</b>).",
-              "En algunas zonas pueden caer unos <b>20 mm por hora</b>, con viento de hasta 55 km/h y tormentas eléctricas aisladas."
+              "Según Shinhan Card, el gasto extranjero con tarjeta en comercios turísticos de la zona de Jayu Sangga, en Namdaemun, pasó de unos 9.500 a <b>15.800 millones de wones</b> entre enero y septiembre: 65,6 % más.",
+              "Uno de los motivos es un vendedor de pañuelos que se hizo viral por su humor. Su oferta: <b>6 pañuelos por 10.000 wones</b>.",
+              "Llegan más jóvenes: de enero a agosto, los pagos con tarjeta en fines de semana y festivos subieron <b>44 %</b> en menores de 30 y 53 % en treintañeros frente a 2024."
             ]
           },
           {
             "label": "SI VAS A IR",
             "items": [
-              "Templado para diciembre. El domingo: mínimas de <b>7 a 17 grados</b> y máximas de 12 a 19. Lo normal de día son 4 a 11. En Jeju se esperan 21 a 23 grados el sábado.",
-              "Jeju tiene aviso previo por viento fuerte. La agencia meteorológica advierte de posibles alteraciones en vuelos y ferris: <b>revisa el estado de tu viaje</b> antes de salir.",
-              "En la costa este se espera oleaje alto desde la noche del sábado; evita la playa. El <b>9 y 10 de diciembre</b> vuelve la lluvia y cerca de Seúl puede convertirse en nieve."
+              "Lo que más se vende: comida callejera y artículos de menos de <b>10.000 wones</b>, como hotteok, mandu, rosquillas trenzadas, pañuelos y guantes exfoliantes.",
+              "Según los comerciantes, la gente se concentra en la calle central. Las tiendas de ropa y bolsos venden casi lo mismo y los callejones siguen tranquilos.",
+              "Los comerciantes dicen que el alquiler sube; las inmobiliarias no ven un alza clara. A un vendedor le pidieron irse por una farmacia. En el vecino Myeongdong había <b>13</b> farmacias a inicios de 2024; hoy, 49."
             ]
           }
         ],
-        "reelWhy": "Lo normal en diciembre son 4 a 11 grados de día. El 9 y 10 la lluvia puede volverse nieve.",
+        "reelWhy": "En el vecino Myeongdong había 13 farmacias a inicios de 2024. Hoy son 49.",
         "word": {
-          "ko": "비",
-          "rom": "bi",
-          "mean": "lluvia",
-          "exKo": "비가 와요.",
-          "exTr": "Está lloviendo."
+          "ko": "시장",
+          "rom": "sijang",
+          "mean": "mercado",
+          "exKo": "시장에 가요.",
+          "exTr": "Voy al mercado."
         },
-        "question": "¿Qué harías en Seúl en un día de lluvia?"
+        "question": "¿Qué comprarías en el mercado de Namdaemun?"
       },
       {
-        "id": "261205-barpencil",
-        "hook": "Examen en Corea: prohibida <em>hasta la goma de borrar</em>",
+        "id": "261206-meringue",
+        "hook": "Postre de moda en Corea: <em>300 en 2 horas</em>",
         "reel": [
-          "En el examen de abogacía de Corea solo se permite un <b>lápiz negro</b>.",
-          "Prohibidos: goma de borrar, resaltadores, teléfonos y relojes inteligentes. Hay <b>revisión de gafas</b> en cada sesión.",
-          "El motivo: casos recientes de <b>trampas con IA</b> en otros exámenes. Será en enero, cuatro días."
+          "En una tienda de Seúl, <b>300 rollos de merengue</b> se agotaron en unas dos horas.",
+          "Lleva merengue, crema y fruta. Una porción cuesta <b>10.000 a 13.000 wones</b>.",
+          "Las búsquedas se multiplicaron por <b>9</b> en dos semanas. La cadena GS25 ya prueba su versión."
         ],
-        "cat": "SOCIEDAD",
-        "photo": "pencilpaper.jpg",
+        "cat": "COMIDA",
+        "photo": "pavlova.jpg",
         "pos": "center top",
         "source": "Agencia Yonhap",
-        "credit": "Foto: Thomaseagle / Wikimedia Commons, CC BY 3.0 · imagen ilustrativa",
-        "headline": "Examen de abogacía en Corea: <em>solo lápiz negro</em>, por las trampas con IA",
-        "sub": "El Ministerio de Justicia endureció las reglas del examen de enero. Prohibidos la goma de borrar, los resaltadores, el teléfono y el reloj inteligente; habrá revisión de gafas en cada sesión.",
-        "short": "Examen: solo lápiz negro",
+        "credit": "Foto: brett jordan / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa (pavlova)",
+        "headline": "Corea hace fila por el rollo de merengue: <em>300 vendidos en dos horas</em>",
+        "sub": "Es el nuevo postre de moda tras el chocolate de Dubái. Hay filas desde la apertura y una porción cuesta de 10.000 a 13.000 wones.",
+        "short": "Furor por el rollo de merengue",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "El Ministerio de Justicia de Corea publicó el <b>30 de noviembre</b> las reglas del 16.º examen de abogacía. Será el <b>12, 13, 15 y 16 de enero</b>: cuatro días.",
-              "En el pupitre solo se permite un <b>lápiz negro</b> sin partes metálicas. Quedan prohibidos la goma de borrar, el papel para notas, el estuche, los lápices de colores y los resaltadores.",
-              "Teléfonos, portátiles, relojes, gafas y anillos inteligentes y auriculares inalámbricos están prohibidos en <b>todo el edificio</b>, incluidos pasillos y baños."
+              "El <b>4 de diciembre</b>, un puesto temporal en los almacenes Shinsegae de Gangnam, en Seúl, abrió con <b>300 rollos de merengue</b>. Se agotaron en unas dos horas.",
+              "Para la segunda venta de la tarde había más de <b>60 personas</b> en la fila. Una persona contó que pidió medio día libre en el trabajo para conseguir el suyo.",
+              "En Google Trends, el interés por 'rollo de merengue' en Corea era de <b>11</b> el 21 de noviembre. El 4 de diciembre llegó a 100, el máximo del periodo."
             ]
           },
           {
             "label": "¿POR QUÉ IMPORTA?",
             "items": [
-              "Las reglas llegan tras casos recientes de <b>trampas con ayuda de IA</b> en el examen de asesor fiscal y en la prueba de acceso a las escuelas de derecho.",
-              "Antes de cada sesión habrá <b>revisión de gafas inteligentes</b>. Se usarán detectores de metales y no se podrá cubrir la cabeza ni las orejas. Tampoco se permiten mantas, cojines ni calentadores de manos.",
-              "Los aspirantes entienden el motivo, pero les cuesta: suelen marcar con resaltador expedientes de decenas de páginas. El ministerio también estudia revisar los exámenes escritos de los últimos <b>5 años</b>."
+              "El rollo de merengue es una lámina fina de merengue horneado, enrollada con crema y fruta: una pavlova en forma de rollo. Una porción cuesta <b>10.000 a 13.000 wones</b>.",
+              "La moda empezó a fines de octubre con el video de una pastelería de Seúl. El puesto de Shinsegae en Gangnam sigue abierto hasta el <b>19 de diciembre</b>.",
+              "Las tiendas de conveniencia también compiten: GS25 prueba un prototipo; CU y Emart24 lo estudian. El reto es que el merengue <b>no se rompa</b> en el transporte y siga crujiente."
             ]
           }
         ],
-        "reelWhy": "La prohibición no es solo en el aula: vale para todo el edificio, pasillos y baños incluidos.",
+        "reelWhy": "En Corea las modas de postres cambian rápido: primero el chocolate de Dubái, ahora el rollo de merengue.",
         "word": {
-          "ko": "시험",
-          "rom": "siheom",
-          "mean": "examen",
-          "exKo": "내일 시험이 있어요.",
-          "exTr": "Mañana tengo un examen."
+          "ko": "줄",
+          "rom": "jul",
+          "mean": "fila",
+          "exKo": "줄을 서요.",
+          "exTr": "Hago fila."
         },
-        "question": "¿Harías un examen sin goma de borrar?"
+        "question": "¿Cuánto tiempo harías fila por un postre?"
       }
     ]
   }
