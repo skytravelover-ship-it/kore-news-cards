@@ -1,22 +1,64 @@
 {
- "collected_at": "2026-12-06T07:39:09+00:00",
+ "collected_at": "2026-12-06T20:35:24+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
-    "followers_count": 0,
+    "followers_count": 1,
     "follows_count": 0,
-    "media_count": 25
+    "media_count": 27
    },
    "account_day": {
-    "reach": 202,
-    "views": 230,
+    "reach": 349,
+    "views": 404,
     "accounts_engaged": 2,
     "total_interactions": 3,
-    "profile_views": 1,
+    "profile_views": 2,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18123058835098511",
+     "key": "tr/261206-meringue/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-06T18:58:56+0000",
+     "permalink": "https://www.instagram.com/reel/DgnjVz4gH82/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 131,
+      "views": 145,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4859,
+      "ig_reels_video_view_total_time": 636654
+     }
+    },
+    {
+     "id": "18123899906060445",
+     "key": "tr/261206-namdaemun/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-06T10:53:32+0000",
+     "permalink": "https://www.instagram.com/reel/DgmryEpgdOT/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 127,
+      "views": 147,
+      "saved": 1,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 4504,
+      "ig_reels_video_view_total_time": 567573
+     }
+    },
     {
      "id": "18119780789470048",
      "key": "tr/261205-winterrain/reel",
@@ -24,18 +66,18 @@
      "product": "REELS",
      "timestamp": "2026-12-05T13:35:29+0000",
      "permalink": "https://www.instagram.com/reel/DgkZh1fhJYC/",
-     "like_count": 0,
+     "like_count": 1,
      "comments_count": 0,
      "metrics": {
-      "reach": 89,
-      "views": 104,
+      "reach": 97,
+      "views": 111,
       "saved": 0,
       "shares": 0,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3274,
-      "ig_reels_video_view_total_time": 298018
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3378,
+      "ig_reels_video_view_total_time": 337876
      }
     },
     {
@@ -195,7 +237,7 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 101,
+      "reach": 102,
       "views": 108,
       "saved": 0,
       "shares": 0,
@@ -216,15 +258,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 106,
-      "views": 119,
+      "reach": 107,
+      "views": 120,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3527,
-      "ig_reels_video_view_total_time": 370348
+      "ig_reels_avg_watch_time": 3529,
+      "ig_reels_video_view_total_time": 374132
      }
     },
     {
@@ -237,15 +279,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 109,
-      "views": 129,
+      "reach": 110,
+      "views": 130,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7016,
-      "ig_reels_video_view_total_time": 743764
+      "ig_reels_avg_watch_time": 6975,
+      "ig_reels_video_view_total_time": 746379
      }
     },
     {
@@ -258,15 +300,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 108,
-      "views": 113,
+      "reach": 109,
+      "views": 114,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5019,
-      "ig_reels_video_view_total_time": 542072
+      "ig_reels_avg_watch_time": 5012,
+      "ig_reels_video_view_total_time": 546401
      }
     },
     {
@@ -300,15 +342,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 112,
-      "views": 118,
+      "reach": 113,
+      "views": 119,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3396,
-      "ig_reels_video_view_total_time": 383812
+      "ig_reels_avg_watch_time": 3479,
+      "ig_reels_video_view_total_time": 396682
      }
     },
     {
@@ -553,10 +595,10 @@
     "media_count": 55
    },
    "account_day": {
-    "reach": 484,
-    "views": 563,
-    "accounts_engaged": 6,
-    "total_interactions": 6,
+    "reach": 881,
+    "views": 1031,
+    "accounts_engaged": 17,
+    "total_interactions": 16,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
@@ -568,18 +610,18 @@
      "product": "REELS",
      "timestamp": "2026-12-06T02:34:50+0000",
      "permalink": "https://www.instagram.com/reel/Dglyt1gzqa4/",
-     "like_count": 1,
+     "like_count": 13,
      "comments_count": 0,
      "metrics": {
-      "reach": 285,
-      "views": 333,
+      "reach": 788,
+      "views": 940,
       "saved": 3,
       "shares": 0,
-      "likes": 1,
+      "likes": 13,
       "comments": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 7012,
-      "ig_reels_video_view_total_time": 2033554
+      "total_interactions": 16,
+      "ig_reels_avg_watch_time": 7637,
+      "ig_reels_video_view_total_time": 6087394
      }
     },
     {
@@ -592,15 +634,15 @@
      "like_count": 1,
      "comments_count": 0,
      "metrics": {
-      "reach": 102,
-      "views": 116,
+      "reach": 103,
+      "views": 117,
       "saved": 0,
       "shares": 0,
       "likes": 1,
       "comments": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 6146,
-      "ig_reels_video_view_total_time": 614693
+      "ig_reels_avg_watch_time": 6260,
+      "ig_reels_video_view_total_time": 638611
      }
     },
     {
@@ -620,8 +662,8 @@
       "likes": 1,
       "comments": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4862,
-      "ig_reels_video_view_total_time": 534870
+      "ig_reels_avg_watch_time": 4822,
+      "ig_reels_video_view_total_time": 535339
      }
     },
     {
