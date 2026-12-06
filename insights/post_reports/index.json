@@ -1156,5 +1156,19 @@
    "ig_reels_video_view_total_time": 562471
   },
   "at": "2026-12-06T02:34:58+00:00"
+ },
+ "es/261205-barpencil/reel": {
+  "metrics": {
+   "reach": 390,
+   "views": 454,
+   "saved": 3,
+   "shares": 0,
+   "likes": 2,
+   "comments": 0,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 7176,
+   "ig_reels_video_view_total_time": 2820438
+  },
+  "at": "2026-12-06T10:53:40+00:00"
  }
 }
