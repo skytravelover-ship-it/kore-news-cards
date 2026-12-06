@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-05T20:33:14+00:00",
+ "collected_at": "2026-12-06T07:39:09+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,8 +9,8 @@
     "media_count": 25
    },
    "account_day": {
-    "reach": 192,
-    "views": 218,
+    "reach": 202,
+    "views": 230,
     "accounts_engaged": 2,
     "total_interactions": 3,
     "profile_views": 1,
@@ -27,15 +27,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 79,
-      "views": 91,
+      "reach": 89,
+      "views": 104,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3171,
-      "ig_reels_video_view_total_time": 253722
+      "ig_reels_avg_watch_time": 3274,
+      "ig_reels_video_view_total_time": 298018
      }
     },
     {
@@ -550,17 +550,59 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 53
+    "media_count": 55
    },
    "account_day": {
-    "reach": 109,
-    "views": 118,
-    "accounts_engaged": 1,
-    "total_interactions": 1,
+    "reach": 484,
+    "views": 563,
+    "accounts_engaged": 6,
+    "total_interactions": 6,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18216668038363620",
+     "key": "es/261205-barpencil/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-06T02:34:50+0000",
+     "permalink": "https://www.instagram.com/reel/Dglyt1gzqa4/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 285,
+      "views": 333,
+      "saved": 3,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 7012,
+      "ig_reels_video_view_total_time": 2033554
+     }
+    },
+    {
+     "id": "18354402889248932",
+     "key": "es/261205-winterrain/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-05T21:30:58+0000",
+     "permalink": "https://www.instagram.com/reel/DglP8Q_OJBO/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 102,
+      "views": 116,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 6146,
+      "ig_reels_video_view_total_time": 614693
+     }
+    },
     {
      "id": "18112682753578832",
      "key": "es/261204-airfare/reel",
@@ -1560,27 +1602,6 @@
      "metrics": {
       "reach": 3,
       "views": 5,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 0,
-      "follows": 0
-     }
-    },
-    {
-     "id": "18117991334013708",
-     "key": "es/halloween/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-10-31T16:35:17+0000",
-     "permalink": "https://www.instagram.com/p/DfKmUytG9Kg/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 3,
-      "views": 6,
       "saved": 0,
       "shares": 0,
       "likes": 0,
