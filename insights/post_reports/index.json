@@ -1184,5 +1184,19 @@
    "ig_reels_video_view_total_time": 567573
   },
   "at": "2026-12-06T18:59:04+00:00"
+ },
+ "tr/261206-meringue/reel": {
+  "metrics": {
+   "reach": 132,
+   "views": 146,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4838,
+   "ig_reels_video_view_total_time": 638666
+  },
+  "at": "2026-12-07T00:53:24+00:00"
  }
 }
