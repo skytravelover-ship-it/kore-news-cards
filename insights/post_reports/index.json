@@ -1198,5 +1198,19 @@
    "ig_reels_video_view_total_time": 638666
   },
   "at": "2026-12-07T00:53:24+00:00"
+ },
+ "es/261206-namdaemun/reel": {
+  "metrics": {
+   "reach": 32,
+   "views": 44,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 8165,
+   "ig_reels_video_view_total_time": 277622
+  },
+  "at": "2026-12-07T09:12:04+00:00"
  }
 }
