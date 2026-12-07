@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-06T20:35:24+00:00",
+ "collected_at": "2026-12-07T08:19:23+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,8 +9,8 @@
     "media_count": 27
    },
    "account_day": {
-    "reach": 349,
-    "views": 404,
+    "reach": 263,
+    "views": 299,
     "accounts_engaged": 2,
     "total_interactions": 3,
     "profile_views": 2,
@@ -27,15 +27,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 131,
-      "views": 145,
+      "reach": 132,
+      "views": 146,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4859,
-      "ig_reels_video_view_total_time": 636654
+      "ig_reels_avg_watch_time": 4838,
+      "ig_reels_video_view_total_time": 638666
      }
     },
     {
@@ -592,17 +592,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 55
+    "media_count": 56
    },
    "account_day": {
-    "reach": 881,
-    "views": 1031,
-    "accounts_engaged": 17,
-    "total_interactions": 16,
+    "reach": 731,
+    "views": 882,
+    "accounts_engaged": 18,
+    "total_interactions": 17,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18419924491083807",
+     "key": "es/261206-namdaemun/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-07T00:53:17+0000",
+     "permalink": "https://www.instagram.com/reel/DgoL5ABBeYd/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 31,
+      "views": 42,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7878,
+      "ig_reels_video_view_total_time": 259996
+     }
+    },
     {
      "id": "18216668038363620",
      "key": "es/261205-barpencil/reel",
@@ -610,18 +631,18 @@
      "product": "REELS",
      "timestamp": "2026-12-06T02:34:50+0000",
      "permalink": "https://www.instagram.com/reel/Dglyt1gzqa4/",
-     "like_count": 13,
+     "like_count": 16,
      "comments_count": 0,
      "metrics": {
-      "reach": 788,
-      "views": 940,
+      "reach": 996,
+      "views": 1191,
       "saved": 3,
-      "shares": 0,
-      "likes": 13,
+      "shares": 1,
+      "likes": 16,
       "comments": 0,
-      "total_interactions": 16,
-      "ig_reels_avg_watch_time": 7637,
-      "ig_reels_video_view_total_time": 6087394
+      "total_interactions": 20,
+      "ig_reels_avg_watch_time": 7875,
+      "ig_reels_video_view_total_time": 7985828
      }
     },
     {
@@ -704,8 +725,8 @@
       "likes": 1,
       "comments": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4251,
-      "ig_reels_video_view_total_time": 454891
+      "ig_reels_avg_watch_time": 4271,
+      "ig_reels_video_view_total_time": 461285
      }
     },
     {
@@ -725,8 +746,8 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 4727,
-      "ig_reels_video_view_total_time": 548438
+      "ig_reels_avg_watch_time": 4717,
+      "ig_reels_video_view_total_time": 551948
      }
     },
     {
@@ -746,8 +767,8 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4514,
-      "ig_reels_video_view_total_time": 36115
+      "ig_reels_avg_watch_time": 4094,
+      "ig_reels_video_view_total_time": 36849
      }
     },
     {
@@ -1630,27 +1651,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 2682,
       "ig_reels_video_view_total_time": 5365
-     }
-    },
-    {
-     "id": "18103280525645514",
-     "key": "es/261101-aiglasses/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-11-01T19:38:58+0000",
-     "permalink": "https://www.instagram.com/p/DfNgIWgmpop/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 3,
-      "views": 5,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 0,
-      "follows": 0
      }
     }
    ],
