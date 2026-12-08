@@ -1226,5 +1226,19 @@
    "ig_reels_video_view_total_time": 207432
   },
   "at": "2026-12-07T22:49:05+00:00"
+ },
+ "es/261207-aistudents/reel": {
+  "metrics": {
+   "reach": 22,
+   "views": 27,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5160,
+   "ig_reels_video_view_total_time": 118683
+  },
+  "at": "2026-12-08T07:58:16+00:00"
  }
 }
