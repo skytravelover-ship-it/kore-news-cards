@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-07T08:19:23+00:00",
+ "collected_at": "2026-12-08T02:04:47+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 27
+    "media_count": 28
    },
    "account_day": {
-    "reach": 263,
-    "views": 299,
+    "reach": 335,
+    "views": 389,
     "accounts_engaged": 2,
     "total_interactions": 3,
     "profile_views": 2,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18192324616413201",
+     "key": "tr/261207-aistudents/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-07T09:11:58+0000",
+     "permalink": "https://www.instagram.com/reel/DgpE9fJxecZ/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 85,
+      "views": 90,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2357,
+      "ig_reels_video_view_total_time": 207432
+     }
+    },
     {
      "id": "18123058835098511",
      "key": "tr/261206-meringue/reel",
@@ -592,17 +613,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 56
+    "media_count": 57
    },
    "account_day": {
-    "reach": 731,
-    "views": 882,
-    "accounts_engaged": 18,
-    "total_interactions": 17,
+    "reach": 753,
+    "views": 910,
+    "accounts_engaged": 19,
+    "total_interactions": 18,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18120925529017947",
+     "key": "es/261207-aistudents/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-07T22:48:57+0000",
+     "permalink": "https://www.instagram.com/reel/DgqidNjTtsL/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 17,
+      "views": 19,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4787,
+      "ig_reels_video_view_total_time": 81384
+     }
+    },
     {
      "id": "18419924491083807",
      "key": "es/261206-namdaemun/reel",
@@ -613,15 +655,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 31,
-      "views": 42,
+      "reach": 37,
+      "views": 49,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7878,
-      "ig_reels_video_view_total_time": 259996
+      "ig_reels_avg_watch_time": 7389,
+      "ig_reels_video_view_total_time": 288207
      }
     },
     {
@@ -631,18 +673,18 @@
      "product": "REELS",
      "timestamp": "2026-12-06T02:34:50+0000",
      "permalink": "https://www.instagram.com/reel/Dglyt1gzqa4/",
-     "like_count": 16,
+     "like_count": 17,
      "comments_count": 0,
      "metrics": {
-      "reach": 996,
-      "views": 1191,
+      "reach": 1000,
+      "views": 1193,
       "saved": 3,
       "shares": 1,
-      "likes": 16,
+      "likes": 17,
       "comments": 0,
-      "total_interactions": 20,
-      "ig_reels_avg_watch_time": 7875,
-      "ig_reels_video_view_total_time": 7985828
+      "total_interactions": 21,
+      "ig_reels_avg_watch_time": 7868,
+      "ig_reels_video_view_total_time": 7994195
      }
     },
     {
@@ -1630,27 +1672,6 @@
       "total_interactions": 1,
       "profile_visits": 0,
       "follows": 0
-     }
-    },
-    {
-     "id": "18063635069800329",
-     "key": "es/halloween/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-02T02:28:17+0000",
-     "permalink": "https://www.instagram.com/reel/DfOO73oEyda/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 1,
-      "views": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2682,
-      "ig_reels_video_view_total_time": 5365
      }
     }
    ],
