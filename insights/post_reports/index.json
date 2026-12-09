@@ -1240,5 +1240,33 @@
    "ig_reels_video_view_total_time": 118683
   },
   "at": "2026-12-08T07:58:16+00:00"
+ },
+ "tr/261208-pandatwins/reel": {
+  "metrics": {
+   "reach": 99,
+   "views": 108,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3641,
+   "ig_reels_video_view_total_time": 360491
+  },
+  "at": "2026-12-09T04:27:32+00:00"
+ },
+ "es/261208-icedecember/reel": {
+  "metrics": {
+   "reach": 25,
+   "views": 26,
+   "saved": 0,
+   "shares": 0,
+   "likes": 1,
+   "comments": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5380,
+   "ig_reels_video_view_total_time": 134519
+  },
+  "at": "2026-12-09T04:27:32+00:00"
  }
 }
