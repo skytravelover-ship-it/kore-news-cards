@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-08T18:33:38+00:00",
+ "collected_at": "2026-12-09T11:30:07+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 28
+    "media_count": 29
    },
    "account_day": {
-    "reach": 100,
-    "views": 104,
-    "accounts_engaged": 0,
+    "reach": 106,
+    "views": 114,
+    "accounts_engaged": 1,
     "total_interactions": 0,
-    "profile_views": 0,
+    "profile_views": 1,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18118822468845198",
+     "key": "tr/261208-pandatwins/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-08T19:57:52+0000",
+     "permalink": "https://www.instagram.com/reel/DgszrEOBmQ-/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 99,
+      "views": 108,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3641,
+      "ig_reels_video_view_total_time": 360491
+     }
+    },
     {
      "id": "18192324616413201",
      "key": "tr/261207-aistudents/reel",
@@ -613,17 +634,59 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 57
+    "media_count": 59
    },
    "account_day": {
-    "reach": 33,
-    "views": 38,
+    "reach": 130,
+    "views": 147,
     "accounts_engaged": 1,
     "total_interactions": 1,
-    "profile_views": 0,
+    "profile_views": 1,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18002069817051876",
+     "key": "es/261208-pandatwins/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-09T04:27:24+0000",
+     "permalink": "https://www.instagram.com/reel/Dgtt-a3sClO/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 100,
+      "views": 116,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4943,
+      "ig_reels_video_view_total_time": 494364
+     }
+    },
+    {
+     "id": "18614042602068336",
+     "key": "es/261208-icedecember/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-08T19:58:28+0000",
+     "permalink": "https://www.instagram.com/reel/DgszwInTvEx/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 26,
+      "views": 27,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5428,
+      "ig_reels_video_view_total_time": 141129
+     }
+    },
     {
      "id": "18120925529017947",
      "key": "es/261207-aistudents/reel",
@@ -634,15 +697,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 25,
-      "views": 30,
+      "reach": 26,
+      "views": 31,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5333,
-      "ig_reels_video_view_total_time": 138672
+      "ig_reels_avg_watch_time": 5240,
+      "ig_reels_video_view_total_time": 141483
      }
     },
     {
@@ -1629,48 +1692,6 @@
       "comments": 1,
       "total_interactions": 1,
       "profile_visits": 1,
-      "follows": 0
-     }
-    },
-    {
-     "id": "18034598234890656",
-     "key": "es/261102-pensiongap/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-03T01:56:22+0000",
-     "permalink": "https://www.instagram.com/reel/DfQwFOMEYnX/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 12,
-      "views": 13,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 6141,
-      "ig_reels_video_view_total_time": 85980
-     }
-    },
-    {
-     "id": "18147901807600758",
-     "key": "es/261102-pensiongap/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-11-02T19:53:39+0000",
-     "permalink": "https://www.instagram.com/p/DfQGmxDmkVW/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 3,
-      "views": 4,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 0,
       "follows": 0
      }
     }
