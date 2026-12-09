@@ -1,24 +1,25 @@
-// 2026-12-08 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스
-//  - 261208-icedecember (TR·ES): 12/8 08:45 "CU, 이상고온에 아이스크림 할인전…12월 얼음 판매 최고 기록" (AKR20261208026500030)
-//    + 12/8 11:01 "[현장in] '야속한 겨울비' 맨땅 드러난 슬로프에 스키장 임시 휴업" (AKR20261208081500062)
-//    CU 12/1~7 전년 대비: 아이스 아메리카노 +66.2%, 얼음 +61.4%, 아이스크림 +34.1%(셋 다 같은 기간 역대 최대), 핫 커피 +5.9%, 핫팩 -27.7%.
-//    부산: 아이스 아메리카노 +93.9%, 얼음 +71.9%. 일부 지역 12월에도 20도 넘음. CU 12월 아이스크림 200여종 행사.
-//    홍천 스키장 1곳 12/8 임시 휴장(겨울비로 설질 유지 어려움). 평창 스키장 2곳 야간 개장 미루고 일부 슬로프만 운영.
-//    기상청 12/8 오전 인제·고성 대설주의보, 높은 산지 내일 오전까지 최대 8cm 안팎.
-//    점수: 놀라움 2 + 시사성 2(본문 하단 주요 뉴스에 스키장 기사) + 쓸모 2(스키 여행) + 현지 연결 0 + 그림 1 = 7.
-//  - 261208-pandatwins (TR·ES): 12/8 08:30 "'중국행' 에버랜드 쌍둥이 판다 루이·후이바오, 15일 환송식" (AKR20261207139400061)
-//    일반 공개 12/11까지. 환송 행사 12/15 오전(판다를 직접 볼 수는 없음). 이달 중순 중국행, 정확한 출국 일시·경로 비공개.
-//    무진동 특수 차량 + 전세기, 사육사와 중국 판다보전연구센터 전문가 동행. 2023년 7월생, 만 4세 전 반환 협약.
-//    점수: 놀라움 1 + 시사성 2 + 쓸모 1(11일까지만 관람) + 현지 연결 0 + 그림 2 = 6.
-//  - 제외: 이창동 '가능한 사랑' 골든글로브 4개 부문 후보(6점, 쓸 수 있는 무료 사진 없음), 흑백요리사 시즌3 1/5 공개(5점),
-//    철도노조 10일 파업 예고(파업 확정 전이라 보류, 내일 다시 확인), 성인 태권도 인기(5점), 안세영 올해의 선수 4연패(5점), 정치·재판 기사(제외 대상).
-// 사진: Wikimedia Commons. icedcoffeejar.jpg(Matt Hoffman/Unsplash, CC0, 자료 사진, 한국 아님), everlandtwins.jpg(YellowTurtle9, CC BY 4.0, 2024-01-15 에버랜드 아이바오와 쌍둥이).
-// 인사이트 반영(12/8): TR 카테고리 점수 1위 'GEZİ'(표본 6개) 비중을 늘림 → 날씨·소비 뉴스를 여행 실용(GEZİ / VIAJES)으로 쓰고 둘째 장을 "KAYAĞA GİDECEKSEN / SI VAS A ESQUIAR"로.
+// 2026-12-09 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스, 기상청
+//  - 261209-snow52 (TR·ES): 12/9 09:01 "향로봉에 무릎 높이 넘는 52㎝ 눈…모레까지 눈·비 계속" (AKR20261209032500530)
+//    + 12/9 09:00 "[내일날씨] 전국에 이어지는 겨울비" (AKR20261209011700004) + 기상청 특보 발효현황(12/9 10:00 발표).
+//    9일 08:30 적설: 향로봉(강원 고성) 51.8cm, 설악산 34.7cm, 미시령 29.0cm. 대설경보: 강원 고성·홍천·인제 산지.
+//    11일까지 예상 적설: 강원 북부 산지 30~50cm(최고 70cm 이상), 중·남부 산지 10~30cm.
+//    비 그치는 때: 서울 등 10일 밤, 강원 11일 아침. 10일 서울 3~6도. 동해안 순간풍속 시속 55km 안팎, 너울(방파제·갯바위 접근 자제).
+//    점수: 놀라움 2 + 시사성 2 + 쓸모 2(여행 실용) + 현지 연결 0 + 그림 2 = 8.
+//  - 261209-nexorecord (TR·ES): 12/9 09:30 "현대차 넥쏘, 1회 충전으로 1천468.950㎞ 달려…기네스 세계기록" (AKR20261209037700003)
+//    기네스 '수소전기차 1회 충전 최장 주행거리'. 12/9 양재 사옥에서 인증서. 11/4~6 일본 시즈오카→간사이→규슈→가고시마, 14개 현 공공도로.
+//    양산 사양 3대 모두 종전 기록 경신(1,468.950 / 1,447.740 / 1,411.580km). 종전: 도요타 미라이 1,360.378km(2021-08-23~24 캘리포니아), 차이 108.572km.
+//    국내 공인 주행가능거리 720km의 2배 이상. 기네스 심판관이 충전구 봉인.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 1(거리 비교: 이스탄불-앙카라 / 마드리드-바르셀로나) + 그림 2 = 6.
+//  - 제외: 철도노조 10일 총파업(9일 21시 시한, 아직 미확정 → 보류), 김민재 풀타임 뮌헨 3-5 패(6점이나 무료 사진 없음·부정적),
+//    김도영 골든글러브 97%(ES 6점, 무료 사진 없음), 가짜 K-뷰티 6만9천건 차단(5점), 노원 90m 얼음 슬라이드(5점, 12/23 개장 때 다시),
+//    3분기 명목 GDP 47년 만에 최고(5점), 스타벅스 광화문점 24년 만에 종료(4점), 대법원장 탄핵 등 정치 기사(제외 대상).
+// 사진: Wikimedia Commons. gangwonsnow.jpg(Yong Lee, CC BY 3.0, 2015 대관령 설경 자료 사진), nexofcev.jpg(Rutger van der Maar, CC BY 2.0, 1세대 넥쏘 자료 사진).
+// 인사이트 반영(12/9): 저장률 0.1%로 낮음(REPORT 다음 행동) → 둘째 장을 "해 볼 방법·비교"로. 날씨는 여행자 체크리스트, 넥쏘는 현지 도시 간 거리 비교.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "8 ARALIK 2026",
+    "date": "9 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -28,99 +29,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261208-icedecember",
-        "hook": "Kore'de aralıkta <em>buz</em> satışı rekor kırdı",
+        "id": "261209-snow52",
+        "hook": "Kore'nin dağlarında kar <em>52 santimi</em> buldu",
         "reel": [
-          "Market zinciri CU'da aralığın ilk haftasında buz satışı geçen yıla göre <b>yüzde 61,4</b> arttı.",
-          "Buzlu americano <b>yüzde 66,2</b> arttı. El ısıtıcı satışı ise <b>yüzde 27,7</b> düştü.",
-          "Sebep ılık hava. Gangwon'da bir kayak merkezi <b>8 Aralık</b>'ta yağmur yüzünden geçici olarak kapandı."
+          "Gangwon'daki Hyangnobong zirvesinde kar kalınlığı 9 Aralık sabahı <b>51,8 santimetreye</b> ulaştı.",
+          "Üç dağlık bölgede yoğun kar alarmı var. <b>11 Aralık</b>'a kadar 30-50 santimetre kar bekleniyor.",
+          "Seul'de ise yağmur var. Yağış 10 Aralık gecesi diniyor, sıcaklık <b>3-6 derece</b>."
         ],
-        "cat": "GEZİ",
-        "photo": "icedcoffeejar.jpg",
+        "cat": "HAVA",
+        "photo": "gangwonsnow.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / CU",
-        "credit": "Foto: Matt Hoffman / Unsplash (Wikimedia Commons), CC0 · temsili görsel",
-        "headline": "Kore'de ılık aralık: buz satışı <em>yüzde 61</em> arttı, kayak merkezi kapandı",
-        "sub": "Market zinciri CU'da buz, buzlu kahve ve dondurma satışı aralığın ilk haftası için rekor kırdı. Gangwon'da bir kayak merkezi yağmur yüzünden ara verdi.",
-        "short": "Aralıkta buz satışı rekoru",
+        "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
+        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · temsili görsel, Gangwon'da Daegwallyeong (2015)",
+        "headline": "Kore'nin doğusunda yoğun kar: Hyangnobong'da <em>52 santimetre</em>",
+        "sub": "Gangwon dağlarında yoğun kar alarmı var. Kar ve yağmur 11 Aralık'a kadar sürecek. Seul'de yalnızca yağmur bekleniyor.",
+        "short": "Gangwon'da 52 santim kar",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Kore'nin market zinciri CU, <b>1-7 Aralık</b> satışlarını açıkladı: buzlu americano geçen yıla göre <b>yüzde 66,2</b>, buz <b>yüzde 61,4</b>, dondurma <b>yüzde 34,1</b> arttı. Üçü de bu dönem için rekor.",
-              "Aynı hafta el ısıtıcı satışı <b>yüzde 27,7</b> düştü. Sıcak kahve satışı yalnızca yüzde 5,9 arttı.",
-              "Fark en çok güneyde görüldü. <b>Busan</b>'da buzlu americano satışı yüzde 93,9, buz satışı yüzde 71,9 arttı. Bazı bölgelerde hava aralıkta 20 dereceyi geçti."
+              "Gangwon eyaletinin Goseong ilçesindeki <b>Hyangnobong</b> zirvesinde kar kalınlığı 9 Aralık saat 08.30'da <b>51,8 santimetre</b> ölçüldü. Seoraksan'da 34,7, Misiryeong geçidinde 29 santimetre kar var.",
+              "Kore Meteoroloji İdaresi Goseong, Hongcheon ve Inje'nin dağlık kesimleri için <b>yoğun kar alarmı</b> verdi. Çevredeki dağlık bölgelerde de kar uyarısı sürüyor.",
+              "<b>11 Aralık</b>'a kadar Gangwon'un kuzey dağlarında 30-50, bazı yerlerde 70 santimetreden fazla kar bekleniyor. Orta ve güney dağlarında beklenen miktar 10-30 santimetre."
             ]
           },
           {
-            "label": "KAYAĞA GİDECEKSEN",
+            "label": "GİDECEKSEN",
             "items": [
-              "Gangwon eyaletinin Hongcheon ilçesindeki bir kayak merkezi <b>8 Aralık</b>'ta geçici olarak kapandı. Günlerdir süren yağmur pistlerdeki karı eritti.",
-              "Pyeongchang'da sezonu ilk açan iki kayak merkezi de <b>gece kayağını erteledi</b> ve pistlerin yalnızca bir kısmını açık tutuyor.",
-              "Meteoroloji, Gangwon'un yüksek kesimlerinde 9 Aralık sabahına kadar <b>8 santimetreye</b> yakın kar bekliyor. Yola çıkmadan önce merkezin sitesinden pist durumuna bak."
+              "<b>Seul</b>'de kar değil yağmur var. Yağış 10 Aralık gecesi diniyor. 10 Aralık'ta sıcaklık 3 ile 6 derece arasında olacak. Şemsiye ve su geçirmeyen ayakkabı al.",
+              "Gangwon'da yağış <b>11 Aralık sabahı</b> bitecek. Seoraksan gibi dağlara ya da kayak merkezlerine gideceksen yola çıkmadan yol durumunu kontrol et.",
+              "Doğu kıyısında rüzgâr saatte <b>55 kilometreye</b> yakın esecek ve büyük dalgalar bekleniyor. Meteoroloji, dalgakıranlardan ve kayalık kıyılardan uzak durulmasını istiyor."
             ]
           }
         ],
-        "reelWhy": "Kayağa gideceksen pistlerin açık olup olmadığını önceden kontrol et.",
+        "reelWhy": "Gangwon'a gideceksen yola çıkmadan yol durumunu kontrol et.",
         "word": {
-          "ko": "얼음",
-          "rom": "eoreum",
-          "mean": "buz",
-          "exKo": "얼음 많이 주세요.",
-          "exTr": "Bol buz lütfen."
+          "ko": "눈",
+          "rom": "nun",
+          "mean": "kar",
+          "exKo": "눈이 많이 와요.",
+          "exTr": "Çok kar yağıyor."
         },
-        "question": "Kışın buzlu kahve içer misin?"
+        "question": "Hiç diz boyu kar gördün mü?"
       },
       {
-        "id": "261208-pandatwins",
-        "hook": "Kore'nin ikiz pandaları <em>Çin'e</em> gidiyor",
+        "id": "261209-nexorecord",
+        "hook": "Tek depo hidrojenle <em>1.468 kilometre</em>: Kore'den dünya rekoru",
         "reel": [
-          "Everland'deki ikiz pandalar Rui Bao ve Hui Bao bu ayın ortasında Çin'e gönderiliyor.",
-          "Ziyaretçiler ikizleri en son <b>11 Aralık</b>'ta görebilecek. Veda etkinliği <b>15 Aralık</b>'ta.",
-          "İkizler <b>Temmuz 2023</b>'te Kore'de doğdu. Anlaşmaya göre 4 yaşından önce Çin'e dönmeleri gerekiyor."
+          "Hyundai'nin hidrojenli otomobili Nexo tek dolumla <b>1.468,95 kilometre</b> gitti ve Guinness rekoru kırdı.",
+          "Önceki rekor <b>1.360 kilometre</b> ile Toyota Mirai'deydi. Fark 108 kilometre.",
+          "Sürüş <b>4-6 Kasım</b>'da Japonya'da yapıldı. Aracın Kore'deki resmî menzili 720 kilometre."
         ],
-        "cat": "YAŞAM",
-        "photo": "everlandtwins.jpg",
+        "cat": "TEKNOLOJİ",
+        "photo": "nexofcev.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Everland",
-        "credit": "Foto: YellowTurtle9 / Wikimedia Commons, CC BY 4.0 · arşiv, Everland'de anne Ai Bao ve ikizler (Ocak 2024)",
-        "headline": "Kore'nin ikiz pandaları Çin'e gidiyor: son ziyaret günü <em>11 Aralık</em>",
-        "sub": "Everland, Rui Bao ve Hui Bao için 15 Aralık'ta veda etkinliği düzenleyecek. İkizler aralık ortasında özel uçakla yola çıkacak.",
-        "short": "İkiz pandalar Çin'e gidiyor",
+        "source": "Yonhap Haber Ajansı / Hyundai Motor",
+        "credit": "Foto: Rutger van der Maar / Wikimedia Commons, CC BY 2.0 · temsili görsel, önceki nesil Nexo (Hollanda, 2022)",
+        "headline": "Hyundai Nexo tek hidrojen dolumuyla <em>1.468 kilometre</em> gitti: Guinness rekoru",
+        "sub": "Rekor sürüş kasımda Japonya'da, normal yollarda yapıldı. Önceki rekor Toyota Mirai'ye aitti.",
+        "short": "Hidrojenle 1.468 km rekoru",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Seul yakınlarındaki Everland parkı, ikiz dev pandalar <b>Rui Bao</b> ve <b>Hui Bao</b>'nun aralık ortasında Çin'e gönderileceğini açıkladı.",
-              "İkizler ziyaretçilere yalnızca <b>11 Aralık</b>'a kadar gösterilecek. <b>15 Aralık</b> sabahı hayranlarla bir veda etkinliği yapılacak, ancak o gün pandalar görülemeyecek.",
-              "Park, pandaların sağlığı ve güvenlik nedeniyle yola çıkış gününü ve güzergâhı <b>açıklamıyor</b>."
+              "Hyundai'nin hidrojen yakıt hücreli otomobili <b>Nexo</b>, tek dolumla <b>1.468,95 kilometre</b> yol gitti. Guinness, 9 Aralık'ta Seul'de şirkete rekor belgesini verdi.",
+              "Sürüş <b>4-6 Kasım</b> arasında Japonya'da yapıldı. Araçlar Shizuoka'dan yola çıktı, Kansai ve Kyushu üzerinden Kagoshima'ya ulaştı. Rota 14 eyaletin normal yollarından geçti.",
+              "Denemeye seri üretim özelliklerinde <b>üç Nexo</b> katıldı. Guinness hakemi dolum kapaklarını mühürledi. Üç araç da eski rekoru geçti."
             ]
           },
           {
-            "label": "NEDEN GİDİYORLAR?",
+            "label": "NE KADAR UZUN?",
             "items": [
-              "İkizler <b>Temmuz 2023</b>'te Kore'de doğdu. Uluslararası anlaşmaya göre pandaların üreme çağına gelmeden, <b>4 yaşını doldurmadan</b> Çin'e dönmesi gerekiyor.",
-              "Yolculuk için sıcaklığı ve nemi ayarlanan <b>titreşimsiz özel araç</b> ve kiralık uçak kullanılacak.",
-              "Doğdukları günden beri onlara bakan <b>bakıcılar</b> ile Çin'deki panda koruma merkezinin uzmanları yol boyunca ikizlere eşlik edecek."
+              "Önceki rekor <b>1.360,378 kilometre</b> ile Toyota Mirai'ye aitti. Mirai bu mesafeyi Ağustos 2021'de ABD'nin Kaliforniya eyaletinde yapmıştı. Fark 108 kilometreden fazla.",
+              "Nexo'nun Kore'deki resmî menzili <b>720 kilometre</b>. Rekor mesafe bunun iki katından fazla. İstanbul-Ankara kara yolunun da <b>üç katından</b> uzun.",
+              "Sürücüler trafiğe ve yokuşlara göre sürüşü ayarladı, mühendisler araç verilerini anlık izledi. Yani bu bir rekor denemesi. Günlük kullanım için açıklanan menzil 720 kilometre."
             ]
           }
         ],
-        "reelWhy": "Pandalar 4 yaşını doldurmadan Çin'e dönmek zorunda.",
+        "reelWhy": "Rekor mesafe İstanbul-Ankara yolunun üç katından uzun.",
         "word": {
-          "ko": "쌍둥이",
-          "rom": "ssangdungi",
-          "mean": "ikiz",
-          "exKo": "우리는 쌍둥이예요.",
-          "exTr": "Biz ikiziz."
+          "ko": "수소",
+          "rom": "suso",
+          "mean": "hidrojen",
+          "exKo": "이 차는 수소로 가요.",
+          "exTr": "Bu araba hidrojenle gidiyor."
         },
-        "question": "Sence pandalar doğdukları ülkede kalmalı mı?"
+        "question": "Hidrojenli bir araba kullanır mıydın?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "8 DIC 2026",
+    "date": "9 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -130,92 +131,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261208-icedecember",
-        "hook": "Corea bate récord de venta de <em>hielo</em> en diciembre",
+        "id": "261209-snow52",
+        "hook": "<em>52 cm</em> de nieve en las montañas de Corea",
         "reel": [
-          "En las tiendas CU, el hielo se vendió <b>61,4 %</b> más a inicios de diciembre.",
-          "El americano helado subió <b>66,2 %</b>. Los calentadores de manos bajaron <b>27,7 %</b>.",
-          "Motivo: un diciembre templado. Una estación de esquí de Gangwon cerró temporalmente el <b>día 8</b>."
+          "El pico Hyangnobong, en Gangwon, acumulaba <b>51,8 cm</b> de nieve la mañana del 9 de diciembre.",
+          "Alerta por nevadas en tres zonas de montaña. Se esperan 30-50 cm hasta el <b>día 11</b>.",
+          "En Seúl solo llueve. Termina la noche del día 10, con <b>3 a 6 grados</b>."
         ],
-        "cat": "VIAJES",
-        "photo": "icedcoffeejar.jpg",
+        "cat": "CLIMA",
+        "photo": "gangwonsnow.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / CU",
-        "credit": "Foto: Matt Hoffman / Unsplash (Wikimedia Commons), CC0 · imagen ilustrativa",
-        "headline": "Diciembre templado en Corea: el hielo se vende <em>61 %</em> más y cierra una estación de esquí",
-        "sub": "La cadena de tiendas CU registró ventas récord de hielo, café helado y helados en la primera semana de diciembre. En Gangwon, una estación de esquí paró por la lluvia.",
-        "short": "Récord de hielo en diciembre",
+        "source": "Agencia Yonhap / Administración Meteorológica de Corea",
+        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · imagen ilustrativa, Daegwallyeong, Gangwon (2015)",
+        "headline": "Fuerte nevada en el este de Corea: <em>52 cm</em> en el pico Hyangnobong",
+        "sub": "Hay alerta por nevadas en las montañas de Gangwon. La nieve y la lluvia seguirán hasta el 11 de diciembre. En Seúl solo se espera lluvia.",
+        "short": "52 cm de nieve en Gangwon",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "La cadena coreana de tiendas CU publicó sus ventas del <b>1 al 7 de diciembre</b>: el americano helado subió <b>66,2 %</b> frente al año pasado, el hielo <b>61,4 %</b> y los helados <b>34,1 %</b>. Los tres son récord para ese periodo.",
-              "En la misma semana, la venta de calentadores de manos cayó <b>27,7 %</b>. El café caliente solo subió 5,9 %.",
-              "El cambio se notó más en el sur. En <b>Busan</b>, el americano helado subió 93,9 % y el hielo 71,9 %. En algunas zonas la temperatura pasó de 20 grados en diciembre."
+              "En el pico <b>Hyangnobong</b> (Goseong, provincia de Gangwon) había <b>51,8 cm</b> de nieve a las 8:30 del 9 de diciembre. En Seoraksan había 34,7 cm y en el paso de Misiryeong, 29 cm.",
+              "La Administración Meteorológica de Corea emitió <b>alerta por fuertes nevadas</b> para las zonas de montaña de Goseong, Hongcheon e Inje. En las zonas de montaña cercanas sigue el aviso por nieve.",
+              "Hasta el <b>11 de diciembre</b> se esperan 30-50 cm en las montañas del norte de Gangwon, y más de 70 cm en algunos puntos. En el centro y el sur, 10-30 cm."
             ]
           },
           {
-            "label": "SI VAS A ESQUIAR",
+            "label": "SI VAS A VIAJAR",
             "items": [
-              "Una estación de esquí de Hongcheon, en la provincia de Gangwon, cerró temporalmente el <b>8 de diciembre</b>. Varios días de lluvia derritieron la nieve de las pistas.",
-              "En Pyeongchang, las dos estaciones que abrieron primero esta temporada <b>aplazaron el esquí nocturno</b> y solo mantienen abiertas algunas pistas.",
-              "La agencia meteorológica prevé hasta unos <b>8 centímetros</b> de nieve en las zonas altas de Gangwon hasta la mañana del 9 de diciembre. Antes de viajar, revisa el estado de las pistas en la web de la estación."
+              "En <b>Seúl</b> no nieva, llueve. La lluvia termina la noche del 10 de diciembre. Ese día habrá entre 3 y 6 grados. Lleva paraguas y calzado impermeable.",
+              "En Gangwon dejará de nevar y llover la <b>mañana del 11</b>. Si vas a montañas como Seoraksan o a una estación de esquí, revisa el estado de las carreteras antes de salir.",
+              "En la costa este habrá rachas de viento de unos <b>55 km/h</b> y oleaje fuerte. La agencia meteorológica pide no acercarse a rompeolas ni a rocas de la orilla."
             ]
           }
         ],
-        "reelWhy": "Si vas a esquiar, revisa antes si las pistas están abiertas.",
+        "reelWhy": "Si vas a Gangwon, revisa el estado de las carreteras antes de salir.",
         "word": {
-          "ko": "얼음",
-          "rom": "eoreum",
-          "mean": "hielo",
-          "exKo": "얼음 많이 주세요.",
-          "exTr": "Con mucho hielo, por favor."
+          "ko": "눈",
+          "rom": "nun",
+          "mean": "nieve",
+          "exKo": "눈이 많이 와요.",
+          "exTr": "Está nevando mucho."
         },
-        "question": "¿Tomas café helado en invierno?"
+        "question": "¿Has visto nieve hasta las rodillas?"
       },
       {
-        "id": "261208-pandatwins",
-        "hook": "Las pandas gemelas de Corea se van a <em>China</em>",
+        "id": "261209-nexorecord",
+        "hook": "<em>1.468 km</em> con un solo tanque de hidrógeno",
         "reel": [
-          "Rui Bao y Hui Bao, las pandas gemelas de Everland, viajarán a China a mediados de diciembre.",
-          "El público podrá verlas hasta el <b>11 de diciembre</b>. El acto de despedida será el <b>día 15</b>.",
-          "Nacieron en Corea en <b>julio de 2023</b>. Por acuerdo, deben volver a China antes de cumplir 4 años."
+          "El Hyundai Nexo, un automóvil de hidrógeno, recorrió <b>1.468,95 km</b> con una sola carga: récord Guinness.",
+          "El récord anterior era del Toyota Mirai: <b>1.360 km</b>. La diferencia es de 108 km.",
+          "La prueba fue en Japón del <b>4 al 6 de noviembre</b>. Autonomía oficial: 720 km."
         ],
-        "cat": "SOCIEDAD",
-        "photo": "everlandtwins.jpg",
+        "cat": "TECNOLOGÍA",
+        "photo": "nexofcev.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Everland",
-        "credit": "Foto: YellowTurtle9 / Wikimedia Commons, CC BY 4.0 · archivo, la madre Ai Bao y las gemelas en Everland (enero de 2024)",
-        "headline": "Las pandas gemelas de Corea se van a China: último día de visita, <em>11 de diciembre</em>",
-        "sub": "Everland despedirá a Rui Bao y Hui Bao con un acto el 15 de diciembre. Las gemelas viajarán a mediados de mes en un vuelo chárter.",
-        "short": "Las pandas gemelas se van",
+        "source": "Agencia Yonhap / Hyundai Motor",
+        "credit": "Foto: Rutger van der Maar / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa, Nexo de la generación anterior (Países Bajos, 2022)",
+        "headline": "El Hyundai Nexo recorre <em>1.468 km</em> con una sola carga de hidrógeno: récord Guinness",
+        "sub": "La prueba se hizo en noviembre en Japón, por carreteras abiertas al tráfico. El récord anterior era del Toyota Mirai.",
+        "short": "Récord: 1.468 km con hidrógeno",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "El parque Everland, cerca de Seúl, anunció que las pandas gigantes gemelas <b>Rui Bao</b> y <b>Hui Bao</b> serán enviadas a China a mediados de diciembre.",
-              "El público solo podrá verlas hasta el <b>11 de diciembre</b>. El <b>15 de diciembre</b> por la mañana habrá un acto de despedida con sus seguidores, pero ese día no se podrá ver a las pandas.",
-              "Por la salud de los animales y por seguridad, el parque <b>no informará</b> la fecha exacta ni la ruta del viaje."
+              "El <b>Nexo</b>, el automóvil de pila de hidrógeno de Hyundai, recorrió <b>1.468,95 km</b> con una sola carga. Guinness entregó el certificado del récord a la empresa el 9 de diciembre en Seúl.",
+              "La prueba se hizo del <b>4 al 6 de noviembre</b> en Japón. Los autos salieron de Shizuoka y llegaron a Kagoshima pasando por Kansai y Kyushu, por carreteras públicas de 14 prefecturas.",
+              "Participaron <b>tres Nexo</b> con especificaciones de serie. Un juez de Guinness selló las bocas de carga. Los tres superaron el récord anterior."
             ]
           },
           {
-            "label": "¿POR QUÉ SE VAN?",
+            "label": "¿CUÁNTO ES?",
             "items": [
-              "Las gemelas nacieron en Corea en <b>julio de 2023</b>. Según el acuerdo internacional, los pandas deben volver a China antes de la edad reproductiva, es decir, <b>antes de cumplir 4 años</b>.",
-              "Viajarán en un <b>vehículo especial sin vibraciones</b>, con temperatura y humedad controladas, y en un vuelo chárter.",
-              "Los <b>cuidadores</b> que las atienden desde que nacieron y expertos del centro chino de conservación del panda las acompañarán durante todo el trayecto."
+              "El récord anterior era del Toyota Mirai: <b>1.360,378 km</b>, logrados en agosto de 2021 en California, Estados Unidos. La diferencia supera los 108 km.",
+              "La autonomía oficial del Nexo en Corea es de <b>720 km</b>. El récord es más del doble. También es más que ir de Madrid a Barcelona <b>y volver</b> por carretera.",
+              "Los conductores ajustaron la conducción según el tráfico y las cuestas, y los ingenieros siguieron los datos en tiempo real. Es una prueba de récord. Para el uso diario, la cifra oficial es 720 km."
             ]
           }
         ],
-        "reelWhy": "Los pandas deben volver a China antes de cumplir 4 años.",
+        "reelWhy": "Es más que ir de Madrid a Barcelona y volver por carretera.",
         "word": {
-          "ko": "쌍둥이",
-          "rom": "ssangdungi",
-          "mean": "gemelos",
-          "exKo": "우리는 쌍둥이예요.",
-          "exTr": "Somos gemelos."
+          "ko": "수소",
+          "rom": "suso",
+          "mean": "hidrógeno",
+          "exKo": "이 차는 수소로 가요.",
+          "exTr": "Este auto funciona con hidrógeno."
         },
-        "question": "¿Crees que los pandas deberían quedarse donde nacieron?"
+        "question": "¿Usarías un auto de hidrógeno?"
       }
     ]
   }
