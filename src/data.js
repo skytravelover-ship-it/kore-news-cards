@@ -1,25 +1,30 @@
-// 2026-12-09 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스, 기상청
-//  - 261209-snow52 (TR·ES): 12/9 09:01 "향로봉에 무릎 높이 넘는 52㎝ 눈…모레까지 눈·비 계속" (AKR20261209032500530)
-//    + 12/9 09:00 "[내일날씨] 전국에 이어지는 겨울비" (AKR20261209011700004) + 기상청 특보 발효현황(12/9 10:00 발표).
-//    9일 08:30 적설: 향로봉(강원 고성) 51.8cm, 설악산 34.7cm, 미시령 29.0cm. 대설경보: 강원 고성·홍천·인제 산지.
-//    11일까지 예상 적설: 강원 북부 산지 30~50cm(최고 70cm 이상), 중·남부 산지 10~30cm.
-//    비 그치는 때: 서울 등 10일 밤, 강원 11일 아침. 10일 서울 3~6도. 동해안 순간풍속 시속 55km 안팎, 너울(방파제·갯바위 접근 자제).
-//    점수: 놀라움 2 + 시사성 2 + 쓸모 2(여행 실용) + 현지 연결 0 + 그림 2 = 8.
-//  - 261209-nexorecord (TR·ES): 12/9 09:30 "현대차 넥쏘, 1회 충전으로 1천468.950㎞ 달려…기네스 세계기록" (AKR20261209037700003)
-//    기네스 '수소전기차 1회 충전 최장 주행거리'. 12/9 양재 사옥에서 인증서. 11/4~6 일본 시즈오카→간사이→규슈→가고시마, 14개 현 공공도로.
-//    양산 사양 3대 모두 종전 기록 경신(1,468.950 / 1,447.740 / 1,411.580km). 종전: 도요타 미라이 1,360.378km(2021-08-23~24 캘리포니아), 차이 108.572km.
-//    국내 공인 주행가능거리 720km의 2배 이상. 기네스 심판관이 충전구 봉인.
-//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 1(거리 비교: 이스탄불-앙카라 / 마드리드-바르셀로나) + 그림 2 = 6.
-//  - 제외: 철도노조 10일 총파업(9일 21시 시한, 아직 미확정 → 보류), 김민재 풀타임 뮌헨 3-5 패(6점이나 무료 사진 없음·부정적),
-//    김도영 골든글러브 97%(ES 6점, 무료 사진 없음), 가짜 K-뷰티 6만9천건 차단(5점), 노원 90m 얼음 슬라이드(5점, 12/23 개장 때 다시),
-//    3분기 명목 GDP 47년 만에 최고(5점), 스타벅스 광화문점 24년 만에 종료(4점), 대법원장 탄핵 등 정치 기사(제외 대상).
-// 사진: Wikimedia Commons. gangwonsnow.jpg(Yong Lee, CC BY 3.0, 2015 대관령 설경 자료 사진), nexofcev.jpg(Rutger van der Maar, CC BY 2.0, 1세대 넥쏘 자료 사진).
-// 인사이트 반영(12/9): 저장률 0.1%로 낮음(REPORT 다음 행동) → 둘째 장을 "해 볼 방법·비교"로. 날씨는 여행자 체크리스트, 넥쏘는 현지 도시 간 거리 비교.
+// 2026-12-10 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(기상청·강원지방기상청·강원소방본부·빌보드 인용)
+//  - 261210-rainrecord (TR·ES): 12/10 08:52 "엿새째 이어진 눈비, 밤부터 그쳐…강원산지 최고 20㎝ 더 적설" (AKR20261210037100530)
+//    + 12/10 09:47 "최대 80㎝ 눈 쌓인 강원서 나무 전도 잇따라…119 신고 8건" (AKR20261210059800062)
+//    + 12/10 09:00 "[내일날씨] 대부분 지역 비 그쳐" (AKR20261210014500004).
+//    서울 5일(토)부터 엿새째 비, 서울 등 곳곳에서 1973년 이후 12월 최장 연속 강수일 기록 경신.
+//    그치는 때: 10일 밤 남쪽부터, 수도권 11일 새벽, 강원 11일 아침. 11일 서울 3~7도, 오후 맑음(강수확률 0).
+//    8일~10일 09시 적설: 향로봉 78.4cm, 미시령·설악산 각 69.2cm, 대관령 34.7cm. 추가 적설 강원 중·북부 산지 5~20cm.
+//    나무 쓰러짐 119 신고 8건(평창 4, 강릉 3, 양양 1). 산사태·낙석 주의, 동해안 너울(방파제 접근 자제).
+//    점수: 놀라움 2(기록) + 시사성 2 + 쓸모 2(여행 실용) + 현지 연결 0 + 그림 2 = 8.
+//    참고: 12/9 snow52는 TR·ES 모두 '시각 지남'으로 게시되지 않아 내용이 겹치지 않음.
+//  - 261210-btstour (TR·ES): 12/9 14:49 "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)" (AKR20261209060451005)
+//    빌보드 12/8(현지) 연말 '톱 투어' 1위, 5억8,630만 달러. 종전 박스스코어 최대는 비욘세 2023년 5억7,050만 달러.
+//    단서: 테일러 스위프트 '에라스 투어' 자료는 빌보드에 제출되지 않음(원고에 명시).
+//    집계 2025-10-01~2026-09-30, '아리랑' 투어 48회, 회당 평균 1,220만 달러·6만1,800명, 티켓 300만 장에 조금 못 미침.
+//    20개 도시 모두 2회 이상, 최고 LA·라스베이거스, 최저 한국(티켓값이 낮아서). 2019년 3위가 종전 최고.
+//    10월 남미·11월 가오슝 포함 65회 7억7,740만 달러. 12월 12회, 내년 1분기 11회 예정. 2위 배드 버니, 3위 더 위켄드.
+//    점수: 놀라움 2 + 시사성 2 + 쓸모 0 + 현지 연결 1(ES: 배드 버니 2위·남미 투어) + 그림 2 = 7(TR은 현지 연결 0으로 6).
+//  - 제외: 철도파업 유보(5점, '안 일어난 일'이라 첫 화면이 약함), 아마데우스 전산 장애 항공 지연(이미 복구, 4점),
+//    이강인 아틀레티코 1-1(ES 5점, 무료 사진 없음), 중등과학올림피아드 전원 금(5점), 투썸 아이스 음료 24%↑(12/8 icedecember와 중복),
+//    5호선 1시간 운행 중단(이미 재개), 국회·예산·논문 공방 등 정치 기사(제외 대상).
+// 사진: Wikimedia Commons. yanghwarain.jpg(Tony, CC BY 2.0, 2020-08 서울 양화로 비 오는 밤 자료 사진), btsmetlife.jpg(I DARE U JK, CC BY 3.0, 2019-05-18 메트라이프 스타디움 공연 자료 사진).
+// 인사이트 반영(12/10): TR 카테고리 점수 GEZİ가 가장 높음(REPORT 다음 행동, 표본 3개 이상) → TR 날씨 뉴스를 GEZİ(여행 실용)로 분류하고 둘째 장을 여행자 안내로.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "9 ARALIK 2026",
+    "date": "10 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -29,99 +34,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261209-snow52",
-        "hook": "Kore'nin dağlarında kar <em>52 santimi</em> buldu",
+        "id": "261210-rainrecord",
+        "hook": "Seul'de <em>6 gün</em> aralıksız yağmur: Aralık rekoru",
         "reel": [
-          "Gangwon'daki Hyangnobong zirvesinde kar kalınlığı 9 Aralık sabahı <b>51,8 santimetreye</b> ulaştı.",
-          "Üç dağlık bölgede yoğun kar alarmı var. <b>11 Aralık</b>'a kadar 30-50 santimetre kar bekleniyor.",
-          "Seul'de ise yağmur var. Yağış 10 Aralık gecesi diniyor, sıcaklık <b>3-6 derece</b>."
+          "Seul'de yağmur 5 Aralık'tan beri sürüyor. Bu, <b>1973</b>'ten beri aralık ayının en uzun yağış serisi.",
+          "Gangwon dağlarında kar <b>78 santimetreyi</b> buldu. Hyangnobong zirvesinde üç günde 78,4 santimetre ölçüldü.",
+          "Yağış 10 Aralık gecesi dinmeye başlıyor. Seul'de <b>11 Aralık</b> öğleden sonra hava açık, 3-7 derece."
         ],
-        "cat": "HAVA",
-        "photo": "gangwonsnow.jpg",
+        "cat": "GEZİ",
+        "photo": "yanghwarain.jpg",
         "pos": "center top",
         "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
-        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · temsili görsel, Gangwon'da Daegwallyeong (2015)",
-        "headline": "Kore'nin doğusunda yoğun kar: Hyangnobong'da <em>52 santimetre</em>",
-        "sub": "Gangwon dağlarında yoğun kar alarmı var. Kar ve yağmur 11 Aralık'a kadar sürecek. Seul'de yalnızca yağmur bekleniyor.",
-        "short": "Gangwon'da 52 santim kar",
+        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · temsili görsel, Seul'de Yanghwa-ro (2020)",
+        "headline": "Seul'de 6 gün aralıksız yağmur: <em>1973'ten beri</em> aralık rekoru",
+        "sub": "Olağandışı uzun süren kış yağmuru 10 Aralık gecesi dinmeye başlıyor. Gangwon dağlarında kar 78 santimetreyi buldu.",
+        "short": "Seul'de 6 gün yağmur rekoru",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Gangwon eyaletinin Goseong ilçesindeki <b>Hyangnobong</b> zirvesinde kar kalınlığı 9 Aralık saat 08.30'da <b>51,8 santimetre</b> ölçüldü. Seoraksan'da 34,7, Misiryeong geçidinde 29 santimetre kar var.",
-              "Kore Meteoroloji İdaresi Goseong, Hongcheon ve Inje'nin dağlık kesimleri için <b>yoğun kar alarmı</b> verdi. Çevredeki dağlık bölgelerde de kar uyarısı sürüyor.",
-              "<b>11 Aralık</b>'a kadar Gangwon'un kuzey dağlarında 30-50, bazı yerlerde 70 santimetreden fazla kar bekleniyor. Orta ve güney dağlarında beklenen miktar 10-30 santimetre."
+              "<b>Seul</b>'de yağmur 5 Aralık Cumartesi günü başladı ve 10 Aralık'ta altıncı gününe girdi. Kore Meteoroloji İdaresi'ne göre Seul dahil birçok yerde, 1973'ten beri aralık ayının <b>en uzun kesintisiz yağış</b> rekoru kırıldı.",
+              "Doğudaki Gangwon dağlarında yağış kar olarak düştü. 8 Aralık'tan 10 Aralık saat 09.00'a kadar <b>Hyangnobong</b>'da 78,4, Seoraksan ve Misiryeong'da 69,2, Daegwallyeong'da 34,7 santimetre kar ölçüldü.",
+              "Gangwon'da ağır kar yüzünden ağaçlar devrildi. İtfaiyeye 9 Aralık'tan 10 Aralık sabahına kadar <b>8 ihbar</b> geldi: Pyeongchang'da 4, Gangneung'da 3, Yangyang'da 1."
             ]
           },
           {
             "label": "GİDECEKSEN",
             "items": [
-              "<b>Seul</b>'de kar değil yağmur var. Yağış 10 Aralık gecesi diniyor. 10 Aralık'ta sıcaklık 3 ile 6 derece arasında olacak. Şemsiye ve su geçirmeyen ayakkabı al.",
-              "Gangwon'da yağış <b>11 Aralık sabahı</b> bitecek. Seoraksan gibi dağlara ya da kayak merkezlerine gideceksen yola çıkmadan yol durumunu kontrol et.",
-              "Doğu kıyısında rüzgâr saatte <b>55 kilometreye</b> yakın esecek ve büyük dalgalar bekleniyor. Meteoroloji, dalgakıranlardan ve kayalık kıyılardan uzak durulmasını istiyor."
+              "Yağış <b>10 Aralık gecesi</b> güneyden başlayarak diniyor. Seul ve çevresinde 11 Aralık şafağına, Gangwon'da 11 Aralık sabahına kadar sürecek.",
+              "<b>Seul</b>'de 11 Aralık öğleden sonra hava açık. Sıcaklık 3 ile 7 derece arasında. Sabah saatleri için şemsiye, gün boyu kalın mont al.",
+              "Gangwon dağlarına 11 Aralık'a kadar <b>5-20 santimetre</b> daha kar yağabilir. Zemin yumuşadı; idare heyelan ve kaya düşmesine karşı uyarıyor. Doğu kıyısında dalgakıranlara yaklaşma."
             ]
           }
         ],
-        "reelWhy": "Gangwon'a gideceksen yola çıkmadan yol durumunu kontrol et.",
+        "reelWhy": "Seul'e gidiyorsan 11 Aralık öğleden sonra hava açık.",
         "word": {
-          "ko": "눈",
-          "rom": "nun",
-          "mean": "kar",
-          "exKo": "눈이 많이 와요.",
-          "exTr": "Çok kar yağıyor."
+          "ko": "비",
+          "rom": "bi",
+          "mean": "yağmur",
+          "exKo": "비가 계속 와요.",
+          "exTr": "Yağmur yağmaya devam ediyor."
         },
-        "question": "Hiç diz boyu kar gördün mü?"
+        "question": "En uzun kaç gün aralıksız yağmur gördün?"
       },
       {
-        "id": "261209-nexorecord",
-        "hook": "Tek depo hidrojenle <em>1.468 kilometre</em>: Kore'den dünya rekoru",
+        "id": "261210-btstour",
+        "hook": "BTS turnesi <em>586 milyon dolarla</em> dünya birincisi",
         "reel": [
-          "Hyundai'nin hidrojenli otomobili Nexo tek dolumla <b>1.468,95 kilometre</b> gitti ve Guinness rekoru kırdı.",
-          "Önceki rekor <b>1.360 kilometre</b> ile Toyota Mirai'deydi. Fark 108 kilometre.",
-          "Sürüş <b>4-6 Kasım</b>'da Japonya'da yapıldı. Aracın Kore'deki resmî menzili 720 kilometre."
+          "Billboard'un yıl sonu turne listesinde BTS, <b>586,3 milyon dolar</b> gelirle birinci oldu.",
+          "Bu, Billboard kayıtlarındaki en yüksek yıllık gelir. Önceki rekor <b>Beyoncé</b>'deydi: 570,5 milyon dolar.",
+          "'Arirang' turnesinde <b>48 konser</b> verildi. Konser başına ortalama 61.800 seyirci geldi."
         ],
-        "cat": "TEKNOLOJİ",
-        "photo": "nexofcev.jpg",
+        "cat": "KÜLTÜR",
+        "photo": "btsmetlife.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Hyundai Motor",
-        "credit": "Foto: Rutger van der Maar / Wikimedia Commons, CC BY 2.0 · temsili görsel, önceki nesil Nexo (Hollanda, 2022)",
-        "headline": "Hyundai Nexo tek hidrojen dolumuyla <em>1.468 kilometre</em> gitti: Guinness rekoru",
-        "sub": "Rekor sürüş kasımda Japonya'da, normal yollarda yapıldı. Önceki rekor Toyota Mirai'ye aitti.",
-        "short": "Hidrojenle 1.468 km rekoru",
+        "source": "Yonhap Haber Ajansı / Billboard",
+        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · arşiv, 2019 turnesi (MetLife Stadyumu, ABD)",
+        "headline": "BTS, Billboard'un yıl sonu turne listesinde birinci: <em>586 milyon dolar</em>",
+        "sub": "'Arirang' dünya turnesi 48 konserle Billboard kayıtlarının en yüksek yıllık gelirine ulaştı. Grup bu listede ilk kez zirvede.",
+        "short": "BTS turne gelirinde dünya birincisi",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Hyundai'nin hidrojen yakıt hücreli otomobili <b>Nexo</b>, tek dolumla <b>1.468,95 kilometre</b> yol gitti. Guinness, 9 Aralık'ta Seul'de şirkete rekor belgesini verdi.",
-              "Sürüş <b>4-6 Kasım</b> arasında Japonya'da yapıldı. Araçlar Shizuoka'dan yola çıktı, Kansai ve Kyushu üzerinden Kagoshima'ya ulaştı. Rota 14 eyaletin normal yollarından geçti.",
-              "Denemeye seri üretim özelliklerinde <b>üç Nexo</b> katıldı. Guinness hakemi dolum kapaklarını mühürledi. Üç araç da eski rekoru geçti."
+              "ABD'li müzik dergisi <b>Billboard</b> 8 Aralık'ta yıl sonu 'Top Tours' listesini açıkladı. BTS <b>586,3 milyon dolar</b> gelirle birinci oldu. Bad Bunny ikinci, The Weeknd üçüncü sırada.",
+              "Billboard'a göre bu, kendi konser kayıtlarındaki <b>en yüksek yıllık gelir</b>. Önceki rekor 2023'te 570,5 milyon dolarla Beyoncé'ye aitti. Dergi, Taylor Swift'in 'Eras' turnesinin verilerinin kendisine bildirilmediğini de not ediyor.",
+              "Liste 1 Ekim 2025 ile 30 Eylül 2026 arasındaki konserleri kapsıyor. BTS bu sürede <b>48 konser</b> verdi. Grup 2019'da üçüncü olmuştu, zirveye ilk kez çıktı."
             ]
           },
           {
-            "label": "NE KADAR UZUN?",
+            "label": "RAKAMLARLA",
             "items": [
-              "Önceki rekor <b>1.360,378 kilometre</b> ile Toyota Mirai'ye aitti. Mirai bu mesafeyi Ağustos 2021'de ABD'nin Kaliforniya eyaletinde yapmıştı. Fark 108 kilometreden fazla.",
-              "Nexo'nun Kore'deki resmî menzili <b>720 kilometre</b>. Rekor mesafe bunun iki katından fazla. İstanbul-Ankara kara yolunun da <b>üç katından</b> uzun.",
-              "Sürücüler trafiğe ve yokuşlara göre sürüşü ayarladı, mühendisler araç verilerini anlık izledi. Yani bu bir rekor denemesi. Günlük kullanım için açıklanan menzil 720 kilometre."
+              "Konser başına ortalama gelir <b>12,2 milyon dolar</b>, ortalama seyirci 61.800 kişi. Satılan bilet sayısı 3 milyona yakın.",
+              "Grup <b>20 şehirde</b> sahne aldı ve her şehirde en az iki konser verdi. En yüksek gelir Los Angeles ve Las Vegas'tan, en düşük gelir Kore'den geldi. Billboard bunu Kore'deki düşük bilet fiyatlarıyla açıklıyor.",
+              "Ekimdeki Güney Amerika turu ve kasımdaki Kaohsiung (Tayvan) konserleri eklenince toplam <b>65 konser ve 777,4 milyon dolar</b>. Turne sürüyor: aralıkta 12, 2027'nin ilk çeyreğinde 11 konser var."
             ]
           }
         ],
-        "reelWhy": "Rekor mesafe İstanbul-Ankara yolunun üç katından uzun.",
+        "reelWhy": "En düşük gelir Kore konserlerinden geldi: biletler orada daha ucuz.",
         "word": {
-          "ko": "수소",
-          "rom": "suso",
-          "mean": "hidrojen",
-          "exKo": "이 차는 수소로 가요.",
-          "exTr": "Bu araba hidrojenle gidiyor."
+          "ko": "공연",
+          "rom": "gongyeon",
+          "mean": "konser, gösteri",
+          "exKo": "공연 표를 샀어요.",
+          "exTr": "Konser bileti aldım."
         },
-        "question": "Hidrojenli bir araba kullanır mıydın?"
+        "question": "Hiç K-pop konserine gittin mi?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "9 DIC 2026",
+    "date": "10 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -131,92 +136,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261209-snow52",
-        "hook": "<em>52 cm</em> de nieve en las montañas de Corea",
+        "id": "261210-rainrecord",
+        "hook": "Seúl: <em>6 días</em> seguidos de lluvia, récord de diciembre",
         "reel": [
-          "El pico Hyangnobong, en Gangwon, acumulaba <b>51,8 cm</b> de nieve la mañana del 9 de diciembre.",
-          "Alerta por nevadas en tres zonas de montaña. Se esperan 30-50 cm hasta el <b>día 11</b>.",
-          "En Seúl solo llueve. Termina la noche del día 10, con <b>3 a 6 grados</b>."
+          "En Seúl llueve desde el día 5. Es la racha más larga de diciembre desde <b>1973</b>.",
+          "En las montañas de Gangwon, la nieve llegó a <b>78 cm</b> en tres días.",
+          "La lluvia para desde la noche del 10. En Seúl, la tarde del <b>11</b> estará despejada."
         ],
         "cat": "CLIMA",
-        "photo": "gangwonsnow.jpg",
+        "photo": "yanghwarain.jpg",
         "pos": "center top",
         "source": "Agencia Yonhap / Administración Meteorológica de Corea",
-        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · imagen ilustrativa, Daegwallyeong, Gangwon (2015)",
-        "headline": "Fuerte nevada en el este de Corea: <em>52 cm</em> en el pico Hyangnobong",
-        "sub": "Hay alerta por nevadas en las montañas de Gangwon. La nieve y la lluvia seguirán hasta el 11 de diciembre. En Seúl solo se espera lluvia.",
-        "short": "52 cm de nieve en Gangwon",
+        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa, Yanghwa-ro, Seúl (2020)",
+        "headline": "Seúl suma 6 días seguidos de lluvia: récord de diciembre <em>desde 1973</em>",
+        "sub": "La lluvia de invierno, inusualmente larga, empieza a parar la noche del 10 de diciembre. En las montañas de Gangwon la nieve llegó a 78 cm.",
+        "short": "Récord de lluvia en Seúl",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "En el pico <b>Hyangnobong</b> (Goseong, provincia de Gangwon) había <b>51,8 cm</b> de nieve a las 8:30 del 9 de diciembre. En Seoraksan había 34,7 cm y en el paso de Misiryeong, 29 cm.",
-              "La Administración Meteorológica de Corea emitió <b>alerta por fuertes nevadas</b> para las zonas de montaña de Goseong, Hongcheon e Inje. En las zonas de montaña cercanas sigue el aviso por nieve.",
-              "Hasta el <b>11 de diciembre</b> se esperan 30-50 cm en las montañas del norte de Gangwon, y más de 70 cm en algunos puntos. En el centro y el sur, 10-30 cm."
+              "En <b>Seúl</b> llueve desde el sábado 5 de diciembre: el día 10 fue el sexto seguido. Según la agencia meteorológica, es el récord de <b>días seguidos de precipitación</b> en diciembre desde 1973.",
+              "En las montañas de Gangwon cayó nieve. Entre el día 8 y las 9:00 del día 10 se midieron 78,4 cm en <b>Hyangnobong</b>, 69,2 cm en Seoraksan y Misiryeong, y 34,7 cm en Daegwallyeong.",
+              "La nieve pesada derribó árboles en Gangwon. Los bomberos recibieron <b>8 avisos</b> entre el día 9 y la mañana del 10: 4 en Pyeongchang, 3 en Gangneung y 1 en Yangyang."
             ]
           },
           {
             "label": "SI VAS A VIAJAR",
             "items": [
-              "En <b>Seúl</b> no nieva, llueve. La lluvia termina la noche del 10 de diciembre. Ese día habrá entre 3 y 6 grados. Lleva paraguas y calzado impermeable.",
-              "En Gangwon dejará de nevar y llover la <b>mañana del 11</b>. Si vas a montañas como Seoraksan o a una estación de esquí, revisa el estado de las carreteras antes de salir.",
-              "En la costa este habrá rachas de viento de unos <b>55 km/h</b> y oleaje fuerte. La agencia meteorológica pide no acercarse a rompeolas ni a rocas de la orilla."
+              "La lluvia para desde la <b>noche del 10</b>, empezando por el sur. En Seúl y alrededores sigue hasta la madrugada del 11; en Gangwon, hasta la mañana del 11.",
+              "En <b>Seúl</b>, la tarde del 11 de diciembre estará despejada, con entre 3 y 7 grados. Lleva paraguas por la mañana y abrigo todo el día.",
+              "En las montañas de Gangwon pueden caer <b>5-20 cm</b> más de nieve hasta el día 11. Hay aviso por deslizamientos y caída de rocas. En la costa este, no te acerques a los rompeolas."
             ]
           }
         ],
-        "reelWhy": "Si vas a Gangwon, revisa el estado de las carreteras antes de salir.",
+        "reelWhy": "Si vas a Seúl, la tarde del día 11 estará despejada.",
         "word": {
-          "ko": "눈",
-          "rom": "nun",
-          "mean": "nieve",
-          "exKo": "눈이 많이 와요.",
-          "exTr": "Está nevando mucho."
+          "ko": "비",
+          "rom": "bi",
+          "mean": "lluvia",
+          "exKo": "비가 계속 와요.",
+          "exTr": "Sigue lloviendo."
         },
-        "question": "¿Has visto nieve hasta las rodillas?"
+        "question": "¿Cuántos días seguidos de lluvia has vivido?"
       },
       {
-        "id": "261209-nexorecord",
-        "hook": "<em>1.468 km</em> con un solo tanque de hidrógeno",
+        "id": "261210-btstour",
+        "hook": "La gira de BTS, número uno mundial: <em>586 millones</em>",
         "reel": [
-          "El Hyundai Nexo, un automóvil de hidrógeno, recorrió <b>1.468,95 km</b> con una sola carga: récord Guinness.",
-          "El récord anterior era del Toyota Mirai: <b>1.360 km</b>. La diferencia es de 108 km.",
-          "La prueba fue en Japón del <b>4 al 6 de noviembre</b>. Autonomía oficial: 720 km."
+          "BTS encabeza la lista anual de giras de Billboard con <b>586,3 millones de dólares</b>.",
+          "Es la mayor cifra anual en los registros de Billboard. Superó a <b>Beyoncé</b>, con 570,5 millones.",
+          "La gira 'Arirang' sumó <b>48 conciertos</b>, con 61.800 espectadores de media por noche."
         ],
-        "cat": "TECNOLOGÍA",
-        "photo": "nexofcev.jpg",
+        "cat": "CULTURA",
+        "photo": "btsmetlife.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Hyundai Motor",
-        "credit": "Foto: Rutger van der Maar / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa, Nexo de la generación anterior (Países Bajos, 2022)",
-        "headline": "El Hyundai Nexo recorre <em>1.468 km</em> con una sola carga de hidrógeno: récord Guinness",
-        "sub": "La prueba se hizo en noviembre en Japón, por carreteras abiertas al tráfico. El récord anterior era del Toyota Mirai.",
-        "short": "Récord: 1.468 km con hidrógeno",
+        "source": "Agencia Yonhap / Billboard",
+        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · archivo, gira de 2019 (MetLife Stadium, EE. UU.)",
+        "headline": "BTS, número uno en la lista anual de giras de Billboard: <em>586 millones de dólares</em>",
+        "sub": "La gira mundial 'Arirang' logró con 48 conciertos la mayor recaudación anual en los registros de Billboard. Es la primera vez que el grupo lidera esta lista.",
+        "short": "BTS, la gira número uno del año",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "El <b>Nexo</b>, el automóvil de pila de hidrógeno de Hyundai, recorrió <b>1.468,95 km</b> con una sola carga. Guinness entregó el certificado del récord a la empresa el 9 de diciembre en Seúl.",
-              "La prueba se hizo del <b>4 al 6 de noviembre</b> en Japón. Los autos salieron de Shizuoka y llegaron a Kagoshima pasando por Kansai y Kyushu, por carreteras públicas de 14 prefecturas.",
-              "Participaron <b>tres Nexo</b> con especificaciones de serie. Un juez de Guinness selló las bocas de carga. Los tres superaron el récord anterior."
+              "La revista estadounidense <b>Billboard</b> publicó el 8 de diciembre su lista anual 'Top Tours'. BTS quedó primero con <b>586,3 millones de dólares</b>. Bad Bunny fue segundo y The Weeknd, tercero.",
+              "Según Billboard, es la <b>mayor recaudación anual</b> de sus registros. El récord anterior era de Beyoncé: 570,5 millones en 2023. La revista aclara que no tiene los datos de la gira 'Eras' de Taylor Swift.",
+              "La lista cuenta los conciertos del 1 de octubre de 2025 al 30 de septiembre de 2026. En ese periodo BTS dio <b>48 conciertos</b>. El grupo fue tercero en 2019 y nunca había sido primero."
             ]
           },
           {
-            "label": "¿CUÁNTO ES?",
+            "label": "EN CIFRAS",
             "items": [
-              "El récord anterior era del Toyota Mirai: <b>1.360,378 km</b>, logrados en agosto de 2021 en California, Estados Unidos. La diferencia supera los 108 km.",
-              "La autonomía oficial del Nexo en Corea es de <b>720 km</b>. El récord es más del doble. También es más que ir de Madrid a Barcelona <b>y volver</b> por carretera.",
-              "Los conductores ajustaron la conducción según el tráfico y las cuestas, y los ingenieros siguieron los datos en tiempo real. Es una prueba de récord. Para el uso diario, la cifra oficial es 720 km."
+              "Cada concierto recaudó de media <b>12,2 millones de dólares</b> y reunió a 61.800 personas. Se vendieron casi 3 millones de entradas.",
+              "El grupo actuó en <b>20 ciudades</b>, con al menos dos conciertos en cada una. Las que más recaudaron: Los Ángeles y Las Vegas. Donde menos, Corea: según Billboard, porque allí las entradas son más baratas.",
+              "Con la gira por Sudamérica de octubre y las fechas de Kaohsiung en noviembre, son <b>65 conciertos y 777,4 millones de dólares</b>. Quedan 12 conciertos en diciembre y 11 en el primer trimestre de 2027."
             ]
           }
         ],
-        "reelWhy": "Es más que ir de Madrid a Barcelona y volver por carretera.",
+        "reelWhy": "Donde menos recaudó fue en Corea: allí las entradas son más baratas.",
         "word": {
-          "ko": "수소",
-          "rom": "suso",
-          "mean": "hidrógeno",
-          "exKo": "이 차는 수소로 가요.",
-          "exTr": "Este auto funciona con hidrógeno."
+          "ko": "공연",
+          "rom": "gongyeon",
+          "mean": "concierto, espectáculo",
+          "exKo": "공연 표를 샀어요.",
+          "exTr": "Compré una entrada para el concierto."
         },
-        "question": "¿Usarías un auto de hidrógeno?"
+        "question": "¿Has ido alguna vez a un concierto de K-pop?"
       }
     ]
   }
