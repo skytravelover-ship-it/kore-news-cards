@@ -1282,5 +1282,19 @@
    "ig_reels_video_view_total_time": 494364
   },
   "at": "2026-12-09T18:11:25+00:00"
+ },
+ "tr/261209-nexorecord/reel": {
+  "metrics": {
+   "reach": 107,
+   "views": 123,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6627,
+   "ig_reels_video_view_total_time": 715778
+  },
+  "at": "2026-12-10T07:36:24+00:00"
  }
 }
