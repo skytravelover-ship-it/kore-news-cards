@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-10T03:07:51+00:00",
+ "collected_at": "2026-12-10T22:51:37+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,11 +9,11 @@
     "media_count": 30
    },
    "account_day": {
-    "reach": 214,
-    "views": 237,
-    "accounts_engaged": 1,
+    "reach": 108,
+    "views": 123,
+    "accounts_engaged": 0,
     "total_interactions": 0,
-    "profile_views": 1,
+    "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
@@ -658,11 +658,11 @@
     "media_count": 59
    },
    "account_day": {
-    "reach": 132,
-    "views": 151,
-    "accounts_engaged": 1,
-    "total_interactions": 1,
-    "profile_views": 1,
+    "reach": 38,
+    "views": 45,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
+    "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
