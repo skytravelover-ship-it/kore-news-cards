@@ -1296,5 +1296,19 @@
    "ig_reels_video_view_total_time": 715778
   },
   "at": "2026-12-10T07:36:24+00:00"
+ },
+ "es/261210-rainrecord/reel": {
+  "metrics": {
+   "reach": 22,
+   "views": 30,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 18322,
+   "ig_reels_video_view_total_time": 403084
+  },
+  "at": "2026-12-11T15:48:37+00:00"
  }
 }
