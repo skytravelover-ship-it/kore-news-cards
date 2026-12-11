@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-10T22:51:37+00:00",
+ "collected_at": "2026-12-11T15:12:57+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,8 +9,8 @@
     "media_count": 30
    },
    "account_day": {
-    "reach": 108,
-    "views": 123,
+    "reach": 1,
+    "views": 0,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -48,7 +48,7 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 100,
+      "reach": 101,
       "views": 108,
       "saved": 0,
       "shares": 0,
@@ -118,8 +118,8 @@
       "likes": 1,
       "comments": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 4504,
-      "ig_reels_video_view_total_time": 567573
+      "ig_reels_avg_watch_time": 4494,
+      "ig_reels_video_view_total_time": 570857
      }
     },
     {
@@ -655,17 +655,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 59
+    "media_count": 60
    },
    "account_day": {
-    "reach": 38,
-    "views": 45,
+    "reach": 20,
+    "views": 25,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18124831937065159",
+     "key": "es/261210-rainrecord/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-11T00:41:10+0000",
+     "permalink": "https://www.instagram.com/reel/DgydroNBR3a/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 20,
+      "views": 28,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 19931,
+      "ig_reels_video_view_total_time": 398636
+     }
+    },
     {
      "id": "18002069817051876",
      "key": "es/261208-pandatwins/reel",
@@ -1693,27 +1714,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4441,
       "ig_reels_video_view_total_time": 22205
-     }
-    },
-    {
-     "id": "18494096260106924",
-     "key": "es/261103-seoulspend/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-11-03T22:03:57+0000",
-     "permalink": "https://www.instagram.com/p/DfS6UJaF4WW/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 2,
-      "views": 3,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 1,
-      "follows": 0
      }
     }
    ],
