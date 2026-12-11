@@ -1,30 +1,29 @@
-// 2026-12-10 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(기상청·강원지방기상청·강원소방본부·빌보드 인용)
-//  - 261210-rainrecord (TR·ES): 12/10 08:52 "엿새째 이어진 눈비, 밤부터 그쳐…강원산지 최고 20㎝ 더 적설" (AKR20261210037100530)
-//    + 12/10 09:47 "최대 80㎝ 눈 쌓인 강원서 나무 전도 잇따라…119 신고 8건" (AKR20261210059800062)
-//    + 12/10 09:00 "[내일날씨] 대부분 지역 비 그쳐" (AKR20261210014500004).
-//    서울 5일(토)부터 엿새째 비, 서울 등 곳곳에서 1973년 이후 12월 최장 연속 강수일 기록 경신.
-//    그치는 때: 10일 밤 남쪽부터, 수도권 11일 새벽, 강원 11일 아침. 11일 서울 3~7도, 오후 맑음(강수확률 0).
-//    8일~10일 09시 적설: 향로봉 78.4cm, 미시령·설악산 각 69.2cm, 대관령 34.7cm. 추가 적설 강원 중·북부 산지 5~20cm.
-//    나무 쓰러짐 119 신고 8건(평창 4, 강릉 3, 양양 1). 산사태·낙석 주의, 동해안 너울(방파제 접근 자제).
-//    점수: 놀라움 2(기록) + 시사성 2 + 쓸모 2(여행 실용) + 현지 연결 0 + 그림 2 = 8.
-//    참고: 12/9 snow52는 TR·ES 모두 '시각 지남'으로 게시되지 않아 내용이 겹치지 않음.
-//  - 261210-btstour (TR·ES): 12/9 14:49 "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)" (AKR20261209060451005)
-//    빌보드 12/8(현지) 연말 '톱 투어' 1위, 5억8,630만 달러. 종전 박스스코어 최대는 비욘세 2023년 5억7,050만 달러.
-//    단서: 테일러 스위프트 '에라스 투어' 자료는 빌보드에 제출되지 않음(원고에 명시).
-//    집계 2025-10-01~2026-09-30, '아리랑' 투어 48회, 회당 평균 1,220만 달러·6만1,800명, 티켓 300만 장에 조금 못 미침.
-//    20개 도시 모두 2회 이상, 최고 LA·라스베이거스, 최저 한국(티켓값이 낮아서). 2019년 3위가 종전 최고.
-//    10월 남미·11월 가오슝 포함 65회 7억7,740만 달러. 12월 12회, 내년 1분기 11회 예정. 2위 배드 버니, 3위 더 위켄드.
-//    점수: 놀라움 2 + 시사성 2 + 쓸모 0 + 현지 연결 1(ES: 배드 버니 2위·남미 투어) + 그림 2 = 7(TR은 현지 연결 0으로 6).
-//  - 제외: 철도파업 유보(5점, '안 일어난 일'이라 첫 화면이 약함), 아마데우스 전산 장애 항공 지연(이미 복구, 4점),
-//    이강인 아틀레티코 1-1(ES 5점, 무료 사진 없음), 중등과학올림피아드 전원 금(5점), 투썸 아이스 음료 24%↑(12/8 icedecember와 중복),
-//    5호선 1시간 운행 중단(이미 재개), 국회·예산·논문 공방 등 정치 기사(제외 대상).
-// 사진: Wikimedia Commons. yanghwarain.jpg(Tony, CC BY 2.0, 2020-08 서울 양화로 비 오는 밤 자료 사진), btsmetlife.jpg(I DARE U JK, CC BY 3.0, 2019-05-18 메트라이프 스타디움 공연 자료 사진).
-// 인사이트 반영(12/10): TR 카테고리 점수 GEZİ가 가장 높음(REPORT 다음 행동, 표본 3개 이상) → TR 날씨 뉴스를 GEZİ(여행 실용)로 분류하고 둘째 장을 여행자 안내로.
+// 2026-12-11 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(인천국제공항공사·대한적십자사·문화체육관광부 인용)
+//  - 261211-icnrecord (TR·ES): 12/11 07:17 "올해 인천공항 국제선 여객수 '역대 최대'…세계 2위 전망" (AKR20261210167200065)
+//    올해 12/10까지 잠정 7,371만 명 > 지난해 7,355만 명(2001년 개항 이후 최대). 연말 7,800만여 명, 세계 3위→2위 전망.
+//    상반기 ACI 기준 1위, 3분기 런던 히스로에 선두 내줌. 1~11월 환승객 804만 명(종전 최대 2024년 725만 명).
+//    공사 설명: 중동 군사 긴장으로 항공 수요 유입. 103개 항공사, 52개국 182개 도시. 수용 능력 연 1억600만 명(2024-11).
+//    2028년부터 1터미널 종합개선 공사, 대체 터미널 검토, 5단계(제5활주로·제3터미널) 추진.
+//    점수: 놀라움 2(기록·세계 2위) + 시사성 1 + 쓸모 1(여행) + 현지 연결 0 + 그림 2 = 6.
+//  - 261211-busankan (TR만): 12/11 09:33 "적십자, 튀르키예 동부 혈액원 재건지원…참전 기려 '부산' 명명" (AKR20261211043500504)
+//    12/7(현지) 하타이주 이스켄데룬에서 '이스켄데룬-부산 혈액원' 착공식. 기존 혈액원은 하타이 의료기관 혈액의 99.5% 공급, 2023-02 지진으로 사용 불가.
+//    지원: 신규 혈액원 + 헌혈차량 2대 + 헌혈의집 2곳(안타키아·크르칸). 내진 설계. 내년(2027) 가을 준공 목표, 튀르키예 적신월사 운영.
+//    이름: 1950년 10월 튀르키예 여단이 이스켄데룬항을 출발해 부산에 도착한 인연.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 2 + 그림 1 = 6. (인도적 지원 뉴스, 터키 국내 정치 아님)
+//  - 261211-untourism (ES만): 12/11 09:25 "인제 하추리·상주 함창명주, 유엔관광기구 최우수 관광 마을로" (AKR20261211027300030)
+//    12/10(현지) 부에노스아이레스 시상식. 65개국 260여 개 마을 응모. 하추리 주민 210여 명(설악산 자락), 함창명주마을 양잠·명주 길쌈 체험.
+//    진주 승산마을은 '도약 지원 마을'(3년 내 재응모 시 우선심사). 2021년 시작, 인구 1만5천 명 미만, 국가별 최대 8곳 추천.
+//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(여행) + 현지 연결 1(부에노스아이레스 시상식) + 그림 1 = 6.
+//  - 제외: 12월 강수량 역대 최고(12/10 rainrecord와 겹침), 서울달 13만 명(5점, 무료 사진 없음), 젠틀몬스터 AI 안경 오픈런(11/1 aiglasses와 겹침),
+//    BTS·제니 빌보드 100선(12/10 btstour와 겹침), 청주공항 500만(4점), 대법원장 탄핵·북한 미사일(제외 대상), 증시 급락(4점).
+// 사진: Wikimedia Commons. icnt2hall.jpg(AirportTerminalGuy, CC BY 4.0, 2024-07 인천공항 2터미널 출국장 자료 사진),
+//   busanharbor.jpg(cezzie901, CC BY 2.0, 2015-04 부산타워에서 본 남항), seoraksan.jpg(lumoplank, CC0, 설악산 자료 사진).
+// 인사이트 반영(12/11): 새 변경 없음. 12/10의 'TR 여행 실용은 GEZİ로 분류'를 유지(공항 뉴스를 GEZİ로).
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "10 ARALIK 2026",
+    "date": "11 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -34,99 +33,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261210-rainrecord",
-        "hook": "Seul'de <em>6 gün</em> aralıksız yağmur: Aralık rekoru",
+        "id": "261211-busankan",
+        "hook": "İskenderun'un yeni kan merkezine <em>Busan</em> adı verildi",
         "reel": [
-          "Seul'de yağmur 5 Aralık'tan beri sürüyor. Bu, <b>1973</b>'ten beri aralık ayının en uzun yağış serisi.",
-          "Gangwon dağlarında kar <b>78 santimetreyi</b> buldu. Hyangnobong zirvesinde üç günde 78,4 santimetre ölçüldü.",
-          "Yağış 10 Aralık gecesi dinmeye başlıyor. Seul'de <b>11 Aralık</b> öğleden sonra hava açık, 3-7 derece."
+          "Kore Kızılhaçı, İskenderun'da yeni bir kan merkezi yaptırıyor. Temel <b>7 Aralık</b>'ta atıldı.",
+          "Adı İskenderun-Busan Kan Merkezi. Türk Tugayı <b>1950</b>'de İskenderun'dan yola çıkıp Busan'a varmıştı.",
+          "Eski merkez 2023 depreminde kullanılamaz hale geldi. Yenisinin <b>2027 sonbaharında</b> bitmesi hedefleniyor."
         ],
-        "cat": "GEZİ",
-        "photo": "yanghwarain.jpg",
+        "cat": "TÜRKİYE-KORE",
+        "photo": "busanharbor.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
-        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · temsili görsel, Seul'de Yanghwa-ro (2020)",
-        "headline": "Seul'de 6 gün aralıksız yağmur: <em>1973'ten beri</em> aralık rekoru",
-        "sub": "Olağandışı uzun süren kış yağmuru 10 Aralık gecesi dinmeye başlıyor. Gangwon dağlarında kar 78 santimetreyi buldu.",
-        "short": "Seul'de 6 gün yağmur rekoru",
+        "source": "Yonhap Haber Ajansı / Kore Kızılhaçı",
+        "credit": "Foto: cezzie901 / Wikimedia Commons, CC BY 2.0 · temsili görsel, Busan'da Nam Limanı (2015)",
+        "headline": "İskenderun'da yeni kan merkezine <em>Busan</em> adı: Kore Kızılhaçı yaptırıyor",
+        "sub": "2023 depreminde kullanılamaz hale gelen merkezin yerine yenisi yapılıyor. Ad, 1950'de İskenderun'dan Busan'a giden Türk Tugayı'nın anısına seçildi.",
+        "short": "İskenderun'a 'Busan' adlı kan merkezi",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "<b>Seul</b>'de yağmur 5 Aralık Cumartesi günü başladı ve 10 Aralık'ta altıncı gününe girdi. Kore Meteoroloji İdaresi'ne göre Seul dahil birçok yerde, 1973'ten beri aralık ayının <b>en uzun kesintisiz yağış</b> rekoru kırıldı.",
-              "Doğudaki Gangwon dağlarında yağış kar olarak düştü. 8 Aralık'tan 10 Aralık saat 09.00'a kadar <b>Hyangnobong</b>'da 78,4, Seoraksan ve Misiryeong'da 69,2, Daegwallyeong'da 34,7 santimetre kar ölçüldü.",
-              "Gangwon'da ağır kar yüzünden ağaçlar devrildi. İtfaiyeye 9 Aralık'tan 10 Aralık sabahına kadar <b>8 ihbar</b> geldi: Pyeongchang'da 4, Gangneung'da 3, Yangyang'da 1."
+              "<b>Kore Kızılhaçı</b>, 7 Aralık'ta Hatay'ın İskenderun ilçesinde 'İskenderun-Busan Kan Merkezi'nin temel atma törenini yaptı. Kurum bunu 11 Aralık'ta duyurdu.",
+              "Eski İskenderun kan merkezi, Hatay'daki sağlık kuruluşlarına giden kanın <b>yüzde 99,5</b>'ini karşılıyordu. Şubat 2023 depreminde bina kullanılamaz hale geldi.",
+              "Kore Kızılhaçı, Türk Kızılay'a yeni merkezin yanında <b>2 kan bağışı aracı</b> ve 2 bağış noktası da sağlıyor. Bağış noktaları Antakya ve Kırıkhan'da kurulacak."
             ]
           },
           {
-            "label": "GİDECEKSEN",
+            "label": "NEDEN BUSAN?",
             "items": [
-              "Yağış <b>10 Aralık gecesi</b> güneyden başlayarak diniyor. Seul ve çevresinde 11 Aralık şafağına, Gangwon'da 11 Aralık sabahına kadar sürecek.",
-              "<b>Seul</b>'de 11 Aralık öğleden sonra hava açık. Sıcaklık 3 ile 7 derece arasında. Sabah saatleri için şemsiye, gün boyu kalın mont al.",
-              "Gangwon dağlarına 11 Aralık'a kadar <b>5-20 santimetre</b> daha kar yağabilir. Zemin yumuşadı; idare heyelan ve kaya düşmesine karşı uyarıyor. Doğu kıyısında dalgakıranlara yaklaşma."
+              "Ekim <b>1950</b>'de Kore Savaşı'na katılan Türk Tugayı İskenderun Limanı'ndan yola çıktı ve Busan'a vardı. Kore Kızılhaçı, adı bu bağın anısına seçtiğini açıkladı.",
+              "Yeni bina <b>depreme dayanıklı</b> tasarım ölçütleriyle yapılacak. Kan alma, işleme ve saklama için gereken tesis ve donanım kurulacak.",
+              "Merkezin <b>2027 sonbaharında</b> tamamlanması hedefleniyor. Bittiğinde Türk Kızılay işletecek. Bağış araçları, kan bağışına erişimin zor olduğu bölgelerde çalışacak."
             ]
           }
         ],
-        "reelWhy": "Seul'e gidiyorsan 11 Aralık öğleden sonra hava açık.",
+        "reelWhy": "Eski merkez Hatay'daki kanın yüzde 99,5'ini sağlıyordu.",
         "word": {
-          "ko": "비",
-          "rom": "bi",
-          "mean": "yağmur",
-          "exKo": "비가 계속 와요.",
-          "exTr": "Yağmur yağmaya devam ediyor."
+          "ko": "형제",
+          "rom": "hyeongje",
+          "mean": "kardeş",
+          "exKo": "튀르키예는 형제의 나라예요.",
+          "exTr": "Türkiye kardeş ülkedir."
         },
-        "question": "En uzun kaç gün aralıksız yağmur gördün?"
+        "question": "Kore Savaşı'na katılan Türk Tugayı'nı biliyor muydun?"
       },
       {
-        "id": "261210-btstour",
-        "hook": "BTS turnesi <em>586 milyon dolarla</em> dünya birincisi",
+        "id": "261211-icnrecord",
+        "hook": "Incheon Havalimanı rekor kırdı: <em>73,7 milyon</em> yolcu",
         "reel": [
-          "Billboard'un yıl sonu turne listesinde BTS, <b>586,3 milyon dolar</b> gelirle birinci oldu.",
-          "Bu, Billboard kayıtlarındaki en yüksek yıllık gelir. Önceki rekor <b>Beyoncé</b>'deydi: 570,5 milyon dolar.",
-          "'Arirang' turnesinde <b>48 konser</b> verildi. Konser başına ortalama 61.800 seyirci geldi."
+          "Incheon Havalimanı'nın dış hat yolcu sayısı 10 Aralık'ta <b>73,71 milyona</b> ulaştı. Geçen yılın tamamı 73,55 milyondu.",
+          "Yıl sonunda <b>78 milyon</b> bekleniyor. Bu, dış hat yolcusunda dünya ikinciliği demek.",
+          "Aktarma yolcusu da rekor: ocak-kasım döneminde <b>8,04 milyon</b>. Önceki rekor 7,25 milyondu."
         ],
-        "cat": "KÜLTÜR",
-        "photo": "btsmetlife.jpg",
+        "cat": "GEZİ",
+        "photo": "icnt2hall.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Billboard",
-        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · arşiv, 2019 turnesi (MetLife Stadyumu, ABD)",
-        "headline": "BTS, Billboard'un yıl sonu turne listesinde birinci: <em>586 milyon dolar</em>",
-        "sub": "'Arirang' dünya turnesi 48 konserle Billboard kayıtlarının en yüksek yıllık gelirine ulaştı. Grup bu listede ilk kez zirvede.",
-        "short": "BTS turne gelirinde dünya birincisi",
+        "source": "Yonhap Haber Ajansı / Incheon Uluslararası Havalimanı İşletmesi",
+        "credit": "Foto: AirportTerminalGuy / Wikimedia Commons, CC BY 4.0 · arşiv, Incheon 2. Terminal (2024)",
+        "headline": "Incheon Havalimanı rekor kırdı: dış hatlarda <em>73,7 milyon</em> yolcu",
+        "sub": "Yıl bitmeden geçen yılın toplamı aşıldı. Yıl sonunda 78 milyon yolcu ve dünya ikinciliği bekleniyor.",
+        "short": "Incheon Havalimanı'nda yolcu rekoru",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "ABD'li müzik dergisi <b>Billboard</b> 8 Aralık'ta yıl sonu 'Top Tours' listesini açıkladı. BTS <b>586,3 milyon dolar</b> gelirle birinci oldu. Bad Bunny ikinci, The Weeknd üçüncü sırada.",
-              "Billboard'a göre bu, kendi konser kayıtlarındaki <b>en yüksek yıllık gelir</b>. Önceki rekor 2023'te 570,5 milyon dolarla Beyoncé'ye aitti. Dergi, Taylor Swift'in 'Eras' turnesinin verilerinin kendisine bildirilmediğini de not ediyor.",
-              "Liste 1 Ekim 2025 ile 30 Eylül 2026 arasındaki konserleri kapsıyor. BTS bu sürede <b>48 konser</b> verdi. Grup 2019'da üçüncü olmuştu, zirveye ilk kez çıktı."
+              "Incheon Uluslararası Havalimanı İşletmesi'nin geçici verilerine göre, yılbaşından <b>10 Aralık</b>'a kadar dış hat yolcu sayısı <b>73,71 milyon</b> oldu. Geçen yılın toplamı olan 73,55 milyon aşıldı. Bu, 2001'deki açılıştan beri en yüksek rakam.",
+              "İşletme yıl sonunda yaklaşık <b>78 milyon</b> yolcu bekliyor. Bu gerçekleşirse Incheon, dış hat yolcusunda geçen yılki üçüncülükten <b>dünya ikinciliğine</b> çıkacak. Yılın ilk yarısında birinciydi; üçüncü çeyrekte Londra Heathrow öne geçti.",
+              "Aktarma yolcusu ocak-kasım döneminde <b>8,04 milyon</b> oldu. Önceki rekor 2024'teki 7,25 milyondu. İşletmeye göre Orta Doğu'daki askerî gerilim nedeniyle uçuş talebinin bir kısmı Incheon'a kaydı."
             ]
           },
           {
             "label": "RAKAMLARLA",
             "items": [
-              "Konser başına ortalama gelir <b>12,2 milyon dolar</b>, ortalama seyirci 61.800 kişi. Satılan bilet sayısı 3 milyona yakın.",
-              "Grup <b>20 şehirde</b> sahne aldı ve her şehirde en az iki konser verdi. En yüksek gelir Los Angeles ve Las Vegas'tan, en düşük gelir Kore'den geldi. Billboard bunu Kore'deki düşük bilet fiyatlarıyla açıklıyor.",
-              "Ekimdeki Güney Amerika turu ve kasımdaki Kaohsiung (Tayvan) konserleri eklenince toplam <b>65 konser ve 777,4 milyon dolar</b>. Turne sürüyor: aralıkta 12, 2027'nin ilk çeyreğinde 11 konser var."
+              "Incheon'dan <b>103 havayolu</b> uçuyor. Havalimanı 52 ülkede 182 şehre bağlı.",
+              "Yıllık kapasite <b>106 milyon</b> yolcu. Bu kapasiteye Kasım 2024'te tamamlanan genişletmeyle ulaşıldı.",
+              "<b>2028</b>'den itibaren 1. Terminal'de büyük bir yenileme başlayacak. İşletme geçici terminal seçeneğini inceliyor. Uzun vadede beşinci pist ve üçüncü terminal planlanıyor."
             ]
           }
         ],
-        "reelWhy": "En düşük gelir Kore konserlerinden geldi: biletler orada daha ucuz.",
+        "reelWhy": "Yılın ilk yarısında dünya birincisiydi; sonra Heathrow öne geçti.",
         "word": {
-          "ko": "공연",
-          "rom": "gongyeon",
-          "mean": "konser, gösteri",
-          "exKo": "공연 표를 샀어요.",
-          "exTr": "Konser bileti aldım."
+          "ko": "공항",
+          "rom": "gonghang",
+          "mean": "havalimanı",
+          "exKo": "공항에 일찍 가요.",
+          "exTr": "Havalimanına erken gidiyorum."
         },
-        "question": "Hiç K-pop konserine gittin mi?"
+        "question": "Incheon Havalimanı'ndan hiç geçtin mi?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "10 DIC 2026",
+    "date": "11 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -136,92 +135,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261210-rainrecord",
-        "hook": "Seúl: <em>6 días</em> seguidos de lluvia, récord de diciembre",
+        "id": "261211-icnrecord",
+        "hook": "El aeropuerto de Incheon bate su récord: <em>73,7 millones</em>",
         "reel": [
-          "En Seúl llueve desde el día 5. Es la racha más larga de diciembre desde <b>1973</b>.",
-          "En las montañas de Gangwon, la nieve llegó a <b>78 cm</b> en tres días.",
-          "La lluvia para desde la noche del 10. En Seúl, la tarde del <b>11</b> estará despejada."
+          "Incheon sumó <b>73,71 millones</b> de pasajeros internacionales hasta el 10 de diciembre. Ya supera todo 2025.",
+          "Espera cerrar el año con unos <b>78 millones</b>: sería el segundo del mundo.",
+          "Los pasajeros en tránsito también son récord: <b>8,04 millones</b> entre enero y noviembre."
         ],
-        "cat": "CLIMA",
-        "photo": "yanghwarain.jpg",
+        "cat": "TURISMO",
+        "photo": "icnt2hall.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Administración Meteorológica de Corea",
-        "credit": "Foto: Tony / Wikimedia Commons, CC BY 2.0 · imagen ilustrativa, Yanghwa-ro, Seúl (2020)",
-        "headline": "Seúl suma 6 días seguidos de lluvia: récord de diciembre <em>desde 1973</em>",
-        "sub": "La lluvia de invierno, inusualmente larga, empieza a parar la noche del 10 de diciembre. En las montañas de Gangwon la nieve llegó a 78 cm.",
-        "short": "Récord de lluvia en Seúl",
+        "source": "Agencia Yonhap / Corporación del Aeropuerto Internacional de Incheon",
+        "credit": "Foto: AirportTerminalGuy / Wikimedia Commons, CC BY 4.0 · archivo, Terminal 2 de Incheon (2024)",
+        "headline": "El aeropuerto de Incheon bate su récord: <em>73,7 millones</em> de pasajeros internacionales",
+        "sub": "Antes de acabar el año ya superó el total de 2025. Espera cerrar con unos 78 millones y ser el segundo del mundo.",
+        "short": "Récord de pasajeros en Incheon",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "En <b>Seúl</b> llueve desde el sábado 5 de diciembre: el día 10 fue el sexto seguido. Según la agencia meteorológica, es el récord de <b>días seguidos de precipitación</b> en diciembre desde 1973.",
-              "En las montañas de Gangwon cayó nieve. Entre el día 8 y las 9:00 del día 10 se midieron 78,4 cm en <b>Hyangnobong</b>, 69,2 cm en Seoraksan y Misiryeong, y 34,7 cm en Daegwallyeong.",
-              "La nieve pesada derribó árboles en Gangwon. Los bomberos recibieron <b>8 avisos</b> entre el día 9 y la mañana del 10: 4 en Pyeongchang, 3 en Gangneung y 1 en Yangyang."
-            ]
-          },
-          {
-            "label": "SI VAS A VIAJAR",
-            "items": [
-              "La lluvia para desde la <b>noche del 10</b>, empezando por el sur. En Seúl y alrededores sigue hasta la madrugada del 11; en Gangwon, hasta la mañana del 11.",
-              "En <b>Seúl</b>, la tarde del 11 de diciembre estará despejada, con entre 3 y 7 grados. Lleva paraguas por la mañana y abrigo todo el día.",
-              "En las montañas de Gangwon pueden caer <b>5-20 cm</b> más de nieve hasta el día 11. Hay aviso por deslizamientos y caída de rocas. En la costa este, no te acerques a los rompeolas."
-            ]
-          }
-        ],
-        "reelWhy": "Si vas a Seúl, la tarde del día 11 estará despejada.",
-        "word": {
-          "ko": "비",
-          "rom": "bi",
-          "mean": "lluvia",
-          "exKo": "비가 계속 와요.",
-          "exTr": "Sigue lloviendo."
-        },
-        "question": "¿Cuántos días seguidos de lluvia has vivido?"
-      },
-      {
-        "id": "261210-btstour",
-        "hook": "La gira de BTS, número uno mundial: <em>586 millones</em>",
-        "reel": [
-          "BTS encabeza la lista anual de giras de Billboard con <b>586,3 millones de dólares</b>.",
-          "Es la mayor cifra anual en los registros de Billboard. Superó a <b>Beyoncé</b>, con 570,5 millones.",
-          "La gira 'Arirang' sumó <b>48 conciertos</b>, con 61.800 espectadores de media por noche."
-        ],
-        "cat": "CULTURA",
-        "photo": "btsmetlife.jpg",
-        "pos": "center top",
-        "source": "Agencia Yonhap / Billboard",
-        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · archivo, gira de 2019 (MetLife Stadium, EE. UU.)",
-        "headline": "BTS, número uno en la lista anual de giras de Billboard: <em>586 millones de dólares</em>",
-        "sub": "La gira mundial 'Arirang' logró con 48 conciertos la mayor recaudación anual en los registros de Billboard. Es la primera vez que el grupo lidera esta lista.",
-        "short": "BTS, la gira número uno del año",
-        "slides": [
-          {
-            "label": "¿QUÉ PASÓ?",
-            "items": [
-              "La revista estadounidense <b>Billboard</b> publicó el 8 de diciembre su lista anual 'Top Tours'. BTS quedó primero con <b>586,3 millones de dólares</b>. Bad Bunny fue segundo y The Weeknd, tercero.",
-              "Según Billboard, es la <b>mayor recaudación anual</b> de sus registros. El récord anterior era de Beyoncé: 570,5 millones en 2023. La revista aclara que no tiene los datos de la gira 'Eras' de Taylor Swift.",
-              "La lista cuenta los conciertos del 1 de octubre de 2025 al 30 de septiembre de 2026. En ese periodo BTS dio <b>48 conciertos</b>. El grupo fue tercero en 2019 y nunca había sido primero."
+              "Según datos provisionales de la corporación del aeropuerto, Incheon sumó <b>73,71 millones</b> de pasajeros internacionales entre el 1 de enero y el <b>10 de diciembre</b>. Supera los 73,55 millones de todo 2025 y es la cifra más alta desde su apertura en 2001.",
+              "La corporación espera cerrar el año con unos <b>78 millones</b>. Así pasaría del tercer puesto mundial de 2025 al <b>segundo</b> en pasajeros internacionales. Fue primero en el primer semestre; en el tercer trimestre lo superó Londres-Heathrow.",
+              "Los pasajeros en tránsito fueron <b>8,04 millones</b> entre enero y noviembre. El récord anterior era de 7,25 millones, en 2024. Según la corporación, la tensión militar en Oriente Medio desvió parte de la demanda hacia Incheon."
             ]
           },
           {
             "label": "EN CIFRAS",
             "items": [
-              "Cada concierto recaudó de media <b>12,2 millones de dólares</b> y reunió a 61.800 personas. Se vendieron casi 3 millones de entradas.",
-              "El grupo actuó en <b>20 ciudades</b>, con al menos dos conciertos en cada una. Las que más recaudaron: Los Ángeles y Las Vegas. Donde menos, Corea: según Billboard, porque allí las entradas son más baratas.",
-              "Con la gira por Sudamérica de octubre y las fechas de Kaohsiung en noviembre, son <b>65 conciertos y 777,4 millones de dólares</b>. Quedan 12 conciertos en diciembre y 11 en el primer trimestre de 2027."
+              "En Incheon operan <b>103 aerolíneas</b>. El aeropuerto conecta con 182 ciudades de 52 países.",
+              "Su capacidad es de <b>106 millones</b> de pasajeros al año, tras la ampliación terminada en noviembre de 2024.",
+              "Desde <b>2028</b> habrá una gran reforma de la Terminal 1. La corporación estudia usar una terminal alternativa. A largo plazo planea una quinta pista y una tercera terminal."
             ]
           }
         ],
-        "reelWhy": "Donde menos recaudó fue en Corea: allí las entradas son más baratas.",
+        "reelWhy": "Fue primero del mundo en el primer semestre; luego lo superó Heathrow.",
         "word": {
-          "ko": "공연",
-          "rom": "gongyeon",
-          "mean": "concierto, espectáculo",
-          "exKo": "공연 표를 샀어요.",
-          "exTr": "Compré una entrada para el concierto."
+          "ko": "공항",
+          "rom": "gonghang",
+          "mean": "aeropuerto",
+          "exKo": "공항에 일찍 가요.",
+          "exTr": "Voy temprano al aeropuerto."
         },
-        "question": "¿Has ido alguna vez a un concierto de K-pop?"
+        "question": "¿Has pasado alguna vez por el aeropuerto de Incheon?"
+      },
+      {
+        "id": "261211-untourism",
+        "hook": "Dos pueblos de Corea, entre los <em>mejores del mundo</em>",
+        "reel": [
+          "ONU Turismo eligió a Hachuri y Hamchang entre los <b>Mejores Pueblos Turísticos</b> de 2026.",
+          "El anuncio fue el 10 de diciembre en <b>Buenos Aires</b>. Se presentaron más de 260 pueblos.",
+          "Hachuri tiene unos <b>210 habitantes</b>. Hamchang enseña a tejer seda tradicional."
+        ],
+        "cat": "TURISMO",
+        "photo": "seoraksan.jpg",
+        "pos": "center top",
+        "source": "Agencia Yonhap / Ministerio de Cultura, Deportes y Turismo",
+        "credit": "Foto: lumoplank / Wikimedia Commons, CC0 · imagen ilustrativa, Parque Nacional de Seoraksan",
+        "headline": "Dos pueblos de Corea entran en la lista de <em>mejores pueblos turísticos</em> de la ONU",
+        "sub": "ONU Turismo premió en Buenos Aires a Hachuri, un pueblo de montaña de unos 210 habitantes, y a Hamchang, conocido por su seda.",
+        "short": "Dos pueblos coreanos, premiados por la ONU",
+        "slides": [
+          {
+            "label": "¿QUÉ PASÓ?",
+            "items": [
+              "<b>ONU Turismo</b> anunció el 10 de diciembre, en una ceremonia en Buenos Aires, sus 'Mejores Pueblos Turísticos' de 2026. Entre ellos hay dos de Corea: Hachuri, en Inje (Gangwon), y Hamchang, en Sangju (Gyeongsang del Norte).",
+              "Este año se presentaron más de <b>260 pueblos de 65 países</b>. Se evalúan los recursos culturales y naturales, la sostenibilidad económica y social y la cooperación público-privada.",
+              "Otro pueblo coreano, <b>Seungsan</b>, en Jinju, entró en el programa 'Upgrade'. Si se vuelve a presentar en los próximos tres años, tendrá prioridad en la evaluación."
+            ]
+          },
+          {
+            "label": "CÓMO SON",
+            "items": [
+              "<b>Hachuri</b> es un pueblo de montaña de unos 210 habitantes, al pie del monte Seoraksan. Los propios vecinos organizan actividades sobre la comida y la vida de la montaña.",
+              "<b>Hamchang</b> es una zona histórica de producción de seda. Allí los visitantes pueden probar la cría tradicional de gusanos de seda y el tejido de 'myeongju', la seda coreana.",
+              "El premio existe desde <b>2021</b>. Pueden presentarse pueblos de menos de 15.000 habitantes que vivan de la agricultura, la silvicultura, la pesca o la ganadería. Cada país puede proponer hasta 8."
+            ]
+          }
+        ],
+        "reelWhy": "Cada país puede proponer hasta 8 pueblos de menos de 15.000 habitantes.",
+        "word": {
+          "ko": "마을",
+          "rom": "maeul",
+          "mean": "pueblo, aldea",
+          "exKo": "이 마을은 조용해요.",
+          "exTr": "Este pueblo es tranquilo."
+        },
+        "question": "¿Qué pueblo pequeño de tu país recomendarías?"
       }
     ]
   }
