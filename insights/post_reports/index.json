@@ -1310,5 +1310,19 @@
    "ig_reels_video_view_total_time": 403084
   },
   "at": "2026-12-11T15:48:37+00:00"
+ },
+ "tr/261211-icnrecord/reel": {
+  "metrics": {
+   "reach": 29,
+   "views": 31,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3312,
+   "ig_reels_video_view_total_time": 96062
+  },
+  "at": "2026-12-12T07:57:27+00:00"
  }
 }
