@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-11T15:12:57+00:00",
+ "collected_at": "2026-12-12T09:40:22+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 30
+    "media_count": 31
    },
    "account_day": {
-    "reach": 1,
-    "views": 0,
+    "reach": 30,
+    "views": 32,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18457065196193076",
+     "key": "tr/261211-icnrecord/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-11T15:48:31+0000",
+     "permalink": "https://www.instagram.com/reel/Dg0Fh7vBvJ9/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 30,
+      "views": 32,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3231,
+      "ig_reels_video_view_total_time": 96934
+     }
+    },
     {
      "id": "18174265693475303",
      "key": "tr/261209-nexorecord/reel",
@@ -658,8 +679,8 @@
     "media_count": 60
    },
    "account_day": {
-    "reach": 20,
-    "views": 25,
+    "reach": 9,
+    "views": 9,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -676,15 +697,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 20,
-      "views": 28,
+      "reach": 26,
+      "views": 34,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 19931,
-      "ig_reels_video_view_total_time": 398636
+      "ig_reels_avg_watch_time": 15661,
+      "ig_reels_video_view_total_time": 407195
      }
     },
     {
