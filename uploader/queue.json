@@ -1335,5 +1335,33 @@
   "type": "reel",
   "at": "2026-12-13 02:04",
   "share_to_feed": true
+ },
+ {
+  "lang": "tr",
+  "id": "261213-koreanair",
+  "type": "reel",
+  "at": "2026-12-13 12:00",
+  "share_to_feed": true
+ },
+ {
+  "lang": "tr",
+  "id": "261213-gangwonsnow",
+  "type": "reel",
+  "at": "2026-12-13 17:07",
+  "share_to_feed": true
+ },
+ {
+  "lang": "es",
+  "id": "261213-koreanair",
+  "type": "reel",
+  "at": "2026-12-13 20:06",
+  "share_to_feed": true
+ },
+ {
+  "lang": "es",
+  "id": "261213-btspollstar",
+  "type": "reel",
+  "at": "2026-12-14 02:07",
+  "share_to_feed": true
  }
 ]

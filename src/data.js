@@ -1,33 +1,32 @@
-// 2026-12-12 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(서울시·세계배드민턴연맹 경기 결과 인용)
-//  - 261212-winterfesta (TR·ES): 12/11 11:15 "내일 광화문광장서 서울윈터페스티벌 통합개막식" (AKR20261211029600004) + 영문판 AEN20261211004100315
-//    12/12(토) 18:00 광화문광장 통합 개막식. 내년 1/31까지. 지난해 방문객 약 1,100만 명(영문판 "nearly 11 million"). 주제 '판타지아 서울'.
-//    장소: 광화문광장·청계천·서울광장·DDP·보신각·뚝섬한강공원. 행사: 서울라이트 광화문, 광화문 마켓, 서울빛초롱축제, 서울광장 스케이트장,
-//    서울라이트 DDP, 서울콘, 제야의 종. 개막식: K-댄스 경연, 뮤지컬 공연, 빛 퍼레이드, 시민합창단, 점등.
-//    영문판의 "52일"은 12/12~1/31을 세면 51일이라 쓰지 않음(날짜만 표기).
-//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(여행) + 현지 연결 0 + 그림 2 = 6.
-//  - 261212-anadol (TR만): 12/11 15:03 "인간이 보지 못한 우주, AI가 상상하다…레픽 아나돌 개인전" (AKR20261211111400005)
-//    12/12부터 서울 퐁피두센터 한화 '레픽 아나돌, 기계 기억: 우주'. 아나돌(41, 이스탄불 출생) 12/11 프레스 프리뷰 참석.
-//    NASA 60여 년 탐사 기록 기반, 2018년부터 JPL과 협업, 허블·ISS·MRO 이미지 200만 장 이상 연구.
-//    '인피니티 룸: 우주' 약 16분, 높이 약 6m 3채널 화면, 천장·바닥 거울. 소리는 화성 바람 패턴 자료. '기계 꿈' 첫 공개.
-//    발언 요지: 구사마 야요이·백남준에게 영향. 2014년 LA 스튜디오 공동 설립, MoMA·퐁피두 메스·빌바오 구겐하임 전시. 폐막일은 기사에 없어 쓰지 않음.
-//    점수: 놀라움 1 + 시사성 1 + 쓸모 1(가 볼 전시) + 현지 연결 2(터키 작가) + 그림 1 = 6.
-//  - 261212-anseyoung (ES만): 12/11 영문판 "Top shuttler An Se-young suffers shock loss..." (AEN20261211007500315) + 12/12 08:02 "국외 원정 135일·비행만 156시간…" (AKR20261212004800007)
-//    12/11 항저우 BWF 월드투어 파이널스 B조 3차전, 세계 1위 안세영이 3위 왕즈이(중국)에 0-2(11-21, 15-21) 패. 9개월 만의 패배.
-//    B조 3명이 2승 1패, 미야자키 도모카(일본)·왕즈이가 4강, 안세영 3위 탈락. 시즌 73승 2패(2패 모두 왕즈이, 첫 패는 3월 전영오픈 결승).
-//    57연승에서 멈춤(여자 단식 기록 보유자 수지 수산티에 2승 모자람). 올해 국제대회 16개, 해외 체류 135일, 원정 12차례 9개국, 비행 약 156시간 30분.
-//    가장 짧은 휴식 4일(세계선수권 귀국 8/25 → 중국 마스터스 출국 8/30). 7월 일본오픈 부상 기권, 한 달 뒤 세계선수권 금.
-//    우승 횟수는 영문판(11회)과 국문판(단체전 포함 14개 대회)이 달라 쓰지 않음.
-//    점수: 놀라움 2(57연승·73승 2패) + 시사성 2 + 쓸모 0 + 현지 연결 0 + 그림 2 = 6.
-//  - 제외: 수능 부정행위 10년 응시 제한(5점), 평창 KTX 운임 50% 환급(외국인 이용 조건 불명, 5점), 광주극장 국가등록문화유산(4점),
-//    넷플릭스 월드컵 중계권(한국 뉴스 아님), 대법원장 탄핵·북한·증시 급락(제외 대상), 날씨(특보 계기 없음: 아침 영하권·빙판길 주의 수준).
-// 사진: Wikimedia Commons. gwanghwamunwinter.jpg(서울관광재단, 공공누리 1유형, 2024-12-11 광화문광장 야경),
-//   hubblepillars.jpg(NASA·ESA, CC BY 4.0, 허블 '창조의 기둥' 자료 사진), frenchopenfinal.jpg(Chris93, CC BY 4.0, 2026-10-25 프랑스오픈 여자 단식 결승).
-// 인사이트 반영(12/12): 저장률이 낮다는 제안에 따라, 여행 실용 릴스(winterfesta)의 셋째 줄을 '가서 할 수 있는 것' 목록으로 씀.
+// 2026-12-13 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(기상청·폴스타 인용)
+//  - 261213-koreanair (TR·ES): 12/13 연합 기획 [통합 대한항공 D-4] ①(AKR20261211174100003) ③(AKR20261211172400003) ④(AKR20261211145600003)
+//    12/17 통합 대한항공 출범. 2020년 11월 인수 추진 이후 약 6년. 아시아나(1988-02-17 설립) 이름 38년 만에 사라짐.
+//    항공기 230대, 임직원 2만8천명. 여객 글로벌 15위권, 화물 5위권. 아시아나 이름 마지막 편: 12/16 22:30 인천 도착 나리타발 OZ1073.
+//    마일리지: 12/17부터 스카이패스로 적립, 아시아나 마일리지는 10년 별도 관리·대한항공 전 노선 사용, 전환 시 탑승 1:1·제휴 1:0.82, 유효기간 연장 없음.
+//    아시아나 단독 운항 국제선 11개 노선(바르셀로나·클라크 등) 편입, 비슷한 시간대 항공편은 아침·낮·저녁 분산. 소비자단체는 운임 인상 우려.
+//    회장 발언·부채 수치·시너지 금액은 쓰지 않음(인물·재무 공방 제외).
+//    점수 TR: 놀라움 2 + 시사성 2 + 쓸모 2(항공·마일리지) + 현지 연결 0 + 그림 2 = 8 / ES: 현지 연결 1(바르셀로나 노선) → 9.
+//  - 261213-gangwonsnow (TR만): 12/13 06:51 "강원 산지 모레까지 40㎝ 이상 폭설" (AKR20261213005700062) + 05:48 "전국에 강한 바람…강원 산지 사흘간 최대 40㎝ 이상 눈" (AKR20261213003500034)
+//    + [내일날씨] (AKR20261213003900004). 기상청 특보 페이지는 curl로 열리지 않아 기상청 인용 연합 기사 3건으로 대조. '특보'라고 쓰지 않고 '예보'로 씀.
+//    13~15일 강원 산지 적설 10∼30㎝(많은 곳 40㎝ 이상), 강원 동해안·산지 강수 30∼80㎜. 13일 늦은 오후 시작, 15일 오후까지. 밤부터 시간당 1∼3㎝ 습하고 무거운 눈.
+//    13일 아침 설악산 -5.9도, 대관령 -3.3도. 14일 서울 구름많음 3∼8도, 강릉 비 → 비/눈 3∼4도. 13일 전국 대부분 순간풍속 시속 55㎞ 안팎.
+//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(여행·날씨) + 현지 연결 0 + 그림 2 = 6.
+//  - 261213-btspollstar (ES만): 12/12 16:32 "BTS, 폴스타 연말 투어 차트 1위" (AKR20261212038400005)
+//    12/11(현지) 폴스타 2026 연말 결산 '월드와이드 톱 투어링 아티스트' 1위(브루노 마스·더 위켄드·배드 버니·해리 스타일스 앞).
+//    '아리랑' 투어 4월 고양종합운동장 개막, 62회, 티켓 382만장, 매출 7억7,146만 달러. 집계 2025-11-13 ~ 2026-11-11.
+//    회당 평균 1,244만 달러·6만여장(매출 톱 10 중 최고, 스타디움 공연 평균의 2배 이상). 빌보드 연말 '톱 투어'도 한국 가수 최초 1위.
+//    이달 싱가포르·자카르타, 내년 2월 멜버른·시드니, 3월 홍콩·필리핀 불라칸.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 2(배드 버니 등 스페인어권 스타와 비교) + 그림 1(2019년 자료 사진) = 6.
+//  - 제외: 경주 외국인 관광객 160만(5점), 한라산 눈꽃버스(외국인 예약 조건 불명, 5점), 이상호 스노보드 월드컵 우승(4점), CU 머랭롤(11월에 다룸),
+//    대법원장 탄핵·북한·증시(제외 대상), 풀무원 개인정보 유출(현지 연결·그림 없음, 4점).
+// 사진: Wikimedia Commons. asianaa350.jpg(S5A-0043, CC BY 4.0, 2026-06-04 인천공항 아시아나 A350, 신규),
+//   gangwonsnow.jpg(Yong Lee, CC BY 3.0, 2015 대관령 자료 사진, 12/9 것 재사용), btsmetlife.jpg(I DARE U JK, CC BY 3.0, 2019 공연 자료 사진, 12/10 것 재사용).
+// 인사이트 반영(12/13): TR 카테고리 점수 1위가 GEZİ(여행 실용, 표본 5개)라서 TR 두 건을 모두 여행 실용 주제(항공·날씨)로 고름.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "12 ARALIK 2026",
+    "date": "13 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -37,99 +36,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261212-winterfesta",
-        "hook": "Seul Kış Festivali başlıyor: <em>31 Ocak</em>'a kadar sürecek",
+        "id": "261213-koreanair",
+        "hook": "Asiana Airlines <em>38 yıl</em> sonra tarihe karışıyor",
         "reel": [
-          "Açılış töreni <b>12 Aralık</b> saat 18.00'de Gwanghwamun Meydanı'nda yapılıyor.",
-          "Geçen yıl festivale <b>11 milyona yakın</b> kişi geldi.",
-          "Programda ışık gösterileri, Noel pazarı, fener festivali ve <b>buz pateni pisti</b> var."
+          "Korean Air ile Asiana <b>17 Aralık</b>'ta tek havayolu olarak birleşiyor.",
+          "Yeni şirketin <b>230 uçağı</b> ve 28 bin çalışanı olacak.",
+          "Asiana milleri <b>10 yıl</b> boyunca Korean Air uçuşlarında kullanılabilecek."
         ],
-        "cat": "GEZİ",
-        "photo": "gwanghwamunwinter.jpg",
-        "pos": "center center",
-        "source": "Yonhap Haber Ajansı / Seul Büyükşehir Yönetimi",
-        "credit": "Foto: Seul Turizm Örgütü / Wikimedia Commons, KOGL Tip 1 · arşiv, Gwanghwamun Meydanı (Aralık 2024)",
-        "headline": "Seul Kış Festivali başlıyor: ışıklar <em>31 Ocak</em>'a kadar yanacak",
-        "sub": "Açılış 12 Aralık'ta Gwanghwamun Meydanı'nda. Geçen yıl festivale 11 milyona yakın kişi gelmişti.",
-        "short": "Seul Kış Festivali başlıyor",
+        "cat": "ULAŞIM",
+        "photo": "asianaa350.jpg",
+        "pos": "center top",
+        "source": "Yonhap Haber Ajansı",
+        "credit": "Foto: S5A-0043 / Wikimedia Commons, CC BY 4.0 · arşiv, Incheon Havalimanı'nda Asiana uçağı (Haziran 2026)",
+        "headline": "Asiana Airlines <em>38 yıl</em> sonra tarihe karışıyor: 17 Aralık'ta Korean Air ile birleşiyor",
+        "sub": "Kore'nin iki büyük havayolu tek şirket oluyor. Yeni Korean Air'in 230 uçağı olacak; Asiana milleri Korean Air'de kullanılabilecek.",
+        "short": "Asiana, Korean Air ile birleşiyor",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Seul yönetimi, 2026 Seul Kış Festivali'nin ortak açılış törenini <b>12 Aralık Cumartesi saat 18.00</b>'de Gwanghwamun Meydanı'nda yapıyor. Festival <b>31 Ocak</b>'a kadar sürecek.",
-              "Açılışta K-dans yarışması, müzikal gösterisi, ışık geçidi ve halk korosu var. Geri sayımın ardından meydandaki ışık eserleri aynı anda yakılıyor.",
-              "Festival her yıl düzenleniyor. Geçen yıl <b>11 milyona yakın</b> ziyaretçi çekti. Bu yılın teması 'Fantasia Seoul'."
+              "Korean Air ile Asiana Airlines <b>17 Aralık</b>'ta tek şirket olarak yola çıkıyor. Birleşme süreci Kasım 2020'de başlamıştı ve yaklaşık <b>6 yıl</b> sürdü.",
+              "1988'de kurulan Asiana'nın adı <b>38 yıl</b> sonra kullanılmayacak. Asiana adıyla son sefer, 16 Aralık'ta saat 22.30'da Tokyo Narita'dan Incheon'a inecek OZ1073 uçuşu.",
+              "Yeni Korean Air'in <b>230 uçağı</b> ve 28 bin çalışanı olacak. Yonhap'a göre şirket yolcu taşımada dünyada ilk 15'e, kargoda ilk 5'e giriyor."
             ]
           },
           {
-            "label": "NEREDE, NE VAR?",
+            "label": "YOLCU İÇİN NE DEĞİŞİYOR?",
             "items": [
-              "Etkinlikler şehrin birçok noktasına yayılıyor: <b>Gwanghwamun Meydanı</b>, Cheonggyecheon Deresi, Seul Meydanı, Dongdaemun Design Plaza (DDP), Bosingak ve Ttukseom Hangang Parkı.",
-              "Programda bina cephelerine yansıtılan ışık gösterileri, Gwanghwamun'daki <b>Noel pazarı</b>, Seul Fener Festivali ve Seul Meydanı'ndaki buz pateni pisti var.",
-              "Yılbaşı gecesi <b>Bosingak</b>'ta geleneksel çan töreni de festivalin parçası. Seul yönetimine göre bu yıl etkinlik alanı şehir merkezinden Han Nehri kıyısına kadar genişledi."
+              "17 Aralık'tan itibaren miller Korean Air'in <b>Skypass</b> programına yazılacak. Eski Asiana milleri <b>10 yıl</b> ayrı tutulacak ve Korean Air'in tüm hatlarında kullanılabilecek.",
+              "İsteyen, millerini Korean Air miline çevirebilecek: uçuşla kazanılan miller <b>1'e 1</b>, kredi kartı gibi ortaklardan kazanılanlar 1'e 0,82 oranında. Millerin son kullanma tarihi uzamıyor.",
+              "Aynı saatlerde kalkan seferler sabah, öğle ve akşama dağıtılacak. Tüketici örgütleri ise rekabet azalırsa bilet fiyatlarının artabileceği uyarısını yapıyor."
             ]
           }
         ],
-        "reelWhy": "Bu yıl festival şehir merkezinden Han Nehri kıyısına kadar yayılıyor.",
+        "reelWhy": "Asiana adıyla son uçuş 16 Aralık gecesi Tokyo'dan Incheon'a iniyor.",
         "word": {
-          "ko": "축제",
-          "rom": "chukje",
-          "mean": "festival",
-          "exKo": "겨울 축제에 가요.",
-          "exTr": "Kış festivaline gidiyorum."
+          "ko": "비행기",
+          "rom": "bihaenggi",
+          "mean": "uçak",
+          "exKo": "비행기를 타요.",
+          "exTr": "Uçağa biniyorum."
         },
-        "question": "Seul'e kışın gitsen ilk nereye giderdin?"
+        "question": "Sen Kore'ye hangi havayoluyla uçardın?"
       },
       {
-        "id": "261212-anadol",
-        "hook": "Refik Anadol Seul'de: <em>NASA verisinden</em> yapay zekâ sergisi",
+        "id": "261213-gangwonsnow",
+        "hook": "Gangwon dağlarına <em>40 cm</em> kar bekleniyor",
         "reel": [
-          "Refik Anadol'un yeni sergisi <b>12 Aralık</b>'ta Seul'de, Centre Pompidou Hanwha'da açılıyor.",
-          "Sergi, NASA'nın <b>60 yılı aşkın</b> uzay keşfi kayıtlarına dayanıyor.",
-          "En büyük eser <b>16 dakika</b> sürüyor: 6 metrelik ekranlar, tavan ve zemin ayna."
+          "Kar <b>13 Aralık</b> akşamı başlıyor ve 15 Aralık öğleden sonraya kadar sürüyor.",
+          "Dağlarda <b>10-30 cm</b>, bazı yerlerde 40 cm'den fazla kar bekleniyor.",
+          "Seul'de kar yok: pazartesi hava bulutlu, sıcaklık <b>3-8 derece</b>."
         ],
-        "cat": "KÜLTÜR",
-        "photo": "hubblepillars.jpg",
-        "pos": "center center",
-        "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: NASA, ESA / Wikimedia Commons, CC BY 4.0 · temsili görsel, Hubble teleskobundan Kartal Bulutsusu",
-        "headline": "Refik Anadol Seul'de sergi açıyor: yapay zekâ <em>NASA verisiyle</em> evreni yeniden çiziyor",
-        "sub": "İstanbul doğumlu sanatçının sergisi 12 Aralık'ta Centre Pompidou Hanwha'da açılıyor. Sergi, NASA'nın 60 yılı aşkın uzay kayıtlarına dayanıyor.",
-        "short": "Refik Anadol Seul'de sergi açıyor",
+        "cat": "HAVA",
+        "photo": "gangwonsnow.jpg",
+        "pos": "center top",
+        "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
+        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · temsili görsel, Gangwon'da Daegwallyeong (2015)",
+        "headline": "Gangwon dağlarına üç günde <em>40 cm</em> kar bekleniyor",
+        "sub": "Kar 13 Aralık akşamı başlıyor ve 15 Aralık'a kadar sürüyor. Seul'de kar beklenmiyor; pazartesi sıcaklık 3-8 derece.",
+        "short": "Gangwon dağlarına 40 cm kar",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Medya sanatçısı <b>Refik Anadol</b>'un (41) kişisel sergisi <b>12 Aralık</b>'ta Seul'deki Centre Pompidou Hanwha'da açılıyor. Serginin Korece adı 'Makine Hafızası: Evren' anlamına geliyor.",
-              "Sergi, NASA'nın <b>60 yılı aşkın</b> süredir biriktirdiği uzay keşfi kayıtlarına dayanıyor. Yapay zekâ bu veriyi öğreniyor ve yeni evren görüntüleri üretiyor.",
-              "Anadol sergi için Seul'e geldi ve 11 Aralık'taki basın ön gösteriminde eserleri anlattı. Yayoi Kusama ile Nam June Paik'ten çok etkilendiğini söyledi."
+              "Kore Meteoroloji İdaresi'ne göre Gangwon eyaletinin dağlık kesimlerinde <b>13-15 Aralık</b> arasında <b>10-30 cm</b> kar bekleniyor. Bazı yerlerde kar kalınlığı 40 cm'yi geçebilir.",
+              "Yağış 13 Aralık'ta öğleden sonra geç saatlerde başlıyor ve 15 Aralık öğleden sonraya kadar sürüyor. Geceden itibaren dağlarda saatte <b>1-3 cm</b> ıslak ve ağır kar yağacak.",
+              "13 Aralık sabahı Seoraksan'da sıcaklık <b>-5,9</b>, Daegwallyeong'da -3,3 derece ölçüldü. Doğu kıyısı ve dağlarda toplam 30-80 mm yağış bekleniyor."
             ]
           },
           {
-            "label": "SERGİDE NE VAR?",
+            "label": "GİDECEKLER NE BİLMELİ?",
             "items": [
-              "En büyük eser 'Infinity Room: Evren'. Yaklaşık <b>16 dakika</b> sürüyor. Yaklaşık 6 metre yüksekliğinde üç ekran var; tavan ve zemin aynayla kaplı.",
-              "Anadol'un stüdyosu <b>2018</b>'den beri NASA'nın Jet İtki Laboratuvarı (JPL) ile çalışıyor. Hubble teleskobu, Uluslararası Uzay İstasyonu ve Mars yörünge aracının çektiği <b>2 milyondan fazla</b> görüntüyü inceledi.",
-              "Eserdeki ses de veriden geliyor: Mars'taki rüzgâr kayıtlarından üretildi. İstanbul doğumlu Anadol stüdyosunu 2014'te Los Angeles'ta kurdu. Eserleri MoMA ve Bilbao Guggenheim'da da sergilendi."
+              "Seul'de kar beklenmiyor. 14 Aralık Pazartesi başkentte hava bulutlu, sıcaklık <b>3-8 derece</b> arasında olacak.",
+              "Doğu kıyısındaki Gangneung'da pazartesi yağmur, öğleden sonra yağmur veya kar bekleniyor; sıcaklık <b>3-4 derece</b>. 13 Aralık'ta ülkenin büyük bölümünde rüzgâr saatte 55 km'ye ulaşabilir.",
+              "Meteoroloji, ağır kar yüzünden seraların ve zayıf yapıların çökebileceği uyarısını yaptı. Bu hafta Gangwon dağlarına gideceksen yol durumunu ve hava tahminini önceden kontrol et."
             ]
           }
         ],
-        "reelWhy": "Anadol İstanbul doğumlu. Eserleri MoMA ve Bilbao Guggenheim'da da sergilendi.",
+        "reelWhy": "Meteoroloji, ağır kar yüzünden zayıf yapıların çökebileceği uyarısını yaptı.",
         "word": {
-          "ko": "우주",
-          "rom": "uju",
-          "mean": "evren, uzay",
-          "exKo": "우주는 넓어요.",
-          "exTr": "Evren geniştir."
+          "ko": "눈",
+          "rom": "nun",
+          "mean": "kar",
+          "exKo": "눈이 많이 와요.",
+          "exTr": "Çok kar yağıyor."
         },
-        "question": "Yapay zekâyla yapılan eser sence sanat mı?"
+        "question": "Kore'de kar görmek ister miydin?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "12 DIC 2026",
+    "date": "13 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -139,92 +138,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261212-winterfesta",
-        "hook": "Festival de invierno en Seúl: <em>hasta el 31 de enero</em>",
+        "id": "261213-koreanair",
+        "hook": "Asiana Airlines desaparece tras <em>38 años</em>",
         "reel": [
-          "La ceremonia de apertura fue el <b>12 de diciembre</b> en la plaza Gwanghwamun.",
-          "El año pasado el festival recibió <b>casi 11 millones</b> de visitantes.",
-          "Hay espectáculos de luces, mercado navideño, festival de faroles y <b>pista de hielo</b>."
+          "Korean Air y Asiana se fusionan en una sola aerolínea el <b>17 de diciembre</b>.",
+          "La nueva Korean Air tendrá <b>230 aviones</b> y 28.000 empleados.",
+          "La ruta a <b>Barcelona</b>, que solo operaba Asiana, pasa a Korean Air."
         ],
-        "cat": "TURISMO",
-        "photo": "gwanghwamunwinter.jpg",
-        "pos": "center center",
-        "source": "Agencia Yonhap / Gobierno Metropolitano de Seúl",
-        "credit": "Foto: Organización de Turismo de Seúl / Wikimedia Commons, KOGL Tipo 1 · archivo, plaza Gwanghwamun (diciembre de 2024)",
-        "headline": "Seúl abre su festival de invierno: luces y mercado navideño <em>hasta el 31 de enero</em>",
-        "sub": "La apertura es el 12 de diciembre en la plaza Gwanghwamun. El año pasado el festival recibió casi 11 millones de visitantes.",
-        "short": "Seúl abre su festival de invierno",
+        "cat": "TRANSPORTE",
+        "photo": "asianaa350.jpg",
+        "pos": "center top",
+        "source": "Agencia Yonhap",
+        "credit": "Foto: S5A-0043 / Wikimedia Commons, CC BY 4.0 · archivo, avión de Asiana en el aeropuerto de Incheon (junio de 2026)",
+        "headline": "Asiana Airlines desaparece tras <em>38 años</em>: se fusiona con Korean Air el 17 de diciembre",
+        "sub": "Las dos grandes aerolíneas de Corea pasan a ser una sola. La nueva Korean Air tendrá 230 aviones; las millas de Asiana se podrán usar en Korean Air.",
+        "short": "Asiana se fusiona con Korean Air",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "El gobierno de Seúl celebra la ceremonia de apertura conjunta del Festival de Invierno de Seúl 2026 el <b>sábado 12 de diciembre a las 18:00</b>, en la plaza Gwanghwamun. El festival dura hasta el <b>31 de enero</b>.",
-              "En la apertura hay un concurso de baile K-dance, una gala de musicales, un desfile de luces y un coro ciudadano. Tras la cuenta atrás se encienden a la vez las obras de luz de la plaza.",
-              "El festival se celebra cada año. El año pasado recibió <b>casi 11 millones</b> de visitantes. El tema de esta edición es 'Fantasia Seoul'."
+              "Korean Air y Asiana Airlines empiezan a operar como una sola empresa el <b>17 de diciembre</b>. El proceso de fusión arrancó en noviembre de 2020 y duró unos <b>6 años</b>.",
+              "El nombre de Asiana, fundada en 1988, deja de usarse tras <b>38 años</b>. Su último vuelo con ese nombre es el OZ1073, que llega a Incheon desde Tokio Narita el 16 de diciembre a las 22:30.",
+              "La nueva Korean Air tendrá <b>230 aviones</b> y 28.000 empleados. Según Yonhap, entra entre las 15 mayores aerolíneas del mundo en pasajeros y entre las 5 mayores en carga."
             ]
           },
           {
-            "label": "DÓNDE Y QUÉ HAY",
+            "label": "QUÉ CAMBIA PARA EL PASAJERO",
             "items": [
-              "Las actividades se reparten por la ciudad: <b>plaza Gwanghwamun</b>, arroyo Cheonggyecheon, plaza de Seúl, Dongdaemun Design Plaza (DDP), pabellón Bosingak y parque Ttukseom, junto al río Han.",
-              "El programa incluye proyecciones de luz sobre fachadas, el <b>mercado navideño</b> de Gwanghwamun, el Festival de Faroles de Seúl y la pista de hielo de la plaza de Seúl.",
-              "La ceremonia de la campana de <b>Bosingak</b>, en Nochevieja, también forma parte del festival. Según el gobierno de Seúl, este año el recinto se amplía desde el centro hasta la orilla del río Han."
+              "Korean Air absorbe <b>11 rutas</b> internacionales que solo operaba Asiana, entre ellas <b>Barcelona</b>. Los vuelos que salían casi a la misma hora se repartirán entre mañana, tarde y noche.",
+              "Desde el 17 de diciembre las millas se acumulan en <b>Skypass</b>, el programa de Korean Air. Las millas antiguas de Asiana se gestionan aparte durante <b>10 años</b> y sirven en todas las rutas de Korean Air.",
+              "Quien quiera puede convertirlas: las ganadas volando, <b>1 a 1</b>; las de tarjetas y socios, 1 a 0,82. La fecha de caducidad no se alarga. Las asociaciones de consumidores temen subidas de precio por la menor competencia."
             ]
           }
         ],
-        "reelWhy": "Este año el festival se extiende desde el centro hasta la orilla del río Han.",
+        "reelWhy": "Las millas de Asiana se podrán usar en Korean Air durante 10 años.",
         "word": {
-          "ko": "축제",
-          "rom": "chukje",
-          "mean": "festival",
-          "exKo": "겨울 축제에 가요.",
-          "exTr": "Voy al festival de invierno."
+          "ko": "비행기",
+          "rom": "bihaenggi",
+          "mean": "avión",
+          "exKo": "비행기를 타요.",
+          "exTr": "Tomo el avión."
         },
-        "question": "¿Qué harías primero en Seúl en invierno?"
+        "question": "¿Con qué aerolínea volarías a Corea?"
       },
       {
-        "id": "261212-anseyoung",
-        "hook": "An Se-young pierde tras <em>57 victorias</em> seguidas",
+        "id": "261213-btspollstar",
+        "hook": "BTS recaudó <em>771 millones</em> de dólares con su gira",
         "reel": [
-          "La número 1 del bádminton cayó 0-2 ante la china Wang Zhiyi el <b>11 de diciembre</b>.",
-          "Su racha se frenó en <b>57 victorias</b>, a dos del récord de Susi Susanti.",
-          "Su balance de 2026: <b>73 victorias y 2 derrotas</b>. Las dos, ante Wang."
+          "Pollstar lo nombró artista <b>número 1</b> en giras de 2026, por delante de Bad Bunny.",
+          "La gira 'ARIRANG' vendió <b>3,82 millones</b> de entradas en 62 conciertos.",
+          "Cada concierto recaudó en promedio <b>12,44 millones</b> de dólares."
         ],
-        "cat": "DEPORTES",
-        "photo": "frenchopenfinal.jpg",
-        "pos": "center center",
-        "source": "Agencia Yonhap",
-        "credit": "Foto: Chris93 / Wikimedia Commons, CC BY 4.0 · archivo, final femenina del Abierto de Francia (París, octubre de 2026)",
-        "headline": "An Se-young pierde por primera vez en nueve meses: su racha acaba en <em>57 victorias</em>",
-        "sub": "La número 1 del mundo cayó ante la china Wang Zhiyi en las Finales del World Tour y quedó fuera de las semifinales. Su balance del año: 73 victorias y 2 derrotas.",
-        "short": "An Se-young pierde tras 57 victorias",
+        "cat": "MÚSICA",
+        "photo": "btsmetlife.jpg",
+        "pos": "center top",
+        "source": "Agencia Yonhap / Pollstar",
+        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · archivo, gira de 2019 (MetLife Stadium, EE. UU.)",
+        "headline": "BTS, número 1 mundial en giras según Pollstar: <em>771 millones</em> de dólares en 62 conciertos",
+        "sub": "La gira 'ARIRANG' vendió 3,82 millones de entradas. BTS quedó por delante de Bruno Mars, The Weeknd, Bad Bunny y Harry Styles.",
+        "short": "BTS, número 1 mundial en giras",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "El <b>11 de diciembre</b>, en Hangzhou (China), la surcoreana <b>An Se-young</b>, número 1 del mundo de bádminton, perdió 0-2 (11-21, 15-21) ante la china Wang Zhiyi, número 3. Fue en la fase de grupos de las Finales del World Tour.",
-              "Tres jugadoras del grupo acabaron con dos victorias y una derrota. Pasaron a semifinales la japonesa Tomoka Miyazaki y Wang. An quedó tercera y fuera del torneo.",
-              "Era su primera derrota en nueve meses. Su racha se detuvo en <b>57 victorias</b> seguidas, a dos del récord femenino de Susi Susanti."
+              "La revista especializada Pollstar publicó el <b>11 de diciembre</b> su balance de 2026. BTS quedó primero en la lista mundial de artistas en gira, por delante de Bruno Mars, The Weeknd, <b>Bad Bunny</b> y Harry Styles.",
+              "La gira 'ARIRANG' empezó en abril en el estadio de Goyang, junto a Seúl. En <b>62 conciertos</b> vendió <b>3,82 millones</b> de entradas y recaudó 771,46 millones de dólares.",
+              "El recuento incluye los conciertos informados entre el 13 de noviembre de 2025 y el 11 de noviembre de 2026."
             ]
           },
           {
-            "label": "SU AÑO EN CIFRAS",
+            "label": "LAS CIFRAS",
             "items": [
-              "El balance de An en 2026 es de <b>73 victorias y 2 derrotas</b>. Las dos fueron ante Wang Zhiyi. La primera fue en marzo, en la final del All England.",
-              "Este año jugó <b>16 torneos</b> internacionales. Pasó <b>135 días</b> fuera de Corea, en 12 viajes a 9 países, y unas 156 horas en avión.",
-              "Su descanso más corto entre dos torneos fue de <b>4 días</b>, en agosto. En julio se retiró del Abierto de Japón por una lesión. Un mes después ganó el oro en el Mundial."
+              "Cada concierto recaudó en promedio <b>12,44 millones</b> de dólares y vendió más de 60.000 entradas. Es el promedio más alto entre los diez artistas con más ingresos por giras este año.",
+              "Ese promedio es más del <b>doble</b> de la media de los conciertos en estadios que registró Pollstar en 2026. BTS también fue número 1 en la lista anual de giras de Billboard, el primer artista coreano en lograrlo.",
+              "La gira continúa este mes en <b>Singapur</b> y Yakarta. En febrero de 2027 llega a Melbourne y Sídney, y en marzo a Hong Kong y Bulacán (Filipinas)."
             ]
           }
         ],
-        "reelWhy": "En 2026 pasó 135 días fuera de Corea y unas 156 horas en avión.",
+        "reelWhy": "La gira sigue este mes en Singapur y Yakarta.",
         "word": {
-          "ko": "선수",
-          "rom": "seonsu",
-          "mean": "jugador, deportista",
-          "exKo": "안세영은 배드민턴 선수예요.",
-          "exTr": "An Se-young es jugadora de bádminton."
+          "ko": "공연",
+          "rom": "gongyeon",
+          "mean": "concierto, espectáculo",
+          "exKo": "공연을 보러 가요.",
+          "exTr": "Voy a ver un concierto."
         },
-        "question": "¿Sigues algún deporte en el que Corea sea potencia?"
+        "question": "¿A qué ciudad te gustaría que llegara la gira?"
       }
     ]
   }
