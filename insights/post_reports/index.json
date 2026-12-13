@@ -1324,5 +1324,19 @@
    "ig_reels_video_view_total_time": 96062
   },
   "at": "2026-12-12T07:57:27+00:00"
+ },
+ "es/261212-winterfesta/reel": {
+  "metrics": {
+   "reach": 29,
+   "views": 35,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3605,
+   "ig_reels_video_view_total_time": 111755
+  },
+  "at": "2026-12-13T10:11:09+00:00"
  }
 }
