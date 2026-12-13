@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-12T09:40:22+00:00",
+ "collected_at": "2026-12-13T04:32:46+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,8 +9,8 @@
     "media_count": 31
    },
    "account_day": {
-    "reach": 30,
-    "views": 32,
+    "reach": 34,
+    "views": 37,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -27,15 +27,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 30,
-      "views": 32,
+      "reach": 34,
+      "views": 37,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3231,
-      "ig_reels_video_view_total_time": 96934
+      "ig_reels_avg_watch_time": 3623,
+      "ig_reels_video_view_total_time": 130436
      }
     },
     {
@@ -676,17 +676,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 60
+    "media_count": 61
    },
    "account_day": {
-    "reach": 9,
-    "views": 9,
+    "reach": 34,
+    "views": 40,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18109956880988513",
+     "key": "es/261212-winterfesta/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-12T23:42:45+0000",
+     "permalink": "https://www.instagram.com/reel/Dg3glmkMnjo/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 25,
+      "views": 31,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3918,
+      "ig_reels_video_view_total_time": 105788
+     }
+    },
     {
      "id": "18124831937065159",
      "key": "es/261210-rainrecord/reel",
@@ -1714,27 +1735,6 @@
       "total_interactions": 1,
       "profile_visits": 0,
       "follows": 0
-     }
-    },
-    {
-     "id": "18106910339306680",
-     "key": "es/261103-seoulspend/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-04T01:57:16+0000",
-     "permalink": "https://www.instagram.com/reel/DfTU-XCiJXM/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 5,
-      "views": 6,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4441,
-      "ig_reels_video_view_total_time": 22205
      }
     }
    ],
