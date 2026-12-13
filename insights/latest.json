@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-13T04:32:46+00:00",
+ "collected_at": "2026-12-13T21:44:23+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 31
+    "media_count": 32
    },
    "account_day": {
-    "reach": 34,
-    "views": 37,
+    "reach": 5,
+    "views": 6,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18120812981032195",
+     "key": "tr/261213-koreanair/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-13T10:11:00+0000",
+     "permalink": "https://www.instagram.com/reel/Dg4ofWdNAwc/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+     }
+    },
     {
      "id": "18457065196193076",
      "key": "tr/261211-icnrecord/reel",
@@ -76,8 +97,8 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3641,
-      "ig_reels_video_view_total_time": 360491
+      "ig_reels_avg_watch_time": 3642,
+      "ig_reels_video_view_total_time": 364236
      }
     },
     {
@@ -679,8 +700,8 @@
     "media_count": 61
    },
    "account_day": {
-    "reach": 34,
-    "views": 40,
+    "reach": 31,
+    "views": 38,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -697,15 +718,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 25,
-      "views": 31,
+      "reach": 31,
+      "views": 38,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3918,
-      "ig_reels_video_view_total_time": 105788
+      "ig_reels_avg_watch_time": 3510,
+      "ig_reels_video_view_total_time": 115860
      }
     },
     {
