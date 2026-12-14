@@ -1394,5 +1394,19 @@
    "ig_reels_video_view_total_time": 21213
   },
   "at": "2026-12-14T20:50:51+00:00"
+ },
+ "es/261214-namsanlocks/reel": {
+  "metrics": {
+   "reach": 11,
+   "views": 16,
+   "saved": 1,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6881,
+   "ig_reels_video_view_total_time": 61931
+  },
+  "at": "2026-12-14T21:15:38+00:00"
  }
 }
