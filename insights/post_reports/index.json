@@ -1352,5 +1352,19 @@
    "ig_reels_video_view_total_time": 0
   },
   "at": "2026-12-14T01:54:05+00:00"
+ },
+ "es/261213-btspollstar/reel": {
+  "metrics": {
+   "reach": 643,
+   "views": 797,
+   "saved": 3,
+   "shares": 1,
+   "likes": 25,
+   "comments": 2,
+   "total_interactions": 31,
+   "ig_reels_avg_watch_time": 5750,
+   "ig_reels_video_view_total_time": 3703476
+  },
+  "at": "2026-12-14T14:38:40+00:00"
  }
 }
