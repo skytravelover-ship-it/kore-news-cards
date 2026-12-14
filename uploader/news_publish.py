@@ -42,6 +42,7 @@ GUARD = HERE / "guard.json"      # {"tr": {"blocked_at": ISO}, ...}  마지막 �
 COOLDOWN = timedelta(hours=24)   # 제한 뒤 24시간은 아예 안 올림
 WINDOW = timedelta(hours=20)     # '하루' 개수를 셀 창 (매일 같은 슬롯이 몇 분 당겨져도 걸리지 않게 20시간)
 MIN_GAP = timedelta(hours=4)     # 같은 계정 게시 사이 최소 간격
+ATTEMPTS = HERE / "attempts.json"  # 게시를 시도한 항목. 실패해도 자동 재시도하지 않는다(중복 게시 방지)
 BLOCK_SIGNS = ('"code":25', "2207050", "2207051")
 
 
@@ -286,6 +287,7 @@ def main():
     accounts = jload(HERE / "accounts.json")
     queue = jload(HERE / "queue.json", [])
     state = jload(STATE, {})
+    attempts = jload(ATTEMPTS, {})
     now = datetime.now(timezone.utc)
     todo, bad = [], False
     for it in queue:
@@ -299,6 +301,9 @@ def main():
             print(f"    ⚠ {p}")
             bad = bad or not done
         if done:
+            continue
+        if k in attempts and not a.only:
+            print(f"    ⚠ 이미 한 번 시도했고 게시 기록이 없음 → 자동 재시도 안 함 (계정에서 실제 게시 여부 확인 후 --only)")
             continue
         if a.only:
             if k == a.only:
@@ -348,6 +353,9 @@ def main():
         if api.quota_left() < 1:
             print(f"[{k}] 오늘 게시 한도 소진, 건너뜀")
             continue
+        if kind == "ig":
+            attempts[k] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            ATTEMPTS.write_text(json.dumps(attempts, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         try:
             mid = api.publish(it, urls, caption)
         except Exception as e:

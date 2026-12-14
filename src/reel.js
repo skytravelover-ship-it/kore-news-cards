@@ -51,11 +51,16 @@
   .qq{font-family:"SERIF";font-weight:700;font-size:86px;line-height:1.12}
   .fw{margin-top:90px;padding-top:44px;border-top:1px solid var(--rule);font-size:42px;line-height:1.4;color:rgba(255,255,255,.85)}
   .fw b{color:#fff}
+  .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,34,.55) 0%,rgba(11,22,34,.25) 30%,rgba(11,22,34,.82) 62%,rgba(11,22,34,.9) 100%)}
+  .vshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,34,.5) 0%,rgba(11,22,34,0) 16%,rgba(11,22,34,0) 45%,rgba(11,22,34,.85) 68%,rgba(11,22,34,.92) 100%)}
+  .vcr{position:absolute;left:80px;right:80px;bottom:330px;font-weight:500;font-size:24px;color:rgba(255,255,255,.7)}
   .tap{position:absolute;left:80px;bottom:300px;font-weight:600;font-size:34px;color:var(--mut)}
   `;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
   const brand = `<div class="brand"><div class="n">${L.brand}</div><div class="d">${L.date}</div></div>`;
-  const photo = (blur) => `<img class="bg ${blur ? "blur" : ""}" src="assets/photos/${P.photo}" style="object-position:${P.pos || "center"}">`;
+  const overlay = q.get("overlay") === "1"; // 영상 릴스용: 배경 없이 글자만 (투명 PNG)
+  const vcredit = overlay && P.video && P.video.credit ? `<div class="vcr">${P.video.credit}</div>` : "";
+  const photo = (blur) => overlay ? (blur ? `<div class="veil"></div>` : `<div class="vshade"></div>`) : `<img class="bg ${blur ? "blur" : ""}" src="assets/photos/${P.photo}" style="object-position:${P.pos || "center"}">`;
   let html = "";
 
   if (kind === "digest") {
@@ -94,6 +99,12 @@
       <div class="mid"><div class="kick">${L.wordLabel}</div><div class="w-k">${w.ko}</div>
       <div class="w-r">${w.rom}</div><div class="w-m">${w.mean}</div>
       <div class="w-c">${L.ctaA}<br><b>@${L.handle}</b></div></div>`;
+  }
+  if (overlay) {
+    document.documentElement.style.background = "transparent"; document.body.style.background = "transparent";
+    html = html.replace('<div class="shade"></div>', "");
+    if (/^r\d$/.test(scene)) html = html.replace('class="mid"', 'class="low" style="bottom:420px"');
+    html += vcredit;
   }
   document.body.innerHTML = html;
 

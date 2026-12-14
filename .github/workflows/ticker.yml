@@ -1,0 +1,50 @@
+name: Ticker (게시 시각 지키기)
+# GitHub 예약 실행(cron)은 하루 1~2번밖에 안 돌아서(2026-12 확인) 게시가 자주 빠졌다.
+# 이 작업은 5시간 50분 동안 깨어 있으면서 5분마다 "지금 올릴 게 있나"를 보고,
+# 있으면 게시 워크플로를 실행한다. 끝날 때 자기 자신을 다시 실행해 끊기지 않는다.
+# 직접 게시하지 않으므로 이 작업을 취소해도 중복 게시 위험은 없다.
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "7 * * * *"   # 사슬이 끊겼을 때를 위한 예비
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: ticker
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Watch queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          end=$(( $(date +%s) + 350*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q --rebase origin main || true
+            out=$(cd uploader && python3 due.py)
+            echo "$(date -u +%H:%M) $out" | head -3
+            if [ "$(echo "$out" | head -1)" = "yes" ]; then
+              busy=$(gh run list -w news-publish.yml --json status --jq '[.[]|select(.status!="completed")]|length')
+              [ "$busy" = "0" ] && gh workflow run news-publish.yml && echo "  → 게시 워크플로 실행"
+            fi
+            sleep 300
+          done
+      - name: Keep the chain going
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ticker.yml

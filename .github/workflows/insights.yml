@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: news-publish   # 게시 워크플로와 동시에 커밋하지 않도록 같은 그룹
+  group: insights   # 게시 워크플로와 따로 (같은 그룹이면 대기 중인 게시 실행이 취소될 수 있음). 커밋은 pull --rebase
   cancel-in-progress: false
 
 jobs:
