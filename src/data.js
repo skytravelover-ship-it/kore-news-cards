@@ -1,32 +1,27 @@
-// 2026-12-13 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(기상청·폴스타 인용)
-//  - 261213-koreanair (TR·ES): 12/13 연합 기획 [통합 대한항공 D-4] ①(AKR20261211174100003) ③(AKR20261211172400003) ④(AKR20261211145600003)
-//    12/17 통합 대한항공 출범. 2020년 11월 인수 추진 이후 약 6년. 아시아나(1988-02-17 설립) 이름 38년 만에 사라짐.
-//    항공기 230대, 임직원 2만8천명. 여객 글로벌 15위권, 화물 5위권. 아시아나 이름 마지막 편: 12/16 22:30 인천 도착 나리타발 OZ1073.
-//    마일리지: 12/17부터 스카이패스로 적립, 아시아나 마일리지는 10년 별도 관리·대한항공 전 노선 사용, 전환 시 탑승 1:1·제휴 1:0.82, 유효기간 연장 없음.
-//    아시아나 단독 운항 국제선 11개 노선(바르셀로나·클라크 등) 편입, 비슷한 시간대 항공편은 아침·낮·저녁 분산. 소비자단체는 운임 인상 우려.
-//    회장 발언·부채 수치·시너지 금액은 쓰지 않음(인물·재무 공방 제외).
-//    점수 TR: 놀라움 2 + 시사성 2 + 쓸모 2(항공·마일리지) + 현지 연결 0 + 그림 2 = 8 / ES: 현지 연결 1(바르셀로나 노선) → 9.
-//  - 261213-gangwonsnow (TR만): 12/13 06:51 "강원 산지 모레까지 40㎝ 이상 폭설" (AKR20261213005700062) + 05:48 "전국에 강한 바람…강원 산지 사흘간 최대 40㎝ 이상 눈" (AKR20261213003500034)
-//    + [내일날씨] (AKR20261213003900004). 기상청 특보 페이지는 curl로 열리지 않아 기상청 인용 연합 기사 3건으로 대조. '특보'라고 쓰지 않고 '예보'로 씀.
-//    13~15일 강원 산지 적설 10∼30㎝(많은 곳 40㎝ 이상), 강원 동해안·산지 강수 30∼80㎜. 13일 늦은 오후 시작, 15일 오후까지. 밤부터 시간당 1∼3㎝ 습하고 무거운 눈.
-//    13일 아침 설악산 -5.9도, 대관령 -3.3도. 14일 서울 구름많음 3∼8도, 강릉 비 → 비/눈 3∼4도. 13일 전국 대부분 순간풍속 시속 55㎞ 안팎.
-//    점수: 놀라움 1 + 시사성 1 + 쓸모 2(여행·날씨) + 현지 연결 0 + 그림 2 = 6.
-//  - 261213-btspollstar (ES만): 12/12 16:32 "BTS, 폴스타 연말 투어 차트 1위" (AKR20261212038400005)
-//    12/11(현지) 폴스타 2026 연말 결산 '월드와이드 톱 투어링 아티스트' 1위(브루노 마스·더 위켄드·배드 버니·해리 스타일스 앞).
-//    '아리랑' 투어 4월 고양종합운동장 개막, 62회, 티켓 382만장, 매출 7억7,146만 달러. 집계 2025-11-13 ~ 2026-11-11.
-//    회당 평균 1,244만 달러·6만여장(매출 톱 10 중 최고, 스타디움 공연 평균의 2배 이상). 빌보드 연말 '톱 투어'도 한국 가수 최초 1위.
-//    이달 싱가포르·자카르타, 내년 2월 멜버른·시드니, 3월 홍콩·필리핀 불라칸.
-//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 2(배드 버니 등 스페인어권 스타와 비교) + 그림 1(2019년 자료 사진) = 6.
-//  - 제외: 경주 외국인 관광객 160만(5점), 한라산 눈꽃버스(외국인 예약 조건 불명, 5점), 이상호 스노보드 월드컵 우승(4점), CU 머랭롤(11월에 다룸),
-//    대법원장 탄핵·북한·증시(제외 대상), 풀무원 개인정보 유출(현지 연결·그림 없음, 4점).
-// 사진: Wikimedia Commons. asianaa350.jpg(S5A-0043, CC BY 4.0, 2026-06-04 인천공항 아시아나 A350, 신규),
-//   gangwonsnow.jpg(Yong Lee, CC BY 3.0, 2015 대관령 자료 사진, 12/9 것 재사용), btsmetlife.jpg(I DARE U JK, CC BY 3.0, 2019 공연 자료 사진, 12/10 것 재사용).
-// 인사이트 반영(12/13): TR 카테고리 점수 1위가 GEZİ(여행 실용, 표본 5개)라서 TR 두 건을 모두 여행 실용 주제(항공·날씨)로 고름.
+// 2026-12-14 한국 뉴스 (언어별 2건, --status 하루 한도 2개). 출처: 연합뉴스(국가유산청·YTN서울타워 인용)
+//  - 261214-namsanlocks (TR·ES): 12/13 08:00 [샷!] "자물쇠는 사라져도 추억은 남는다" (AKR20261211147900505)
+//    남산서울타워(YTN서울타워) 내년 1∼3월 새 단장으로 휴관, '사랑의 자물쇠' 철거. 소유주 YTN이 12월 초 발표.
+//    이유: 자물쇠 무게로 시설물 파손·안전사고 위험, 열쇠를 숲·타워 아래로 던져 보행자와 변압기 등 전력 설비 위협.
+//    2005년 리모델링 때 타워 옆 절벽 철제 난간 설치 → 관광객이 걸기 시작. 2008년 예능 방송 뒤 방문객 약 3배. 2013년 '별에서 온 그대', 넷플릭스 영화에도 등장.
+//    철거한 자물쇠 처리 계획 미정(보관·다른 활용 검토). 휴관 정확한 날짜는 기사에 없어 "1~3월"로만 씀. 넷플릭스 영화 제목·연도는 쓰지 않음.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 2(1~3월 여행자) + 현지 연결 1(한국 드라마로 알려진 장소) + 그림 2 = 8.
+//  - 261214-palace20m (TR·ES): 12/14 09:00 "올해 4대 궁·종묘·조선왕릉 관람객, 첫 2천만명 돌파 눈앞" (AKR20261214020800005)
+//    국가유산청: 16일께 연간 관람객 사상 첫 2천만명 예상. 12/11까지 약 1,990만명, 지난해 약 1,781만명(17,814,848). 외국인 약 550만명(27.6%).
+//    2023년 14,377,924 → 2024년 15,780,129 → 2025년 17,814,848, 해마다 최다.
+//    관람료: 경복궁·창덕궁 성인 3,000원, 창경궁·덕수궁 1,000원(창덕궁 후원 별도). 2005년 인상 뒤 20년 넘게 유지.
+//    6,635명 설문 적정 관람료 평균 9,203원. 시설 개선 뒤 단계적 인상 검토, 인상 폭·시점 미공개. 16일 11시 경복궁 흥례문 광장 기념행사.
+//    점수: 놀라움 1 + 시사성 2 + 쓸모 2(입장료·인상 검토) + 현지 연결 0 + 그림 2 = 7.
+//  - 제외: 강원 산지 대설 30cm(어제 TR에서 다룸, 서울은 평년보다 포근), BTS 일본 국립경기장 7회(12/10·12/13에 BTS 다룸),
+//    김도영 KBO 최고 연봉(무료 사진 없음, 5점), 괴산 7천보 500원(지역 한정, 5점), 통합 대한항공 터미널 개편(어제 주제 반복),
+//    한중 항공 여객 2천만(현지 연결 없음, 4점), 대통령 지지율·대법원장 탄핵·북한(제외 대상).
+// 사진: Wikimedia Commons. namsanlocks.jpg(pictures Jettcom, CC BY 3.0, 2012-09-28 남산 자물쇠, 신규),
+//   heungnyemuncrowd.jpg(Richard Mortel, CC BY 2.0, 2018-03-18 경복궁 흥례문 수문장 교대식과 관람객, 신규).
+// 인사이트 반영(12/14): TR 카테고리 점수 1위가 GEZİ(표본 7개)라서 두 건 모두 여행 실용(GEZİ / TURISMO)으로 고름.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "13 ARALIK 2026",
+    "date": "14 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -36,99 +31,99 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261213-koreanair",
-        "hook": "Asiana Airlines <em>38 yıl</em> sonra tarihe karışıyor",
+        "id": "261214-namsanlocks",
+        "hook": "Namsan Kulesi <em>3 ay</em> kapanıyor, aşk kilitleri sökülüyor",
         "reel": [
-          "Korean Air ile Asiana <b>17 Aralık</b>'ta tek havayolu olarak birleşiyor.",
-          "Yeni şirketin <b>230 uçağı</b> ve 28 bin çalışanı olacak.",
-          "Asiana milleri <b>10 yıl</b> boyunca Korean Air uçuşlarında kullanılabilecek."
+          "Seul'ün simgesi N Seoul Tower, yenileme için <b>Ocak-Mart 2027</b> arasında kapalı olacak.",
+          "Kulenin ünlü <b>aşk kilitleri</b> de bu çalışma sırasında sökülecek.",
+          "Gerekçe <b>güvenlik</b>: kilitlerin ağırlığı korkuluklara zarar veriyor, atılan anahtarlar tehlike yaratıyor."
         ],
-        "cat": "ULAŞIM",
-        "photo": "asianaa350.jpg",
+        "cat": "GEZİ",
+        "photo": "namsanlocks.jpg",
         "pos": "center top",
         "source": "Yonhap Haber Ajansı",
-        "credit": "Foto: S5A-0043 / Wikimedia Commons, CC BY 4.0 · arşiv, Incheon Havalimanı'nda Asiana uçağı (Haziran 2026)",
-        "headline": "Asiana Airlines <em>38 yıl</em> sonra tarihe karışıyor: 17 Aralık'ta Korean Air ile birleşiyor",
-        "sub": "Kore'nin iki büyük havayolu tek şirket oluyor. Yeni Korean Air'in 230 uçağı olacak; Asiana milleri Korean Air'de kullanılabilecek.",
-        "short": "Asiana, Korean Air ile birleşiyor",
+        "credit": "Foto: pictures Jettcom / Wikimedia Commons, CC BY 3.0 · arşiv, Namsan'daki aşk kilitleri (2012)",
+        "headline": "Namsan Kulesi <em>3 ay</em> kapanıyor: ünlü aşk kilitleri sökülecek",
+        "sub": "Seul'ün simgesi N Seoul Tower, Ocak-Mart 2027'de yenileme için kapalı. 20 yılı aşkın süredir biriken aşk kilitleri de kaldırılıyor.",
+        "short": "Namsan'ın aşk kilitleri sökülüyor",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Korean Air ile Asiana Airlines <b>17 Aralık</b>'ta tek şirket olarak yola çıkıyor. Birleşme süreci Kasım 2020'de başlamıştı ve yaklaşık <b>6 yıl</b> sürdü.",
-              "1988'de kurulan Asiana'nın adı <b>38 yıl</b> sonra kullanılmayacak. Asiana adıyla son sefer, 16 Aralık'ta saat 22.30'da Tokyo Narita'dan Incheon'a inecek OZ1073 uçuşu.",
-              "Yeni Korean Air'in <b>230 uçağı</b> ve 28 bin çalışanı olacak. Yonhap'a göre şirket yolcu taşımada dünyada ilk 15'e, kargoda ilk 5'e giriyor."
+              "Kulenin sahibi YTN, aralık başında N Seoul Tower'ın yenileme için <b>Ocak-Mart 2027</b> arasında kapanacağını duyurdu. Namsan'ın simgesi olan <b>aşk kilitleri</b> de bu sırada sökülecek.",
+              "Gerekçe güvenlik. Yıllardır biriken kilitlerin ağırlığı korkuluklara zarar veriyor. Anahtarını ormana ya da kulenin altına atanlar hem yayaları hem de trafo gibi elektrik tesislerini tehlikeye atıyor.",
+              "Sökülen kilitlere ne olacağı henüz belli değil. Kule yönetimi, kilitleri saklamayı veya başka bir biçimde değerlendirmeyi inceleyeceğini söyledi."
             ]
           },
           {
-            "label": "YOLCU İÇİN NE DEĞİŞİYOR?",
+            "label": "KİLİTLER NASIL ÜNLÜ OLDU?",
             "items": [
-              "17 Aralık'tan itibaren miller Korean Air'in <b>Skypass</b> programına yazılacak. Eski Asiana milleri <b>10 yıl</b> ayrı tutulacak ve Korean Air'in tüm hatlarında kullanılabilecek.",
-              "İsteyen, millerini Korean Air miline çevirebilecek: uçuşla kazanılan miller <b>1'e 1</b>, kredi kartı gibi ortaklardan kazanılanlar 1'e 0,82 oranında. Millerin son kullanma tarihi uzamıyor.",
-              "Aynı saatlerde kalkan seferler sabah, öğle ve akşama dağıtılacak. Tüketici örgütleri ise rekabet azalırsa bilet fiyatlarının artabileceği uyarısını yapıyor."
+              "Her şey <b>2005</b>'te başladı. Kule yenilenirken yanındaki yamaca demir korkuluk kondu. Birkaç ziyaretçi buraya kilit astı ve bu kısa sürede modaya dönüştü.",
+              "2008'de bir TV programında iki ünlünün kilit astığı sahne yayımlandı; ziyaretçi sayısı yaklaşık <b>3 katına</b> çıktı. 2013'te 'My Love from the Star' dizisi kilitleri yurt dışındaki izleyicilere de tanıttı.",
+              "<b>Ocak-Mart 2027</b>'de Seul'e gideceksen kule kapalı olacak. Gezi planını buna göre yap."
             ]
           }
         ],
-        "reelWhy": "Asiana adıyla son uçuş 16 Aralık gecesi Tokyo'dan Incheon'a iniyor.",
+        "reelWhy": "Sökülen kilitlere ne olacağı henüz belli değil.",
         "word": {
-          "ko": "비행기",
-          "rom": "bihaenggi",
-          "mean": "uçak",
-          "exKo": "비행기를 타요.",
-          "exTr": "Uçağa biniyorum."
+          "ko": "자물쇠",
+          "rom": "jamulsoe",
+          "mean": "kilit",
+          "exKo": "자물쇠를 걸어요.",
+          "exTr": "Kilit asıyorum."
         },
-        "question": "Sen Kore'ye hangi havayoluyla uçardın?"
+        "question": "Sen Namsan'a kilit asar mıydın?"
       },
       {
-        "id": "261213-gangwonsnow",
-        "hook": "Gangwon dağlarına <em>40 cm</em> kar bekleniyor",
+        "id": "261214-palace20m",
+        "hook": "Kore saraylarına bir yılda <em>20 milyon</em> ziyaretçi",
         "reel": [
-          "Kar <b>13 Aralık</b> akşamı başlıyor ve 15 Aralık öğleden sonraya kadar sürüyor.",
-          "Dağlarda <b>10-30 cm</b>, bazı yerlerde 40 cm'den fazla kar bekleniyor.",
-          "Seul'de kar yok: pazartesi hava bulutlu, sıcaklık <b>3-8 derece</b>."
+          "Seul'deki dört saray, Jongmyo ve kraliyet mezarları ilk kez <b>20 milyon</b> ziyaretçiye ulaşıyor.",
+          "Ziyaretçilerin <b>5,5 milyonu</b> yabancı; bu, toplamın yüzde 27,6'sı.",
+          "Gyeongbokgung'a giriş <b>3.000 won</b>; fiyat 2005'ten beri değişmedi."
         ],
-        "cat": "HAVA",
-        "photo": "gangwonsnow.jpg",
+        "cat": "GEZİ",
+        "photo": "heungnyemuncrowd.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Kore Meteoroloji İdaresi",
-        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · temsili görsel, Gangwon'da Daegwallyeong (2015)",
-        "headline": "Gangwon dağlarına üç günde <em>40 cm</em> kar bekleniyor",
-        "sub": "Kar 13 Aralık akşamı başlıyor ve 15 Aralık'a kadar sürüyor. Seul'de kar beklenmiyor; pazartesi sıcaklık 3-8 derece.",
-        "short": "Gangwon dağlarına 40 cm kar",
+        "source": "Yonhap Haber Ajansı / Kore Miras İdaresi",
+        "credit": "Foto: Richard Mortel / Wikimedia Commons, CC BY 2.0 · arşiv, Gyeongbokgung Sarayı'nda Heungnyemun Kapısı (2018)",
+        "headline": "Kore saraylarına rekor: bir yılda <em>20 milyon</em> ziyaretçi",
+        "sub": "Dört saray, Jongmyo ve Joseon kraliyet mezarları 16 Aralık civarında ilk kez 20 milyonu aşacak. Giriş ücreti 20 yıldır aynı: 3.000 won.",
+        "short": "Saraylara 20 milyon ziyaretçi",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Kore Meteoroloji İdaresi'ne göre Gangwon eyaletinin dağlık kesimlerinde <b>13-15 Aralık</b> arasında <b>10-30 cm</b> kar bekleniyor. Bazı yerlerde kar kalınlığı 40 cm'yi geçebilir.",
-              "Yağış 13 Aralık'ta öğleden sonra geç saatlerde başlıyor ve 15 Aralık öğleden sonraya kadar sürüyor. Geceden itibaren dağlarda saatte <b>1-3 cm</b> ıslak ve ağır kar yağacak.",
-              "13 Aralık sabahı Seoraksan'da sıcaklık <b>-5,9</b>, Daegwallyeong'da -3,3 derece ölçüldü. Doğu kıyısı ve dağlarda toplam 30-80 mm yağış bekleniyor."
+              "Kore Miras İdaresi'ne göre Seul'deki dört saray, Jongmyo Tapınağı ve Joseon kraliyet mezarları bu yıl ilk kez <b>20 milyon</b> ziyaretçiyi aşacak. Beklenen tarih <b>16 Aralık</b> civarı.",
+              "11 Aralık'a kadar sayı yaklaşık <b>19,9 milyon</b> oldu. Geçen yılın toplamı yaklaşık 17,81 milyondu; bu yıl şimdiden 2 milyondan fazla artış var.",
+              "Ziyaretçilerin yaklaşık <b>5,5 milyonu</b> yabancı. Bu, toplamın yüzde 27,6'sı. Sayı 2023'ten beri her yıl rekor kırıyor."
             ]
           },
           {
             "label": "GİDECEKLER NE BİLMELİ?",
             "items": [
-              "Seul'de kar beklenmiyor. 14 Aralık Pazartesi başkentte hava bulutlu, sıcaklık <b>3-8 derece</b> arasında olacak.",
-              "Doğu kıyısındaki Gangneung'da pazartesi yağmur, öğleden sonra yağmur veya kar bekleniyor; sıcaklık <b>3-4 derece</b>. 13 Aralık'ta ülkenin büyük bölümünde rüzgâr saatte 55 km'ye ulaşabilir.",
-              "Meteoroloji, ağır kar yüzünden seraların ve zayıf yapıların çökebileceği uyarısını yaptı. Bu hafta Gangwon dağlarına gideceksen yol durumunu ve hava tahminini önceden kontrol et."
+              "Gyeongbokgung ve Changdeokgung'a yetişkin girişi <b>3.000 won</b>, Changgyeonggung ve Deoksugung'a 1.000 won. Changdeokgung'un arka bahçesi için ayrıca bilet gerekiyor.",
+              "Fiyatlar <b>2005</b>'ten beri değişmedi. 6.635 kişiyle yapılan bir ankette uygun görülen ortalama ücret 9.203 won çıktı.",
+              "İdarenin önce tesisleri iyileştirip sonra ücreti kademeli artırmayı değerlendirdiği belirtiliyor. Zam oranı ve tarihi henüz açıklanmadı."
             ]
           }
         ],
-        "reelWhy": "Meteoroloji, ağır kar yüzünden zayıf yapıların çökebileceği uyarısını yaptı.",
+        "reelWhy": "Zam gündemde, ama oranı ve tarihi henüz açıklanmadı.",
         "word": {
-          "ko": "눈",
-          "rom": "nun",
-          "mean": "kar",
-          "exKo": "눈이 많이 와요.",
-          "exTr": "Çok kar yağıyor."
+          "ko": "궁",
+          "rom": "gung",
+          "mean": "saray",
+          "exKo": "궁에 가요.",
+          "exTr": "Saraya gidiyorum."
         },
-        "question": "Kore'de kar görmek ister miydin?"
+        "question": "Seul'de ilk hangi sarayı gezerdin?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "13 DIC 2026",
+    "date": "14 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -138,92 +133,92 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261213-koreanair",
-        "hook": "Asiana Airlines desaparece tras <em>38 años</em>",
+        "id": "261214-namsanlocks",
+        "hook": "Seúl retira sus candados del amor tras <em>20 años</em>",
         "reel": [
-          "Korean Air y Asiana se fusionan en una sola aerolínea el <b>17 de diciembre</b>.",
-          "La nueva Korean Air tendrá <b>230 aviones</b> y 28.000 empleados.",
-          "La ruta a <b>Barcelona</b>, que solo operaba Asiana, pasa a Korean Air."
+          "La N Seoul Tower cierra por reformas de <b>enero a marzo de 2027</b>.",
+          "Los famosos <b>candados del amor</b> de Namsan se retirarán durante las obras.",
+          "El motivo es la <b>seguridad</b>: el peso daña las barandillas y las llaves caen al bosque."
         ],
-        "cat": "TRANSPORTE",
-        "photo": "asianaa350.jpg",
+        "cat": "TURISMO",
+        "photo": "namsanlocks.jpg",
         "pos": "center top",
         "source": "Agencia Yonhap",
-        "credit": "Foto: S5A-0043 / Wikimedia Commons, CC BY 4.0 · archivo, avión de Asiana en el aeropuerto de Incheon (junio de 2026)",
-        "headline": "Asiana Airlines desaparece tras <em>38 años</em>: se fusiona con Korean Air el 17 de diciembre",
-        "sub": "Las dos grandes aerolíneas de Corea pasan a ser una sola. La nueva Korean Air tendrá 230 aviones; las millas de Asiana se podrán usar en Korean Air.",
-        "short": "Asiana se fusiona con Korean Air",
+        "credit": "Foto: pictures Jettcom / Wikimedia Commons, CC BY 3.0 · archivo, candados del amor en Namsan (2012)",
+        "headline": "Seúl retira los candados del amor de Namsan tras más de <em>20 años</em>",
+        "sub": "La N Seoul Tower cierra por reformas de enero a marzo de 2027 y aprovechará para quitar los candados que las parejas cuelgan desde 2005.",
+        "short": "Adiós a los candados de Namsan",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "Korean Air y Asiana Airlines empiezan a operar como una sola empresa el <b>17 de diciembre</b>. El proceso de fusión arrancó en noviembre de 2020 y duró unos <b>6 años</b>.",
-              "El nombre de Asiana, fundada en 1988, deja de usarse tras <b>38 años</b>. Su último vuelo con ese nombre es el OZ1073, que llega a Incheon desde Tokio Narita el 16 de diciembre a las 22:30.",
-              "La nueva Korean Air tendrá <b>230 aviones</b> y 28.000 empleados. Según Yonhap, entra entre las 15 mayores aerolíneas del mundo en pasajeros y entre las 5 mayores en carga."
+              "YTN, propietaria de la N Seoul Tower, anunció a principios de diciembre que la torre cierra por reformas de <b>enero a marzo de 2027</b>. Durante las obras retirará los <b>candados del amor</b>, el símbolo de Namsan.",
+              "El motivo es la seguridad. El peso acumulado daña las barandillas. Además, muchas parejas tiran la llave al bosque o al pie de la torre, lo que pone en riesgo a los peatones y a instalaciones eléctricas como los transformadores.",
+              "Todavía no se sabe qué pasará con los candados. La torre dice que estudiará guardarlos o darles otro uso."
             ]
           },
           {
-            "label": "QUÉ CAMBIA PARA EL PASAJERO",
+            "label": "CÓMO SE HICIERON FAMOSOS",
             "items": [
-              "Korean Air absorbe <b>11 rutas</b> internacionales que solo operaba Asiana, entre ellas <b>Barcelona</b>. Los vuelos que salían casi a la misma hora se repartirán entre mañana, tarde y noche.",
-              "Desde el 17 de diciembre las millas se acumulan en <b>Skypass</b>, el programa de Korean Air. Las millas antiguas de Asiana se gestionan aparte durante <b>10 años</b> y sirven en todas las rutas de Korean Air.",
-              "Quien quiera puede convertirlas: las ganadas volando, <b>1 a 1</b>; las de tarjetas y socios, 1 a 0,82. La fecha de caducidad no se alarga. Las asociaciones de consumidores temen subidas de precio por la menor competencia."
+              "Todo empezó en <b>2005</b>. Al reformar la torre se instaló una barandilla de hierro en la ladera de al lado. Unos pocos visitantes colgaron candados y la costumbre se extendió.",
+              "En 2008 un programa de televisión mostró a dos famosos colgando uno y las visitas se multiplicaron por <b>3</b>. En 2013 el drama 'My Love from the Star' los dio a conocer fuera de Corea.",
+              "Si viajas a Seúl entre <b>enero y marzo de 2027</b>, la torre estará cerrada. Tenlo en cuenta al planear tu visita."
             ]
           }
         ],
-        "reelWhy": "Las millas de Asiana se podrán usar en Korean Air durante 10 años.",
+        "reelWhy": "Aún no se sabe qué pasará con los candados retirados.",
         "word": {
-          "ko": "비행기",
-          "rom": "bihaenggi",
-          "mean": "avión",
-          "exKo": "비행기를 타요.",
-          "exTr": "Tomo el avión."
+          "ko": "자물쇠",
+          "rom": "jamulsoe",
+          "mean": "candado",
+          "exKo": "자물쇠를 걸어요.",
+          "exTr": "Cuelgo un candado."
         },
-        "question": "¿Con qué aerolínea volarías a Corea?"
+        "question": "¿Colgarías un candado en Namsan?"
       },
       {
-        "id": "261213-btspollstar",
-        "hook": "BTS recaudó <em>771 millones</em> de dólares con su gira",
+        "id": "261214-palace20m",
+        "hook": "Los palacios de Corea superan <em>20 millones</em> de visitas",
         "reel": [
-          "Pollstar lo nombró artista <b>número 1</b> en giras de 2026, por delante de Bad Bunny.",
-          "La gira 'ARIRANG' vendió <b>3,82 millones</b> de entradas en 62 conciertos.",
-          "Cada concierto recaudó en promedio <b>12,44 millones</b> de dólares."
+          "Los palacios de Seúl, Jongmyo y las tumbas reales llegan a <b>20 millones</b> por primera vez.",
+          "Unos <b>5,5 millones</b> son extranjeros: el 27,6 % del total.",
+          "Entrar a Gyeongbokgung cuesta <b>3.000 wones</b>, el mismo precio desde 2005."
         ],
-        "cat": "MÚSICA",
-        "photo": "btsmetlife.jpg",
+        "cat": "TURISMO",
+        "photo": "heungnyemuncrowd.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Pollstar",
-        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · archivo, gira de 2019 (MetLife Stadium, EE. UU.)",
-        "headline": "BTS, número 1 mundial en giras según Pollstar: <em>771 millones</em> de dólares en 62 conciertos",
-        "sub": "La gira 'ARIRANG' vendió 3,82 millones de entradas. BTS quedó por delante de Bruno Mars, The Weeknd, Bad Bunny y Harry Styles.",
-        "short": "BTS, número 1 mundial en giras",
+        "source": "Agencia Yonhap / Servicio del Patrimonio de Corea",
+        "credit": "Foto: Richard Mortel / Wikimedia Commons, CC BY 2.0 · archivo, puerta Heungnyemun del palacio Gyeongbokgung (2018)",
+        "headline": "Récord en los palacios de Corea: <em>20 millones</em> de visitas en un año",
+        "sub": "Los cuatro palacios de Seúl, el santuario Jongmyo y las tumbas reales de Joseon superarán los 20 millones hacia el 16 de diciembre. La entrada cuesta 3.000 wones desde hace 20 años.",
+        "short": "20 millones de visitas a los palacios",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "La revista especializada Pollstar publicó el <b>11 de diciembre</b> su balance de 2026. BTS quedó primero en la lista mundial de artistas en gira, por delante de Bruno Mars, The Weeknd, <b>Bad Bunny</b> y Harry Styles.",
-              "La gira 'ARIRANG' empezó en abril en el estadio de Goyang, junto a Seúl. En <b>62 conciertos</b> vendió <b>3,82 millones</b> de entradas y recaudó 771,46 millones de dólares.",
-              "El recuento incluye los conciertos informados entre el 13 de noviembre de 2025 y el 11 de noviembre de 2026."
+              "Según el Servicio del Patrimonio de Corea, los cuatro palacios de Seúl, el santuario Jongmyo y las tumbas reales de Joseon superarán este año por primera vez los <b>20 millones</b> de visitas. La fecha prevista es hacia el <b>16 de diciembre</b>.",
+              "Hasta el 11 de diciembre sumaban unos <b>19,9 millones</b>. En todo el año pasado fueron unos 17,81 millones, así que ya hay más de 2 millones de visitas adicionales.",
+              "Unos <b>5,5 millones</b> son visitantes extranjeros, el 27,6 % del total. La cifra marca un récord cada año desde 2023."
             ]
           },
           {
-            "label": "LAS CIFRAS",
+            "label": "SI VAS A IR",
             "items": [
-              "Cada concierto recaudó en promedio <b>12,44 millones</b> de dólares y vendió más de 60.000 entradas. Es el promedio más alto entre los diez artistas con más ingresos por giras este año.",
-              "Ese promedio es más del <b>doble</b> de la media de los conciertos en estadios que registró Pollstar en 2026. BTS también fue número 1 en la lista anual de giras de Billboard, el primer artista coreano en lograrlo.",
-              "La gira continúa este mes en <b>Singapur</b> y Yakarta. En febrero de 2027 llega a Melbourne y Sídney, y en marzo a Hong Kong y Bulacán (Filipinas)."
+              "La entrada de adulto a Gyeongbokgung y Changdeokgung cuesta <b>3.000 wones</b>; a Changgyeonggung y Deoksugung, 1.000 wones. El jardín trasero de Changdeokgung se paga aparte.",
+              "Los precios no cambian desde <b>2005</b>. En una encuesta a 6.635 personas, el precio que se consideró adecuado fue de 9.203 wones en promedio.",
+              "Según Yonhap, el organismo estudia mejorar primero las instalaciones y subir después el precio por etapas. Todavía no hay cifra ni fecha."
             ]
           }
         ],
-        "reelWhy": "La gira sigue este mes en Singapur y Yakarta.",
+        "reelWhy": "Se estudia subir el precio, pero aún no hay cifra ni fecha.",
         "word": {
-          "ko": "공연",
-          "rom": "gongyeon",
-          "mean": "concierto, espectáculo",
-          "exKo": "공연을 보러 가요.",
-          "exTr": "Voy a ver un concierto."
+          "ko": "궁",
+          "rom": "gung",
+          "mean": "palacio",
+          "exKo": "궁에 가요.",
+          "exTr": "Voy al palacio."
         },
-        "question": "¿A qué ciudad te gustaría que llegara la gira?"
+        "question": "¿Qué palacio de Seúl visitarías primero?"
       }
     ]
   }
