@@ -1408,5 +1408,19 @@
    "ig_reels_video_view_total_time": 61931
   },
   "at": "2026-12-14T21:15:38+00:00"
+ },
+ "es/261214-palace20m/reel": {
+  "metrics": {
+   "reach": 14,
+   "views": 18,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5053,
+   "ig_reels_video_view_total_time": 70743
+  },
+  "at": "2026-12-15T03:19:38+00:00"
  }
 }
