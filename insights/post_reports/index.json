@@ -1478,5 +1478,19 @@
    "ig_reels_video_view_total_time": 0
   },
   "at": "2026-12-15T20:23:49+00:00"
+ },
+ "es/261215-sonpoll/reel": {
+  "metrics": {
+   "reach": 101,
+   "views": 120,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4890,
+   "ig_reels_video_view_total_time": 503737
+  },
+  "at": "2026-12-15T21:14:46+00:00"
  }
 }
