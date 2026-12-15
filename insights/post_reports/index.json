@@ -1436,5 +1436,19 @@
    "ig_reels_video_view_total_time": 77188
   },
   "at": "2026-12-15T11:13:44+00:00"
+ },
+ "es/261215-snow60/reel": {
+  "metrics": {
+   "reach": 61,
+   "views": 105,
+   "saved": 0,
+   "shares": 0,
+   "likes": 1,
+   "comments": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4655,
+   "ig_reels_video_view_total_time": 349137
+  },
+  "at": "2026-12-15T15:06:51+00:00"
  }
 }
