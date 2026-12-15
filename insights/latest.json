@@ -1,22 +1,85 @@
 {
- "collected_at": "2026-12-14T14:15:04+00:00",
+ "collected_at": "2026-12-15T14:01:05+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 32
+    "media_count": 35
    },
    "account_day": {
-    "reach": 0,
-    "views": 0,
+    "reach": 180,
+    "views": 200,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18139790899806086",
+     "key": "tr/261215-capak/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-15T09:07:52+0000",
+     "permalink": "https://www.instagram.com/reel/Dg9q2fFPMhb/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 46,
+      "views": 46,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3402,
+      "ig_reels_video_view_total_time": 153120
+     }
+    },
+    {
+     "id": "18112263485206233",
+     "key": "tr/261214-palace20m/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-14T18:47:58+0000",
+     "permalink": "https://www.instagram.com/reel/Dg8IcMYxfeT/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 27,
+      "views": 31,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3365,
+      "ig_reels_video_view_total_time": 90858
+     }
+    },
+    {
+     "id": "17909998839356288",
+     "key": "tr/261214-namsanlocks/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-14T14:38:33+0000",
+     "permalink": "https://www.instagram.com/reel/Dg7r5Y2OAuw/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 111,
+      "views": 124,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4530,
+      "ig_reels_video_view_total_time": 507399
+     }
+    },
     {
      "id": "18120812981032195",
      "key": "tr/261213-koreanair/reel",
@@ -697,17 +760,80 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 62
+    "media_count": 65
    },
    "account_day": {
-    "reach": 580,
-    "views": 670,
-    "accounts_engaged": 24,
-    "total_interactions": 26,
+    "reach": 932,
+    "views": 1087,
+    "accounts_engaged": 33,
+    "total_interactions": 37,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "17921148741517115",
+     "key": "es/261215-snow60/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-15T13:02:49+0000",
+     "permalink": "https://www.instagram.com/reel/Dg-FwAUstP9/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 6,
+      "views": 16,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5466,
+      "ig_reels_video_view_total_time": 32801
+     }
+    },
+    {
+     "id": "17899791663616907",
+     "key": "es/261214-palace20m/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-15T01:11:13+0000",
+     "permalink": "https://www.instagram.com/reel/Dg80T-fBvdb/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 51,
+      "views": 57,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 5325,
+      "ig_reels_video_view_total_time": 276908
+     }
+    },
+    {
+     "id": "18132992491858140",
+     "key": "es/261214-namsanlocks/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-14T19:09:23+0000",
+     "permalink": "https://www.instagram.com/reel/Dg8K5fSBvKD/",
+     "like_count": 4,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 123,
+      "views": 160,
+      "saved": 3,
+      "shares": 1,
+      "likes": 4,
+      "comments": 0,
+      "total_interactions": 8,
+      "ig_reels_avg_watch_time": 8341,
+      "ig_reels_video_view_total_time": 1050984
+     }
+    },
     {
      "id": "18108906599339443",
      "key": "es/261213-btspollstar/reel",
@@ -715,18 +841,18 @@
      "product": "REELS",
      "timestamp": "2026-12-14T01:53:58+0000",
      "permalink": "https://www.instagram.com/reel/Dg6UZk4hqCA/",
-     "like_count": 22,
+     "like_count": 34,
      "comments_count": 2,
      "metrics": {
-      "reach": 574,
-      "views": 717,
-      "saved": 3,
-      "shares": 1,
-      "likes": 22,
+      "reach": 1019,
+      "views": 1168,
+      "saved": 4,
+      "shares": 2,
+      "likes": 34,
       "comments": 2,
-      "total_interactions": 28,
-      "ig_reels_avg_watch_time": 5929,
-      "ig_reels_video_view_total_time": 3403445
+      "total_interactions": 42,
+      "ig_reels_avg_watch_time": 5483,
+      "ig_reels_video_view_total_time": 5582157
      }
     },
     {
@@ -1693,69 +1819,6 @@
       "total_interactions": 1,
       "profile_visits": 0,
       "follows": 0
-     }
-    },
-    {
-     "id": "18376093039244223",
-     "key": "es/261108-kbofinal/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-09T02:39:13+0000",
-     "permalink": "https://www.instagram.com/reel/DfgRwBoFTZj/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 9,
-      "views": 10,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3343,
-      "ig_reels_video_view_total_time": 30095
-     }
-    },
-    {
-     "id": "18114898421601869",
-     "key": "es/261108-kbofinal/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-11-08T19:39:25+0000",
-     "permalink": "https://www.instagram.com/p/DffhvqemE4L/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 2,
-      "views": 5,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 0,
-      "follows": 0
-     }
-    },
-    {
-     "id": "18155365018538769",
-     "key": "es/261104-packimage/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-05T02:22:45+0000",
-     "permalink": "https://www.instagram.com/reel/DfV8sULE8o6/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 13,
-      "views": 11,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 1860,
-      "ig_reels_video_view_total_time": 22322
      }
     }
    ],
