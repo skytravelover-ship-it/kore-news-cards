@@ -54,6 +54,15 @@
   .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,34,.55) 0%,rgba(11,22,34,.25) 30%,rgba(11,22,34,.82) 62%,rgba(11,22,34,.9) 100%)}
   .vshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,22,34,.5) 0%,rgba(11,22,34,0) 16%,rgba(11,22,34,0) 45%,rgba(11,22,34,.85) 68%,rgba(11,22,34,.92) 100%)}
   .vcr{position:absolute;left:80px;right:80px;bottom:330px;font-weight:500;font-size:24px;color:rgba(255,255,255,.7)}
+  .vlow{position:absolute;left:0;right:0;bottom:0;height:900px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55) 55%,rgba(0,0,0,.7))}
+  .vbug{position:absolute;left:60px;top:200px;display:flex;align-items:center;gap:14px;font-weight:800;font-size:28px;letter-spacing:.18em;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+  .vbug span{width:34px;height:6px;background:var(--red)}
+  .vsrc{position:absolute;left:60px;top:250px;font-weight:500;font-size:22px;color:rgba(255,255,255,.8);text-shadow:0 2px 10px rgba(0,0,0,.8)}
+  .vhook{position:absolute;left:60px;right:60px;bottom:470px}
+  .vhook .hl{font-size:88px;line-height:1.06;text-shadow:0 4px 26px rgba(0,0,0,.7)}
+  .vhook .hl em{color:#ff4d5e}
+  .vcap{position:absolute;left:60px;right:60px;bottom:470px;background:rgba(11,22,34,.88);border-left:8px solid var(--red);padding:30px 38px}
+  .vcap .big{font-size:52px;line-height:1.3}
   .tap{position:absolute;left:80px;bottom:300px;font-weight:600;font-size:34px;color:var(--mut)}
   `;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
@@ -102,15 +111,25 @@
   }
   if (overlay) {
     document.documentElement.style.background = "transparent"; document.body.style.background = "transparent";
-    html = html.replace('<div class="shade"></div>', "");
-    if (/^r\d$/.test(scene)) html = html.replace('class="mid"', 'class="low" style="bottom:420px"');
-    html += vcredit;
+    // 영상이 주인공: 화면 가리지 않고 아래쪽 자막만 (뉴스 현장 영상 형식)
+    const bug = `<div class="vbug"><span></span>${L.brand}</div>${P.video && P.video.credit ? `<div class="vsrc">${P.video.credit}</div>` : ""}`;
+    if (scene === "hook") {
+      html = `<div class="vlow"></div>${bug}<div class="vhook" id="fit"><div class="tag">${P.cat}</div><div class="hl">${P.hook || P.headline}</div></div>`;
+    } else if (/^r\d$/.test(scene)) {
+      const i = +scene[1] - 1;
+      const text = (P.reel && P.reel[i]) || P.slides[0].items[i];
+      html = `<div class="vlow"></div>${bug}<div class="vcap" id="fit"><div class="big">${text}</div></div>`;
+    } else {
+      html = html.replace('<div class="shade"></div>', "") + vcredit;
+    }
   }
   document.body.innerHTML = html;
 
   const fit = document.getElementById("fit");
   if (fit) document.fonts.ready.then(() => {
     const t = fit.querySelector(".hl,.big");
+    if (overlay && /^r\d$/.test(scene)) { let f = 52; while (fit.offsetHeight > 520 && f > 38) { f -= 2; t.style.fontSize = f + "px"; } return; }
+    if (overlay && scene === "hook") { let g = 88; while (fit.getBoundingClientRect().top < 700 && g > 60) { g -= 3; t.style.fontSize = g + "px"; } return; }
     if (scene === "hook") { let g = 118; while (fit.getBoundingClientRect().top < 420 && g > 70) { g -= 3; t.style.fontSize = g + "px"; } return; }
     let f = parseInt(getComputedStyle(t).fontSize, 10);
     const limit = scene === "cover" ? 360 : 1500; // 표지는 로고 아래까지만, 본문은 화면 안
