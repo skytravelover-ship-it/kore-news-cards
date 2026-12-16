@@ -1534,5 +1534,19 @@
    "ig_reels_video_view_total_time": 121021
   },
   "at": "2026-12-16T15:10:09+00:00"
+ },
+ "tr/261216-harem/reel": {
+  "metrics": {
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
+  "at": "2026-12-16T16:10:10+00:00"
  }
 }
