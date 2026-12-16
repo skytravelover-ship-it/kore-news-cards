@@ -1,22 +1,85 @@
 {
- "collected_at": "2026-12-16T08:36:52+00:00",
+ "collected_at": "2026-12-16T21:06:31+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 37
+    "media_count": 40
    },
    "account_day": {
-    "reach": 123,
-    "views": 128,
-    "accounts_engaged": 0,
-    "total_interactions": 0,
+    "reach": 228,
+    "views": 247,
+    "accounts_engaged": 1,
+    "total_interactions": 1,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18152577460584323",
+     "key": "tr/261216-jejunyt/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-16T18:10:54+0000",
+     "permalink": "https://www.instagram.com/reel/DhBNymmBQp2/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+     }
+    },
+    {
+     "id": "18024631313956409",
+     "key": "tr/261216-harem/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-16T14:06:04+0000",
+     "permalink": "https://www.instagram.com/reel/DhAxxLDp_SE/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+     }
+    },
+    {
+     "id": "17949663882364233",
+     "key": "tr/261216-ohbjk/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-16T09:14:13+0000",
+     "permalink": "https://www.instagram.com/reel/DhAQYaqtSAA/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 104,
+      "views": 117,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4419,
+      "ig_reels_video_view_total_time": 464077
+     }
+    },
     {
      "id": "18140703880731255",
      "key": "tr/261215-snow60/reel",
@@ -69,15 +132,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 104,
-      "views": 107,
+      "reach": 105,
+      "views": 109,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3630,
-      "ig_reels_video_view_total_time": 366652
+      "ig_reels_avg_watch_time": 3736,
+      "ig_reels_video_view_total_time": 381110
      }
     },
     {
@@ -802,17 +865,59 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 67
+    "media_count": 69
    },
    "account_day": {
-    "reach": 502,
-    "views": 591,
-    "accounts_engaged": 6,
-    "total_interactions": 6,
+    "reach": 650,
+    "views": 789,
+    "accounts_engaged": 18,
+    "total_interactions": 19,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18020350796988108",
+     "key": "es/261216-oscarlove/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-16T19:06:51+0000",
+     "permalink": "https://www.instagram.com/reel/DhBUKK1l31i/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 9,
+      "views": 13,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7697,
+      "ig_reels_video_view_total_time": 61579
+     }
+    },
+    {
+     "id": "17984113310924690",
+     "key": "es/261216-jejunyt/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-16T13:05:34+0000",
+     "permalink": "https://www.instagram.com/reel/DhAq2SmP9Vo/",
+     "like_count": 4,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 68,
+      "views": 76,
+      "saved": 0,
+      "shares": 0,
+      "likes": 4,
+      "comments": 0,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 5073,
+      "ig_reels_video_view_total_time": 345031
+     }
+    },
     {
      "id": "18121937816025144",
      "key": "es/261215-kpress/reel",
@@ -820,18 +925,18 @@
      "product": "REELS",
      "timestamp": "2026-12-16T01:10:29+0000",
      "permalink": "https://www.instagram.com/reel/Dg_ZBFkg4Az/",
-     "like_count": 5,
+     "like_count": 14,
      "comments_count": 0,
      "metrics": {
-      "reach": 216,
-      "views": 269,
+      "reach": 304,
+      "views": 384,
       "saved": 0,
       "shares": 0,
-      "likes": 5,
+      "likes": 14,
       "comments": 0,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 7604,
-      "ig_reels_video_view_total_time": 1695827
+      "total_interactions": 14,
+      "ig_reels_avg_watch_time": 8051,
+      "ig_reels_video_view_total_time": 2520090
      }
     },
     {
@@ -1819,48 +1924,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4789,
       "ig_reels_video_view_total_time": 9578
-     }
-    },
-    {
-     "id": "18011713712778569",
-     "key": "es/261110-ramyeon/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-11-11T03:02:37+0000",
-     "permalink": "https://www.instagram.com/p/DfleDaFFOop/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 2,
-      "views": 4,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 0,
-      "follows": 0
-     }
-    },
-    {
-     "id": "17940208872127483",
-     "key": "es/261110-ramyeon/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-10T23:43:53+0000",
-     "permalink": "https://www.instagram.com/reel/DflHR7RE877/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 5,
-      "views": 5,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2154,
-      "ig_reels_video_view_total_time": 12925
      }
     }
    ],
