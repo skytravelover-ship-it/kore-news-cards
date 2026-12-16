@@ -1520,5 +1520,19 @@
    "ig_reels_video_view_total_time": 456950
   },
   "at": "2026-12-16T11:18:56+00:00"
+ },
+ "es/261216-jejunyt/reel": {
+  "metrics": {
+   "reach": 26,
+   "views": 32,
+   "saved": 0,
+   "shares": 0,
+   "likes": 2,
+   "comments": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 4654,
+   "ig_reels_video_view_total_time": 121021
+  },
+  "at": "2026-12-16T15:10:09+00:00"
  }
 }
