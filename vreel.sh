@@ -19,7 +19,7 @@ const lines=p.reel||p.slides[0].items;
 const sc=[["hook",d(w(p.hook||p.headline),2.6,3.2)]];
 lines.slice(0,3).forEach((t,i)=>sc.push(["r"+(i+1),d(w(t),2.6,3.8)]));
 sc.push(["q","3.0"]);
-const clips=(p.video.clips||[{file:p.video.file,start:p.video.start||0,dur:p.video.dur||0}]).map(c=>[c.file,c.start||0,c.dur||0].join("@")).join(";");
+const clips=(p.video.clips||[{file:p.video.file,start:p.video.start||0,dur:p.video.dur||0}]).map(c=>[c.file,c.start||0,c.dur||0,c.x==null?0.5:c.x].join("@")).join(";");
 console.log(clips, p.video.vol==null?0.9:p.video.vol, sc.map(s=>s.join(":")).join(","));
 ' "$lang" "$id")
 [ "$info" = NOVIDEO ] && { echo "$lang/$id: video 필드 없음"; exit 1; }
@@ -43,13 +43,13 @@ total=$t
 bin=(); bf=""; k=0
 IFS=';' read -ra cl <<< "$vclips"
 for c in "${cl[@]}"; do
-  IFS='@' read -r cf cs cd <<< "$c"; f="$SRC/assets/videos/$cf"
+  IFS='@' read -r cf cs cd cx <<< "$c"; f="$SRC/assets/videos/$cf"
   [ "$cd" = 0 ] && cd=$(node -e "console.log(Math.max(0.5,$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")-$cs).toFixed(2))")
   bin+=(-ss "$cs" -t "$cd" -i "$f")
   if [ -n "$(ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$f" | head -1)" ]; then
     bf+="[$k:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:$cd[a$k];"
   else bf+="anullsrc=r=44100:cl=stereo,atrim=0:$cd[a$k];"; fi
-  bf+="[$k:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,trim=0:$cd,setpts=PTS-STARTPTS[v$k];"
+  bf+="[$k:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*$cx:(ih-1920)/2,setsar=1,fps=30,trim=0:$cd,setpts=PTS-STARTPTS[v$k];"
   k=$((k+1))
 done
 cat=""; for ((i=0;i<k;i++)); do cat+="[v$i][a$i]"; done
