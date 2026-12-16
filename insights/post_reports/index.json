@@ -1562,5 +1562,19 @@
    "ig_reels_video_view_total_time": 0
   },
   "at": "2026-12-16T20:16:30+00:00"
+ },
+ "es/261216-oscarlove/reel": {
+  "metrics": {
+   "reach": 9,
+   "views": 17,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7697,
+   "ig_reels_video_view_total_time": 61579
+  },
+  "at": "2026-12-16T21:11:10+00:00"
  }
 }
