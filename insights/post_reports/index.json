@@ -1492,5 +1492,19 @@
    "ig_reels_video_view_total_time": 503737
   },
   "at": "2026-12-15T21:14:46+00:00"
+ },
+ "es/261215-kpress/reel": {
+  "metrics": {
+   "reach": 135,
+   "views": 172,
+   "saved": 0,
+   "shares": 0,
+   "likes": 3,
+   "comments": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 7591,
+   "ig_reels_video_view_total_time": 1047676
+  },
+  "at": "2026-12-16T03:13:00+00:00"
  }
 }
