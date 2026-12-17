@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-17T05:56:21+00:00",
+ "collected_at": "2026-12-17T13:09:53+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,8 +9,8 @@
     "media_count": 40
    },
    "account_day": {
-    "reach": 228,
-    "views": 247,
+    "reach": 106,
+    "views": 120,
     "accounts_engaged": 1,
     "total_interactions": 1,
     "profile_views": 0,
@@ -132,15 +132,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 105,
-      "views": 109,
+      "reach": 106,
+      "views": 110,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3736,
-      "ig_reels_video_view_total_time": 381110
+      "ig_reels_avg_watch_time": 3742,
+      "ig_reels_video_view_total_time": 385455
      }
     },
     {
@@ -868,10 +868,10 @@
     "media_count": 70
    },
    "account_day": {
-    "reach": 917,
-    "views": 1093,
-    "accounts_engaged": 22,
-    "total_interactions": 23,
+    "reach": 413,
+    "views": 505,
+    "accounts_engaged": 16,
+    "total_interactions": 17,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
@@ -886,15 +886,15 @@
      "like_count": 1,
      "comments_count": 0,
      "metrics": {
-      "reach": 110,
-      "views": 130,
+      "reach": 111,
+      "views": 132,
       "saved": 0,
       "shares": 0,
       "likes": 1,
       "comments": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7323,
-      "ig_reels_video_view_total_time": 820231
+      "ig_reels_avg_watch_time": 7343,
+      "ig_reels_video_view_total_time": 837104
      }
     },
     {
