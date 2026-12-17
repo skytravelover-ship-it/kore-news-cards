@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-16T21:06:31+00:00",
+ "collected_at": "2026-12-17T05:56:21+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -865,17 +865,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 69
+    "media_count": 70
    },
    "account_day": {
-    "reach": 650,
-    "views": 789,
-    "accounts_engaged": 18,
-    "total_interactions": 19,
+    "reach": 917,
+    "views": 1093,
+    "accounts_engaged": 22,
+    "total_interactions": 23,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18024446507958609",
+     "key": "es/261216-harem/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-17T01:12:48+0000",
+     "permalink": "https://www.instagram.com/reel/DhB-CT6oOgI/",
+     "like_count": 1,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 110,
+      "views": 130,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7323,
+      "ig_reels_video_view_total_time": 820231
+     }
+    },
     {
      "id": "18020350796988108",
      "key": "es/261216-oscarlove/reel",
@@ -886,15 +907,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 9,
-      "views": 13,
+      "reach": 103,
+      "views": 115,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7697,
-      "ig_reels_video_view_total_time": 61579
+      "ig_reels_avg_watch_time": 4949,
+      "ig_reels_video_view_total_time": 509835
      }
     },
     {
@@ -904,18 +925,18 @@
      "product": "REELS",
      "timestamp": "2026-12-16T13:05:34+0000",
      "permalink": "https://www.instagram.com/reel/DhAq2SmP9Vo/",
-     "like_count": 4,
+     "like_count": 5,
      "comments_count": 0,
      "metrics": {
-      "reach": 68,
-      "views": 76,
+      "reach": 103,
+      "views": 111,
       "saved": 0,
       "shares": 0,
-      "likes": 4,
+      "likes": 5,
       "comments": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 5073,
-      "ig_reels_video_view_total_time": 345031
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 4738,
+      "ig_reels_video_view_total_time": 488079
      }
     },
     {
@@ -925,18 +946,18 @@
      "product": "REELS",
      "timestamp": "2026-12-16T01:10:29+0000",
      "permalink": "https://www.instagram.com/reel/Dg_ZBFkg4Az/",
-     "like_count": 14,
+     "like_count": 15,
      "comments_count": 0,
      "metrics": {
-      "reach": 304,
-      "views": 384,
+      "reach": 330,
+      "views": 417,
       "saved": 0,
       "shares": 0,
-      "likes": 14,
+      "likes": 15,
       "comments": 0,
-      "total_interactions": 14,
-      "ig_reels_avg_watch_time": 8051,
-      "ig_reels_video_view_total_time": 2520090
+      "total_interactions": 15,
+      "ig_reels_avg_watch_time": 8316,
+      "ig_reels_video_view_total_time": 2810990
      }
     },
     {
@@ -1903,27 +1924,6 @@
       "total_interactions": 1,
       "profile_visits": 0,
       "follows": 0
-     }
-    },
-    {
-     "id": "18142186396745196",
-     "key": "es/261112-medicine/reel",
-     "type": "VIDEO",
-     "product": "REELS",
-     "timestamp": "2026-11-12T22:22:05+0000",
-     "permalink": "https://www.instagram.com/reel/DfqHgQ5AR-Q/",
-     "like_count": 0,
-     "comments_count": 0,
-     "metrics": {
-      "reach": 1,
-      "views": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4789,
-      "ig_reels_video_view_total_time": 9578
      }
     }
    ],
