@@ -41,6 +41,7 @@ MAX_LATE_HOURS = 6
 GUARD = HERE / "guard.json"      # {"tr": {"blocked_at": ISO}, ...}  마지막 제한 시각
 COOLDOWN = timedelta(hours=24)   # 제한 뒤 24시간은 아예 안 올림
 WINDOW = timedelta(hours=20)     # '하루' 개수를 셀 창 (매일 같은 슬롯이 몇 분 당겨져도 걸리지 않게 20시간)
+LANG_MAX = {"tr": 1}             # 2026-12-18: TR은 하루 2~3개로 늘리자 두 번째부터 도달 0. 하루 첫 릴스만 노출돼 1개로 되돌림
 MIN_GAP = timedelta(hours=4)     # 같은 계정 게시 사이 최소 간격
 ATTEMPTS = HERE / "attempts.json"  # 게시를 시도한 항목. 실패해도 자동 재시도하지 않는다(중복 게시 방지)
 BLOCK_SIGNS = ('"code":25', "2207050", "2207051")
@@ -49,10 +50,11 @@ BLOCK_SIGNS = ('"code":25', "2207050", "2207051")
 def daily_cap(lang, guard, now):
     """마지막 제한 뒤 7일 미만: 1개, 21일 미만: 2개, 그 뒤: 3개."""
     b = guard.get(lang, {}).get("blocked_at")
+    top = LANG_MAX.get(lang, 3)
     if not b:
-        return 2
+        return min(2, top)
     age = now - datetime.fromisoformat(b)
-    return 1 if age < timedelta(days=7) else 2 if age < timedelta(days=21) else 3
+    return min(top, 1 if age < timedelta(days=7) else 2 if age < timedelta(days=21) else 3)
 
 
 def recent_posts(lang, state, now, span):
