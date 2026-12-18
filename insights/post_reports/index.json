@@ -1618,5 +1618,19 @@
    "ig_reels_video_view_total_time": 88257
   },
   "at": "2026-12-18T15:11:28+00:00"
+ },
+ "es/261218-smartglass/reel": {
+  "metrics": {
+   "reach": 6,
+   "views": 6,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3802,
+   "ig_reels_video_view_total_time": 22815
+  },
+  "at": "2026-12-18T21:08:50+00:00"
  }
 }
