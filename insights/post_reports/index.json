@@ -1590,5 +1590,19 @@
    "ig_reels_video_view_total_time": 820231
   },
   "at": "2026-12-17T03:17:28+00:00"
+ },
+ "tr/261218-seonjaryeong/reel": {
+  "metrics": {
+   "reach": 0,
+   "views": 1,
+   "saved": 0,
+   "shares": 0,
+   "likes": 0,
+   "comments": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2850,
+   "ig_reels_video_view_total_time": 2850
+  },
+  "at": "2026-12-18T11:09:31+00:00"
  }
 }
