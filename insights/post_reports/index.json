@@ -1604,5 +1604,19 @@
    "ig_reels_video_view_total_time": 2850
   },
   "at": "2026-12-18T11:09:31+00:00"
+ },
+ "es/261218-kpop100m/reel": {
+  "metrics": {
+   "reach": 30,
+   "views": 35,
+   "saved": 0,
+   "shares": 0,
+   "likes": 1,
+   "comments": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2674,
+   "ig_reels_video_view_total_time": 88257
+  },
+  "at": "2026-12-18T15:11:28+00:00"
  }
 }
