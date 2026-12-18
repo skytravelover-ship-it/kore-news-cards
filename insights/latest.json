@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T09:42:26+00:00",
+ "collected_at": "2026-12-18T12:50:30+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -10,7 +10,7 @@
    },
    "account_day": {
     "reach": 1,
-    "views": 1,
+    "views": 3,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -28,14 +28,14 @@
      "comments_count": 0,
      "metrics": {
       "reach": 0,
-      "views": 0,
+      "views": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0
+      "ig_reels_avg_watch_time": 2850,
+      "ig_reels_video_view_total_time": 2850
      }
     },
     {
@@ -70,14 +70,14 @@
      "comments_count": 0,
      "metrics": {
       "reach": 0,
-      "views": 0,
+      "views": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0
+      "ig_reels_avg_watch_time": 2521,
+      "ig_reels_video_view_total_time": 2521
      }
     },
     {
