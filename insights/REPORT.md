@@ -1,5 +1,5 @@
 # 인사이트 리포트
-- 수집 시각: 2026-12-18T05:27:29+00:00 (UTC)
+- 수집 시각: 2026-12-18T09:42:26+00:00 (UTC)
 - 점수 = 도달 1,000명당 (공유×4 + 저장×3 + 팔로우×5 + 댓글×2 + 좋아요)
 
 ## 다음 행동
@@ -16,103 +16,104 @@
 ## 게시물별
 | 언어 | 제목 | 형식 | 카테고리 | 게시 후 | 도달 | 24h 도달 | 좋아요 | 댓글 | 저장 | 공유 | 팔로우 | 저장률 | 공유률 | 점수 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| es | [Bungeoppang a 1.000](https://www.instagram.com/p/DgEZvB6lwT6/) | 캐러셀 | CONSUMO | 602h | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
-| es | [La tumba de Silla](https://www.instagram.com/p/DgDW-utDsVh/) | 캐러셀 | HISTORIA | 612h | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
-| es | [Google Maps en Corea](https://www.instagram.com/p/DfwLsdtk3SV/) | 캐러셀 | 테크 | 791h | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
-| es | [Perros mapache en Songdo](https://www.instagram.com/p/DfyWjPaGqCU/) | 캐러셀 | NATURALEZA | 770h | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 1,000 |
-| es | [El vendedor del "no compres"](https://www.instagram.com/p/DftKy4vDQZc/) | 캐러셀 | CONSUMO | 819h | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 1,000 |
-| es | [La moda del "Sushijaro"](https://www.instagram.com/p/DfqlmVrjTco/) | 캐러셀 | SALUD | 843h | 2 | 2 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 1,000 |
-| es | [Patinar en Seúl por 1.000 wones](https://www.instagram.com/reel/DgYgnCtv-oW/) | 릴스 | TURISMO | 415h | 40 | 40 | 0 | 0 | 1 | 1 | – | 2.5% | 2.5% | 175 |
-| es | [Adiós a los candados de Namsan](https://www.instagram.com/reel/Dg8K5fSBvKD/) | 릴스 | TURISMO | 82h | 123 | 123 | 4 | 0 | 3 | 1 | – | 2.4% | 0.8% | 138 |
-| es | [De 21 °C a -6 °C en dos días](https://www.instagram.com/reel/DgQynZ6gt23/) | 릴스 | CLIMA | 487h | 117 | 117 | 0 | 0 | 1 | 2 | – | 0.9% | 1.7% | 94 |
-| es | [BTS, número 1 mundial en giras](https://www.instagram.com/reel/Dg6UZk4hqCA/) | 릴스 | MÚSICA | 100h | 1,022 | 1,019 | 34 | 2 | 4 | 2 | – | 0.4% | 0.2% | 57 |
-| es | [Jeju, favorita del New York Times](https://www.instagram.com/reel/DhAq2SmP9Vo/) | 릴스 | VIAJES | 40h | 103 | 103 | 5 | 0 | 0 | 0 | – | 0.0% | 0.0% | 48 |
-| es | [BTS, lo más citado de Corea](https://www.instagram.com/reel/Dg_ZBFkg4Az/) | 릴스 | 생활·문화 | 52h | 330 | 330 | 15 | 0 | 0 | 0 | – | 0.0% | 0.0% | 46 |
-| es | [Récord de hielo en diciembre](https://www.instagram.com/reel/DgszwInTvEx/) | 릴스 | VIAJES | 225h | 27 | 27 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 37 |
-| es | [Bungeoppang a 1.000](https://www.instagram.com/reel/DgD6oLriK4c/) | 릴스 | CONSUMO | 607h | 99 | 99 | 0 | 0 | 1 | 0 | – | 1.0% | 0.0% | 30 |
-| es | [Examen: solo lápiz negro](https://www.instagram.com/reel/Dglyt1gzqa4/) | 릴스 | 사회 | 291h | 1,001 | 996 | 17 | 0 | 3 | 1 | – | 0.3% | 0.1% | 30 |
-| es | [Ardillas tras el incendio](https://www.instagram.com/reel/Df_MxKECJlC/) | 릴스 | NATURALEZA | 651h | 103 | 103 | 2 | 0 | 0 | 0 | – | 0.0% | 0.0% | 19 |
-| es | [Fin de semana de lluvia fuerte](https://www.instagram.com/reel/DglP8Q_OJBO/) | 릴스 | CLIMA | 296h | 103 | 103 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
-| es | [Lee Kang-in marca tras 73 días](https://www.instagram.com/reel/DgWK8UMhwvs/) | 릴스 | FÚTBOL | 436h | 105 | 105 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
-| es | [Multa a 15 aerolíneas](https://www.instagram.com/reel/Dgi22rLhrH6/) | 릴스 | TRANSPORTE | 318h | 109 | 109 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
-| es | [El harén al revés de Netflix](https://www.instagram.com/reel/DhB-CT6oOgI/) | 릴스 | SERIES | 28h | 111 | 111 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
-| es | [La tumba de Silla](https://www.instagram.com/reel/DgBupbUFJur/) | 릴스 | HISTORIA | 627h | 111 | 111 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
-| es | [61 cm de nieve en Gangwon](https://www.instagram.com/reel/Dg-FwAUstP9/) | 릴스 | CLIMA | 64h | 116 | 116 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
-| es | [Corea y España, camino al Óscar](https://www.instagram.com/reel/DhBUKK1l31i/) | 릴스 | CINE | 34h | 103 | 103 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Lee Kang-in, segundo ídolo de Corea](https://www.instagram.com/reel/Dg-vd9IJrn2/) | 릴스 | FÚTBOL | 58h | 102 | 102 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [20 millones de visitas a los palacios](https://www.instagram.com/reel/Dg80T-fBvdb/) | 릴스 | TURISMO | 76h | 80 | 80 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Seúl abre su festival de invierno](https://www.instagram.com/reel/Dg3glmkMnjo/) | 릴스 | TURISMO | 126h | 33 | 33 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Récord de lluvia en Seúl](https://www.instagram.com/reel/DgydroNBR3a/) | 릴스 | CLIMA | 173h | 26 | 26 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Las pandas gemelas se van](https://www.instagram.com/reel/Dgtt-a3sClO/) | 릴스 | 사회 | 217h | 101 | 101 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [IA gratis para universitarios](https://www.instagram.com/reel/DgqidNjTtsL/) | 릴스 | EDUCACIÓN | 247h | 26 | 26 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Auge turístico en Namdaemun](https://www.instagram.com/reel/DgoL5ABBeYd/) | 릴스 | TURISMO | 269h | 37 | 37 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Más nacimientos en Corea](https://www.instagram.com/reel/DgOO8unhmMg/) | 릴스 | 사회 | 510h | 8 | 8 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Día del Kimchi en Argentina](https://www.instagram.com/reel/DgLorl-x-nB/) | 릴스 | 생활·문화 | 535h | 4 | 4 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Corea en mapas de hace 300 años](https://www.instagram.com/reel/DgHaPY4gg_N/) | 릴스 | HISTORIA | 574h | 18 | 18 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Exportación de ramyeon](https://www.instagram.com/reel/DgEZxgEgkxo/) | 릴스 | CONSUMO | 602h | 105 | 105 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [IA y examen fiscal](https://www.instagram.com/p/DgBunbViTJd/) | 캐러셀 | 테크 | 627h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
-| es | [IA y examen fiscal](https://www.instagram.com/reel/DgBS0CKk9BD/) | 릴스 | 테크 | 631h | 6 | 6 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [17979547496934525](https://www.instagram.com/p/DgAyqxFjdou/) | 캐러셀 | ? | 636h | 0 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – |
-| es | [17953077627302381](https://www.instagram.com/p/Df_MugCksu6/) | 캐러셀 | ? | 651h | 0 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – |
-| es | [El frío del Suneung](https://www.instagram.com/reel/Df-oNv_oVwN/) | 릴스 | 사회 | 656h | 29 | 29 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [17931728196184736](https://www.instagram.com/p/Df9x2eplyXP/) | 캐러셀 | ? | 664h | 0 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – |
-| es | [El mochi en capas](https://www.instagram.com/reel/Df80iVZCnU7/) | 릴스 | CONSUMO | 673h | 38 | 38 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [18111017333205172](https://www.instagram.com/p/Df80f6eCaMN/) | 캐러셀 | ? | 673h | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0.0% | 0 |
-| es | [La alarma del Suneung](https://www.instagram.com/reel/Df8S-8AjEYB/) | 릴스 | 사회 | 678h | 3 | 3 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [18120593671795738](https://www.instagram.com/p/Df53dTYjBkj/) | 캐러셀 | ? | 700h | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0.0% | 0 |
-| es | [Trampas con IA y el Suneung](https://www.instagram.com/reel/Df3dBzND5C-/) | 릴스 | EDUCACIÓN | 723h | 5 | 4 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [18081769058738436](https://www.instagram.com/p/Df3c_mmjQWI/) | 캐러셀 | ? | 723h | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0.0% | 0 |
-| es | [Corea pierde cajeros](https://www.instagram.com/reel/Df21NVdjMgY/) | 릴스 | DINERO | 729h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| es | [Perros mapache en Songdo](https://www.instagram.com/reel/Dfxk97UABJJ/) | 릴스 | NATURALEZA | 778h | 35 | 35 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [Google Maps en Corea](https://www.instagram.com/reel/DfvFlxUjNDS/) | 릴스 | 테크 | 801h | 8 | 8 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| es | [El vendedor del "no compres"](https://www.instagram.com/reel/Dfsv1tPAnE2/) | 릴스 | CONSUMO | 823h | 115 | 115 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Kumsalda yer parası](https://www.instagram.com/p/DfhGhrXDtVv/) | 캐러셀 | 사회 | 931h | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
-| tr | [Maxim kahvesi saray ambalajında](https://www.instagram.com/reel/DgcNODkToy9/) | 릴스 | GEZİ | 380h | 106 | 106 | 2 | 0 | 1 | 0 | – | 0.9% | 0.0% | 47 |
-| tr | [15 havayoluna fiyat cezası](https://www.instagram.com/reel/DgiGnPtC_XK/) | 릴스 | ULAŞIM | 325h | 118 | 118 | 1 | 0 | 0 | 1 | – | 0.0% | 0.8% | 42 |
-| tr | [Namdaemun'da turist akını](https://www.instagram.com/reel/DgmryEpgdOT/) | 릴스 | GEZİ | 283h | 127 | 127 | 1 | 0 | 1 | 0 | – | 0.8% | 0.0% | 32 |
-| tr | [Seul'de buz pateni 1.000 won](https://www.instagram.com/reel/DgXENOxis7Z/) | 릴스 | GEZİ | 428h | 102 | 102 | 0 | 0 | 1 | 0 | – | 1.0% | 0.0% | 29 |
-| tr | [Hafta sonu kuvvetli yağmur](https://www.instagram.com/reel/DgkZh1fhJYC/) | 릴스 | HAVA | 304h | 97 | 97 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
-| tr | [Gangneung'un Aralık gezi rotası](https://www.instagram.com/reel/DgP4p9vzwdE/) | 릴스 | GEZİ | 495h | 103 | 103 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
-| tr | [NYT'nin favorisi Jeju Adası](https://www.instagram.com/reel/DhBNymmBQp2/) | 릴스 | GEZİ | 35h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| tr | [Netflix'ten ters harem dizisi](https://www.instagram.com/reel/DhAxxLDp_SE/) | 릴스 | DİZİ | 39h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| tr | [Oh Hyeon-gyu ve Türkçe dersleri](https://www.instagram.com/reel/DhAQYaqtSAA/) | 릴스 | FUTBOL | 44h | 104 | 104 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Gangwon'a 61 cm kar](https://www.instagram.com/reel/Dg-psBagXbZ/) | 릴스 | HAVA | 59h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| tr | [Dünya basınında zirve BTS](https://www.instagram.com/reel/Dg-Nsm1xgOG/) | 릴스 | KÜLTÜR | 63h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| tr | [PBA'da kupa Can Çapak'ın](https://www.instagram.com/reel/Dg9q2fFPMhb/) | 릴스 | 스포츠 | 68h | 106 | 105 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Saraylara 20 milyon ziyaretçi](https://www.instagram.com/reel/Dg8IcMYxfeT/) | 릴스 | GEZİ | 83h | 36 | 36 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Namsan'ın aşk kilitleri sökülüyor](https://www.instagram.com/reel/Dg7r5Y2OAuw/) | 릴스 | GEZİ | 87h | 111 | 111 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Asiana, Korean Air ile birleşiyor](https://www.instagram.com/reel/Dg4ofWdNAwc/) | 릴스 | ULAŞIM | 115h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
-| tr | [Incheon Havalimanı'nda yolcu rekoru](https://www.instagram.com/reel/Dg0Fh7vBvJ9/) | 릴스 | GEZİ | 158h | 34 | 34 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Hidrojenle 1.468 km rekoru](https://www.instagram.com/reel/DgvMRAEh8gG/) | 릴스 | 테크 | 203h | 107 | 107 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [İkiz pandalar Çin'e gidiyor](https://www.instagram.com/reel/DgszrEOBmQ-/) | 릴스 | 생활·문화 | 225h | 101 | 100 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Öğrenciye bedava yapay zekâ](https://www.instagram.com/reel/DgpE9fJxecZ/) | 릴스 | EĞİTİM | 260h | 100 | 100 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Yeni moda: beze rulosu](https://www.instagram.com/reel/DgnjVz4gH82/) | 릴스 | LEZZET | 274h | 132 | 132 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Turistlere samgyetang ramyeonu](https://www.instagram.com/reel/DgfB--QxaO_/) | 릴스 | GEZİ | 354h | 105 | 105 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Superstar K 11 yıl sonra dönüyor](https://www.instagram.com/reel/DgZ27HPh5Wr/) | 릴스 | KÜLTÜR | 402h | 116 | 116 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Turistlere hazır yüklü ulaşım kartı](https://www.instagram.com/reel/DgUmPhxS-I5/) | 릴스 | GEZİ | 451h | 110 | 110 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Kore'de trenlerde gecikme uyarısı](https://www.instagram.com/reel/DgNSVG2h01w/) | 릴스 | ULAŞIM | 519h | 102 | 101 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Kore'de sıfırın altı soğuk](https://www.instagram.com/reel/DgKqfFro_ni/) | 릴스 | HAVA DURUMU | 544h | 107 | 106 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Kuryeler 5 saat uyuyor](https://www.instagram.com/reel/DgHZ7gxjhvl/) | 릴스 | SAĞLIK | 574h | 110 | 109 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Ramyeon ihracatı](https://www.instagram.com/reel/DgD6b7KjPeU/) | 릴스 | TÜKETİCİ | 607h | 109 | 108 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Ramyeon ihracatı](https://www.instagram.com/p/DgDXS-liZ3U/) | 캐러셀 | TÜKETİCİ | 612h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
-| tr | [Ucuz bungeoppang](https://www.instagram.com/reel/DgDXJpsEz3b/) | 릴스 | TÜKETİCİ | 612h | 113 | 112 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Ucuz bungeoppang](https://www.instagram.com/p/DgCioYvEod0/) | 캐러셀 | TÜKETİCİ | 619h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
-| tr | [Yemek uygulamalarına rekor ceza](https://www.instagram.com/p/DfiPI7vAAqc/) | 캐러셀 | TÜKETİCİ | 921h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
-| tr | [Paket görseli tartışması](https://www.instagram.com/reel/DfU4kealQSR/) | 릴스 | TÜKETİCİ | 1045h | 109 | 109 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Seul'de turist harcaması rekor](https://www.instagram.com/reel/DfSVkXfEmL9/) | 릴스 | TURİZM | 1069h | 102 | 102 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [3 yıllık gelir boşluğu](https://www.instagram.com/reel/DfQGdiWk-Yq/) | 릴스 | 경제 | 1090h | 104 | 104 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [3 yıllık gelir boşluğu](https://www.instagram.com/p/DfPBI_jFzUo/) | 캐러셀 | 경제 | 1100h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
-| tr | [Akıllı gözlükle kopya](https://www.instagram.com/reel/DfNgALMIE5e/) | 릴스 | EĞİTİM | 1114h | 107 | 107 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Akıllı gözlükle kopya](https://www.instagram.com/p/DfNAziVl9_h/) | 캐러셀 | EĞİTİM | 1118h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
-| tr | [Seul'de Cadılar Bayramı kalabalığı](https://www.instagram.com/reel/DfNAp0yCJZ1/) | 릴스 | 사회 | 1118h | 104 | 103 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
-| tr | [Seul'de Cadılar Bayramı kalabalığı](https://www.instagram.com/p/DfKjQQqF5nz/) | 캐러셀 | 사회 | 1141h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| es | [Bungeoppang a 1.000](https://www.instagram.com/p/DgEZvB6lwT6/) | 캐러셀 | CONSUMO | 606h | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
+| es | [La tumba de Silla](https://www.instagram.com/p/DgDW-utDsVh/) | 캐러셀 | HISTORIA | 616h | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
+| es | [Google Maps en Corea](https://www.instagram.com/p/DfwLsdtk3SV/) | 캐러셀 | 테크 | 795h | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
+| es | [Perros mapache en Songdo](https://www.instagram.com/p/DfyWjPaGqCU/) | 캐러셀 | NATURALEZA | 775h | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 1,000 |
+| es | [El vendedor del "no compres"](https://www.instagram.com/p/DftKy4vDQZc/) | 캐러셀 | CONSUMO | 823h | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 1,000 |
+| es | [La moda del "Sushijaro"](https://www.instagram.com/p/DfqlmVrjTco/) | 캐러셀 | SALUD | 847h | 2 | 2 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 1,000 |
+| es | [Patinar en Seúl por 1.000 wones](https://www.instagram.com/reel/DgYgnCtv-oW/) | 릴스 | TURISMO | 419h | 40 | 40 | 0 | 0 | 1 | 1 | – | 2.5% | 2.5% | 175 |
+| es | [Adiós a los candados de Namsan](https://www.instagram.com/reel/Dg8K5fSBvKD/) | 릴스 | TURISMO | 87h | 123 | 123 | 4 | 0 | 3 | 1 | – | 2.4% | 0.8% | 138 |
+| es | [De 21 °C a -6 °C en dos días](https://www.instagram.com/reel/DgQynZ6gt23/) | 릴스 | CLIMA | 491h | 117 | 117 | 0 | 0 | 1 | 2 | – | 0.9% | 1.7% | 94 |
+| es | [BTS, número 1 mundial en giras](https://www.instagram.com/reel/Dg6UZk4hqCA/) | 릴스 | MÚSICA | 104h | 1,022 | 1,019 | 34 | 2 | 4 | 2 | – | 0.4% | 0.2% | 57 |
+| es | [Jeju, favorita del New York Times](https://www.instagram.com/reel/DhAq2SmP9Vo/) | 릴스 | VIAJES | 45h | 103 | 103 | 5 | 0 | 0 | 0 | – | 0.0% | 0.0% | 48 |
+| es | [BTS, lo más citado de Corea](https://www.instagram.com/reel/Dg_ZBFkg4Az/) | 릴스 | 생활·문화 | 57h | 330 | 330 | 15 | 0 | 0 | 0 | – | 0.0% | 0.0% | 46 |
+| es | [Récord de hielo en diciembre](https://www.instagram.com/reel/DgszwInTvEx/) | 릴스 | VIAJES | 230h | 27 | 27 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 37 |
+| es | [Bungeoppang a 1.000](https://www.instagram.com/reel/DgD6oLriK4c/) | 릴스 | CONSUMO | 611h | 99 | 99 | 0 | 0 | 1 | 0 | – | 1.0% | 0.0% | 30 |
+| es | [Examen: solo lápiz negro](https://www.instagram.com/reel/Dglyt1gzqa4/) | 릴스 | 사회 | 295h | 1,001 | 996 | 17 | 0 | 3 | 1 | – | 0.3% | 0.1% | 30 |
+| es | [Ardillas tras el incendio](https://www.instagram.com/reel/Df_MxKECJlC/) | 릴스 | NATURALEZA | 655h | 103 | 103 | 2 | 0 | 0 | 0 | – | 0.0% | 0.0% | 19 |
+| es | [Fin de semana de lluvia fuerte](https://www.instagram.com/reel/DglP8Q_OJBO/) | 릴스 | CLIMA | 300h | 103 | 103 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
+| es | [Lee Kang-in marca tras 73 días](https://www.instagram.com/reel/DgWK8UMhwvs/) | 릴스 | FÚTBOL | 441h | 105 | 105 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
+| es | [Multa a 15 aerolíneas](https://www.instagram.com/reel/Dgi22rLhrH6/) | 릴스 | TRANSPORTE | 322h | 109 | 109 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
+| es | [El harén al revés de Netflix](https://www.instagram.com/reel/DhB-CT6oOgI/) | 릴스 | SERIES | 32h | 111 | 111 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
+| es | [La tumba de Silla](https://www.instagram.com/reel/DgBupbUFJur/) | 릴스 | HISTORIA | 631h | 111 | 111 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
+| es | [61 cm de nieve en Gangwon](https://www.instagram.com/reel/Dg-FwAUstP9/) | 릴스 | CLIMA | 69h | 116 | 116 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 9 |
+| es | [Corea y España, camino al Óscar](https://www.instagram.com/reel/DhBUKK1l31i/) | 릴스 | CINE | 39h | 103 | 103 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Lee Kang-in, segundo ídolo de Corea](https://www.instagram.com/reel/Dg-vd9IJrn2/) | 릴스 | FÚTBOL | 63h | 102 | 102 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [20 millones de visitas a los palacios](https://www.instagram.com/reel/Dg80T-fBvdb/) | 릴스 | TURISMO | 81h | 80 | 80 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Seúl abre su festival de invierno](https://www.instagram.com/reel/Dg3glmkMnjo/) | 릴스 | TURISMO | 130h | 33 | 33 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Récord de lluvia en Seúl](https://www.instagram.com/reel/DgydroNBR3a/) | 릴스 | CLIMA | 177h | 26 | 26 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Las pandas gemelas se van](https://www.instagram.com/reel/Dgtt-a3sClO/) | 릴스 | 사회 | 221h | 101 | 101 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [IA gratis para universitarios](https://www.instagram.com/reel/DgqidNjTtsL/) | 릴스 | EDUCACIÓN | 251h | 26 | 26 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Auge turístico en Namdaemun](https://www.instagram.com/reel/DgoL5ABBeYd/) | 릴스 | TURISMO | 273h | 37 | 37 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Más nacimientos en Corea](https://www.instagram.com/reel/DgOO8unhmMg/) | 릴스 | 사회 | 515h | 8 | 8 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Día del Kimchi en Argentina](https://www.instagram.com/reel/DgLorl-x-nB/) | 릴스 | 생활·문화 | 539h | 4 | 4 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Corea en mapas de hace 300 años](https://www.instagram.com/reel/DgHaPY4gg_N/) | 릴스 | HISTORIA | 578h | 18 | 18 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Exportación de ramyeon](https://www.instagram.com/reel/DgEZxgEgkxo/) | 릴스 | CONSUMO | 606h | 105 | 105 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [IA y examen fiscal](https://www.instagram.com/p/DgBunbViTJd/) | 캐러셀 | 테크 | 631h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| es | [IA y examen fiscal](https://www.instagram.com/reel/DgBS0CKk9BD/) | 릴스 | 테크 | 635h | 6 | 6 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [17979547496934525](https://www.instagram.com/p/DgAyqxFjdou/) | 캐러셀 | ? | 640h | 0 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – |
+| es | [17953077627302381](https://www.instagram.com/p/Df_MugCksu6/) | 캐러셀 | ? | 655h | 0 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – |
+| es | [El frío del Suneung](https://www.instagram.com/reel/Df-oNv_oVwN/) | 릴스 | 사회 | 660h | 29 | 29 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [17931728196184736](https://www.instagram.com/p/Df9x2eplyXP/) | 캐러셀 | ? | 668h | 0 | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – |
+| es | [El mochi en capas](https://www.instagram.com/reel/Df80iVZCnU7/) | 릴스 | CONSUMO | 677h | 38 | 38 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [18111017333205172](https://www.instagram.com/p/Df80f6eCaMN/) | 캐러셀 | ? | 677h | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0.0% | 0 |
+| es | [La alarma del Suneung](https://www.instagram.com/reel/Df8S-8AjEYB/) | 릴스 | 사회 | 682h | 3 | 3 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [18120593671795738](https://www.instagram.com/p/Df53dTYjBkj/) | 캐러셀 | ? | 705h | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0.0% | 0 |
+| es | [Trampas con IA y el Suneung](https://www.instagram.com/reel/Df3dBzND5C-/) | 릴스 | EDUCACIÓN | 727h | 5 | 4 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [18081769058738436](https://www.instagram.com/p/Df3c_mmjQWI/) | 캐러셀 | ? | 727h | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0.0% | 0 |
+| es | [Corea pierde cajeros](https://www.instagram.com/reel/Df21NVdjMgY/) | 릴스 | DINERO | 733h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| es | [Perros mapache en Songdo](https://www.instagram.com/reel/Dfxk97UABJJ/) | 릴스 | NATURALEZA | 782h | 35 | 35 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [Google Maps en Corea](https://www.instagram.com/reel/DfvFlxUjNDS/) | 릴스 | 테크 | 805h | 8 | 8 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| es | [El vendedor del "no compres"](https://www.instagram.com/reel/Dfsv1tPAnE2/) | 릴스 | CONSUMO | 827h | 115 | 115 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Kumsalda yer parası](https://www.instagram.com/p/DfhGhrXDtVv/) | 캐러셀 | 사회 | 935h | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0.0% | 0.0% | 2,000 |
+| tr | [Maxim kahvesi saray ambalajında](https://www.instagram.com/reel/DgcNODkToy9/) | 릴스 | GEZİ | 384h | 106 | 106 | 2 | 0 | 1 | 0 | – | 0.9% | 0.0% | 47 |
+| tr | [15 havayoluna fiyat cezası](https://www.instagram.com/reel/DgiGnPtC_XK/) | 릴스 | ULAŞIM | 330h | 118 | 118 | 1 | 0 | 0 | 1 | – | 0.0% | 0.8% | 42 |
+| tr | [Namdaemun'da turist akını](https://www.instagram.com/reel/DgmryEpgdOT/) | 릴스 | GEZİ | 287h | 127 | 127 | 1 | 0 | 1 | 0 | – | 0.8% | 0.0% | 32 |
+| tr | [Seul'de buz pateni 1.000 won](https://www.instagram.com/reel/DgXENOxis7Z/) | 릴스 | GEZİ | 432h | 102 | 102 | 0 | 0 | 1 | 0 | – | 1.0% | 0.0% | 29 |
+| tr | [Hafta sonu kuvvetli yağmur](https://www.instagram.com/reel/DgkZh1fhJYC/) | 릴스 | HAVA | 308h | 97 | 97 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
+| tr | [Gangneung'un Aralık gezi rotası](https://www.instagram.com/reel/DgP4p9vzwdE/) | 릴스 | GEZİ | 499h | 103 | 103 | 1 | 0 | 0 | 0 | – | 0.0% | 0.0% | 10 |
+| tr | [Karlı dağda 130 metrelik düşüş](https://www.instagram.com/reel/DhFY5gmhgQ4/) | 릴스 | KIŞ | 1h | 0 | – | 0 | 0 | 0 | 0 | – | – | – | – |
+| tr | [NYT'nin favorisi Jeju Adası](https://www.instagram.com/reel/DhBNymmBQp2/) | 릴스 | GEZİ | 40h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| tr | [Netflix'ten ters harem dizisi](https://www.instagram.com/reel/DhAxxLDp_SE/) | 릴스 | DİZİ | 44h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| tr | [Oh Hyeon-gyu ve Türkçe dersleri](https://www.instagram.com/reel/DhAQYaqtSAA/) | 릴스 | FUTBOL | 48h | 104 | 104 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Gangwon'a 61 cm kar](https://www.instagram.com/reel/Dg-psBagXbZ/) | 릴스 | HAVA | 63h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| tr | [Dünya basınında zirve BTS](https://www.instagram.com/reel/Dg-Nsm1xgOG/) | 릴스 | KÜLTÜR | 68h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| tr | [PBA'da kupa Can Çapak'ın](https://www.instagram.com/reel/Dg9q2fFPMhb/) | 릴스 | 스포츠 | 73h | 106 | 105 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Saraylara 20 milyon ziyaretçi](https://www.instagram.com/reel/Dg8IcMYxfeT/) | 릴스 | GEZİ | 87h | 36 | 36 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Namsan'ın aşk kilitleri sökülüyor](https://www.instagram.com/reel/Dg7r5Y2OAuw/) | 릴스 | GEZİ | 91h | 111 | 111 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Asiana, Korean Air ile birleşiyor](https://www.instagram.com/reel/Dg4ofWdNAwc/) | 릴스 | ULAŞIM | 120h | 0 | 0 | 0 | 0 | 0 | 0 | – | – | – | – |
+| tr | [Incheon Havalimanı'nda yolcu rekoru](https://www.instagram.com/reel/Dg0Fh7vBvJ9/) | 릴스 | GEZİ | 162h | 34 | 34 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Hidrojenle 1.468 km rekoru](https://www.instagram.com/reel/DgvMRAEh8gG/) | 릴스 | 테크 | 208h | 107 | 107 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [İkiz pandalar Çin'e gidiyor](https://www.instagram.com/reel/DgszrEOBmQ-/) | 릴스 | 생활·문화 | 230h | 101 | 100 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Öğrenciye bedava yapay zekâ](https://www.instagram.com/reel/DgpE9fJxecZ/) | 릴스 | EĞİTİM | 265h | 100 | 100 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Yeni moda: beze rulosu](https://www.instagram.com/reel/DgnjVz4gH82/) | 릴스 | LEZZET | 279h | 132 | 132 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Turistlere samgyetang ramyeonu](https://www.instagram.com/reel/DgfB--QxaO_/) | 릴스 | GEZİ | 358h | 105 | 105 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Superstar K 11 yıl sonra dönüyor](https://www.instagram.com/reel/DgZ27HPh5Wr/) | 릴스 | KÜLTÜR | 406h | 116 | 116 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Turistlere hazır yüklü ulaşım kartı](https://www.instagram.com/reel/DgUmPhxS-I5/) | 릴스 | GEZİ | 455h | 110 | 110 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Kore'de trenlerde gecikme uyarısı](https://www.instagram.com/reel/DgNSVG2h01w/) | 릴스 | ULAŞIM | 524h | 102 | 101 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Kore'de sıfırın altı soğuk](https://www.instagram.com/reel/DgKqfFro_ni/) | 릴스 | HAVA DURUMU | 548h | 107 | 106 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Kuryeler 5 saat uyuyor](https://www.instagram.com/reel/DgHZ7gxjhvl/) | 릴스 | SAĞLIK | 578h | 110 | 109 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Ramyeon ihracatı](https://www.instagram.com/reel/DgD6b7KjPeU/) | 릴스 | TÜKETİCİ | 611h | 109 | 108 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Ramyeon ihracatı](https://www.instagram.com/p/DgDXS-liZ3U/) | 캐러셀 | TÜKETİCİ | 616h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| tr | [Ucuz bungeoppang](https://www.instagram.com/reel/DgDXJpsEz3b/) | 릴스 | TÜKETİCİ | 616h | 113 | 112 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Ucuz bungeoppang](https://www.instagram.com/p/DgCioYvEod0/) | 캐러셀 | TÜKETİCİ | 624h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| tr | [Yemek uygulamalarına rekor ceza](https://www.instagram.com/p/DfiPI7vAAqc/) | 캐러셀 | TÜKETİCİ | 925h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| tr | [Paket görseli tartışması](https://www.instagram.com/reel/DfU4kealQSR/) | 릴스 | TÜKETİCİ | 1049h | 109 | 109 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Seul'de turist harcaması rekor](https://www.instagram.com/reel/DfSVkXfEmL9/) | 릴스 | TURİZM | 1073h | 102 | 102 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [3 yıllık gelir boşluğu](https://www.instagram.com/reel/DfQGdiWk-Yq/) | 릴스 | 경제 | 1094h | 104 | 104 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [3 yıllık gelir boşluğu](https://www.instagram.com/p/DfPBI_jFzUo/) | 캐러셀 | 경제 | 1104h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| tr | [Akıllı gözlükle kopya](https://www.instagram.com/reel/DfNgALMIE5e/) | 릴스 | EĞİTİM | 1118h | 107 | 107 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Akıllı gözlükle kopya](https://www.instagram.com/p/DfNAziVl9_h/) | 캐러셀 | EĞİTİM | 1123h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
+| tr | [Seul'de Cadılar Bayramı kalabalığı](https://www.instagram.com/reel/DfNAp0yCJZ1/) | 릴스 | 사회 | 1123h | 104 | 103 | 0 | 0 | 0 | 0 | – | 0.0% | 0.0% | 0 |
+| tr | [Seul'de Cadılar Bayramı kalabalığı](https://www.instagram.com/p/DfKjQQqF5nz/) | 캐러셀 | 사회 | 1146h | 0 | 0 | 0 | 1 | 0 | 0 | 0 | – | – | – |
 
 ## 형식별
 | 언어 | 묶음 | 개수 | 평균 도달(24h 우선) | 평균 점수 |
 |---|---|---|---|---|
 | es | 릴스 | 37 | 121 | 20 |
 | es | 캐러셀 | 13 | 1 | 1,000 |
-| tr | 릴스 | 33 | 87 | 6 |
+| tr | 릴스 | 34 | 85 | 6 |
 | tr | 캐러셀 | 7 | 0 | 2,000 |
 
 ## 카테고리별
@@ -142,6 +143,7 @@
 | tr | GEZİ | 10 | 83 | 13 |
 | tr | HAVA | 2 (표본 부족) | 48 | 10 |
 | tr | HAVA DURUMU | 1 (표본 부족) | 106 | 0 |
+| tr | KIŞ | 1 (표본 부족) | 0 | – |
 | tr | KÜLTÜR | 2 (표본 부족) | 58 | 0 |
 | tr | LEZZET | 1 (표본 부족) | 132 | 0 |
 | tr | SAĞLIK | 1 (표본 부족) | 109 | 0 |
@@ -173,7 +175,7 @@
 | es | 22 | 3 | 47 | 0 |
 | tr | 1 | 1 (표본 부족) | 108 | 0 |
 | tr | 10 | 1 (표본 부족) | 109 | 0 |
-| tr | 12 | 6 | 86 | 15 |
+| tr | 12 | 7 | 74 | 15 |
 | tr | 13 | 5 | 47 | 677 |
 | tr | 14 | 2 (표본 부족) | 110 | 0 |
 | tr | 16 | 2 (표본 부족) | 102 | 5 |
@@ -186,5 +188,5 @@
 | tr | 23 | 1 (표본 부족) | 0 | – |
 
 ## 팔로워 추이
-- tr: 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1
-- es: 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 1 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2
+- tr: 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1
+- es: 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 0 → 1 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2 → 2

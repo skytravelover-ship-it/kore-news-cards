@@ -1,22 +1,43 @@
 {
- "collected_at": "2026-12-18T05:27:29+00:00",
+ "collected_at": "2026-12-18T09:42:26+00:00",
  "accounts": {
   "tr": {
    "account": {
     "username": "korede.bugun",
     "followers_count": 1,
     "follows_count": 0,
-    "media_count": 40
+    "media_count": 41
    },
    "account_day": {
-    "reach": 106,
-    "views": 120,
-    "accounts_engaged": 1,
-    "total_interactions": 1,
+    "reach": 1,
+    "views": 1,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "18138169198802574",
+     "key": "tr/261218-seonjaryeong/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-18T09:04:56+0000",
+     "permalink": "https://www.instagram.com/reel/DhFY5gmhgQ4/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+     }
+    },
     {
      "id": "18152577460584323",
      "key": "tr/261216-jejunyt/reel",
@@ -868,10 +889,10 @@
     "media_count": 70
    },
    "account_day": {
-    "reach": 413,
-    "views": 505,
-    "accounts_engaged": 16,
-    "total_interactions": 17,
+    "reach": 0,
+    "views": 0,
+    "accounts_engaged": 0,
+    "total_interactions": 0,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
