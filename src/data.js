@@ -1,26 +1,26 @@
-// 2026-12-16 한국 뉴스 (언어별 3건, --status 하루 한도 3개). 출처: 연합뉴스(+스타뉴스·스포츠경향·THR/Deadline 교차 확인)
-//  - 261216-ohbjk (TR): 12/15 08:08 "교체 투입 오현규, 2경기 연속 멀티골…베식타시 3-1 승리" (AKR20261215025600007)
-//    15라운드 가지안테프 원정 3-1. 후반 24분 교체 투입, 29분·33분 골. 12/6 14라운드 2골 1도움에 이어 2경기 연속 2골. 리그 5골(공식전 8골) 모두 교체 출전.
-//    베식타시 승점 32, 3위(갈라타사라이 38, 트라브존스포르 34). 매일 튀르키예어 공부·"에미르한이 나쁜 말도 가르쳐준다"는 스타뉴스 12/15(경기 후 인터뷰).
-//    점수: 놀라움 2 + 시사성 2 + 쓸모 0 + 현지 연결 2 + 그림 1 = 7.
-//  - 261216-harem (TR·ES): 12/16 09:45 "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'" (AKR20261216053800005)
-//    넷플릭스 12/16 발표(가제). 태선 제국 황제 란하(수지)가 후궁 5명을 들임. 첫사랑 하신 지창욱. 후궁 이종원·신승호·유정후·김진영·김단.
-//    이응복 감독(스위트홈·미스터 션샤인·도깨비), 알파타르트 웹소설 원작. 공개일 미발표.
-//    점수: 놀라움 2 + 시사성 2 + 쓸모 0 + 현지 연결 1(TR 하렘 사극) + 그림 2 = 7 (ES 6).
-//  - 261216-jejunyt (TR·ES): 12/16 08:43 "NYT 기자들이 꼽은 '올해 최고 여행지'에 제주도도 선정" (AKR20261216032000009)
-//    여행 데스크 12명이 올해 직접 간 12곳(미국 밖 6, 미국 6). 월정리·올레길·비자림·한라산. 10월 비수기. 매년 1월 '52곳'과는 다른 기사.
-//    점수: 놀라움 1 + 시사성 2 + 쓸모 2 + 현지 연결 0 + 그림 2 = 7.
-//  - 261216-oscarlove (ES): 12/16 08:02 영문 "'Possible Love' shortlisted for best int'l film at 2027 Oscars" (AEN20261215008051315), THR·Deadline 명단 대조
-//    104편 → 15편. 스페인 'La bola negra'도 포함(15편 중 중남미 영화 없음). 후보 발표 1/21, 시상식 3/14. 이창동 8년 만의 장편, 베네치아 심사위원대상(은사자).
-//    점수: 놀라움 1 + 시사성 2 + 쓸모 0 + 현지 연결 2 + 그림 2 = 7. 패턴 B(이름 + 숫자 + 현지 비교).
-//  - 제외: 아시아나 마지막 비행(12/13에 다룸), 판다 환송(12/8에 다룸), 니케 매출 2조(5점), 메시 MVP(한국 뉴스 아님), 한미 정상회담·탄핵(정치).
-// 사진: Wikimedia Commons 4장 신규. 오현규 베식타시 사진(Commons)은 방송 화면 캡처로 보여 쓰지 않고 경기장 사진으로 대체.
-// 인사이트 반영(12/16): REPORT "TR은 GEZİ 점수가 가장 높음" → TR에 여행 주제(제주) 배치.
+// 2026-12-18 한국 뉴스 (언어별 3건, --status 하루 한도 3개). 출처: 연합뉴스
+//  - 261218-kpop100m (TR·ES): 12/18 14:50 "K팝 음반 판매량, 3년 만에 1억장 재돌파" (AKR20261218108700005)
+//    써클차트: 1~11월 누적 1억93만 장. 2023년 1억1,908만 → 2024년 9,837만 → 2025년 9,289만. 1위 BTS '아리랑' 426만1,905장, 스트레이 키즈 342만3,909장, 코르티스 296만9,036장.
+//    LP 144만 장(전년의 2.6배), 플랫폼 앨범 1~11월 1,962만 장. 콘진원 조사 구매 이유 1위 '소장'.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 0 + 현지 연결 1 + 그림 2 = 6. 패턴 B(세계가 아는 이름 + 큰 숫자).
+//  - 261218-smartglass (TR·ES): 12/18 "스마트안경 촬영·녹음 표시 권고…화장실·목욕탕 촬영 금지" (AKR20261218110100530)
+//    개인정보위 12/18 안내서 공개(국내 출시 전). 표시 기능 탑재·우회 방지 권고, AI는 사용자 명령 때만, 주변 흐림 처리. 이용자: 먼저 알리기, 표시 장치 가리지 않기.
+//    화장실·목욕탕·시험장·법원·군사시설 촬영은 법적 금지. 국회에서 표시 의무화·미고지 과태료 논의 중.
+//    점수: 놀라움 2 + 시사성 1 + 쓸모 2 + 현지 연결 0 + 그림 1 = 6. 패턴 A(이것까지 규칙).
+//  - 261218-seonjaryeong (TR): 12/18 17:06 "평창 선자령서 130m 추락한 등산객…눈보라 뚫고 극적 구조(종합)" (AKR20261218102251062)
+//    12/17 13:20께 신고(55세), 130여m 추락, 허리까지 쌓인 눈·강풍. 20:36 위치 파악, 20:45 접근, 21:26 등산로, 23:06 하산. 눈 덕분에 부상 없음. 같은 날 7차례 출동 9명 구조.
+//    점수: 놀라움 2 + 시사성 2 + 쓸모 1 + 현지 연결 0 + 그림 1 = 6. 구조 영상은 강원소방 제공(재판매 금지)이라 쓰지 않음 → 사진 릴스.
+//  - 261218-moreno (ES): 12/18 12:34 "'정식 감독' 모레노 \"압도하는 축구할 것…손흥민이 계속 주장\"" (AKR20261218088500007)
+//    로베르트 모레노(49·스페인), 9월 임시 → 12/2 정식 임명, 12/18 천안 취임 회견. 6경기 3승 1무 2패(에콰도르 3-0, 우루과이 1-4, 베네수엘라 0-0, 우즈베크 2-0, 사우디 2-3, 카타르 1-0). 목표 2027 아시안컵 우승.
+//    점수: 놀라움 1 + 시사성 2 + 쓸모 0 + 현지 연결 2 + 그림 1 = 6.
+//  - 제외: 페루 잠수함(5점, 대통령 동행 정치 인물), 조성진 독일 공항 발언(외국 매체 인터뷰 한 건, 그림 없음), 정은채 결별(해외 인지도 낮음), 탄핵·한은 이전(정치).
+// 사진: 신규 2장(sonlafc.jpg, metaglasses.jpg: Commons CC BY-SA 4.0), 나머지 재사용.
+// 인사이트 반영(12/18): 저장률 낮음 → 둘째 장을 "해 볼 방법"(겨울 산행 준비물, 스마트안경 사용 예절)으로 구성.
 window.NEWS = {
   "tr": {
     "brand": "KORE'DE BUGÜN",
     "handle": "korede.bugun",
-    "date": "16 ARALIK 2026",
+    "date": "18 ARALIK 2026",
     "srcLabel": "Kaynak",
     "swipe": "KAYDIR",
     "wordLabel": "GÜNÜN KORECESİ",
@@ -30,143 +30,143 @@ window.NEWS = {
     "digestTap": "Dokun, oku",
     "posts": [
       {
-        "id": "261216-ohbjk",
-        "hook": "Beşiktaş'ın Korelisi <em>her gün Türkçe</em> çalışıyor",
+        "id": "261218-seonjaryeong",
+        "hook": "<em>130 metre</em> yuvarlandı, onu kar kurtardı",
         "reel": [
-          "Oh Hyeon-gyu: \"Emirhan yardım ediyor ama bazen <b>kötü sözler</b> de öğretiyor.\"",
-          "Gaziantep'te oyuna girdikten sonra <b>9 dakikada 2 gol</b> attı. Beşiktaş 3-1 kazandı.",
-          "Ligdeki <b>5 golünün</b> hepsini yedek kulübesinden gelerek attı."
+          "Kore'de Pyeongchang'daki Seonjaryeong'da bir dağcı karlı yamaçtan <b>130 metre</b> aşağı yuvarlandı.",
+          "Ekipler bele kadar karda ilerledi. Dağcı ihbardan yaklaşık <b>10 saat</b> sonra dağdan indirildi.",
+          "Kalın kar sayesinde <b>yara almadı</b>. Aynı gün bölgede 9 kişi kurtarıldı."
         ],
-        "cat": "FUTBOL",
-        "photo": "tuprasstadyumu.jpg",
+        "cat": "KIŞ",
+        "photo": "gangwonsnow.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Star News",
-        "credit": "Foto: Beşiktaş JK / Wikimedia Commons, CC BY 2.0 · temsili görsel, Tüpraş Stadyumu (2023)",
-        "headline": "Oh Hyeon-gyu <em>9 dakikada 2 gol</em> attı, sonra Türkçe derslerini anlattı",
-        "sub": "Beşiktaş'ın Koreli golcüsü Gaziantep'te yedekten girip maçı çözdü. Maçtan sonra her gün Türkçe çalıştığını söyledi.",
-        "short": "Oh Hyeon-gyu ve Türkçe dersleri",
+        "source": "Yonhap Haber Ajansı / Gangwon İtfaiyesi",
+        "credit": "Foto: Yong Lee / Wikimedia Commons, CC BY 3.0 · temsili görsel, Pyeongchang Daegwallyeong (2015)",
+        "headline": "Karlı dağda <em>130 metre</em> yuvarlandı, yara almadan kurtarıldı",
+        "sub": "Pyeongchang'daki Seonjaryeong'da kar ve sert rüzgâr vardı. İtfaiye aynı gün bölgede 9 kişiyi kurtardı.",
+        "short": "Karlı dağda 130 metrelik düşüş",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Beşiktaş, Süper Lig'in 15. haftasında Gaziantep deplasmanında <b>3-1</b> kazandı. Oh Hyeon-gyu 69. dakikada, skor 0-0 iken oyuna girdi.",
-              "Golleri <b>74. ve 78. dakikalarda</b> attı. Önceki lig maçında da 2 gol ve 1 asist yapmıştı.",
-              "Bu sezon ligdeki <b>5 golünün</b> hepsini sonradan oyuna girerek attı. Resmî maçlarda toplam 8 golü var."
+              "17 Aralık'ta saat <b>13.20</b> sularında 55 yaşındaki bir dağcı acil hattını aradı: karla kaplı dik yamaçtan yaklaşık 130 metre yuvarlanmıştı ve hareket edemiyordu.",
+              "Bölgede kar <b>bele kadar</b> geliyordu, rüzgâr sertti. Ekipler dağcının yerini ancak 20.36'da belirledi, iple yamaçtan inip 20.45'te yanına ulaştı.",
+              "Dağcı <b>23.06'da</b> dağdan indirildi. İtfaiyeye göre kalın kar tabakası sayesinde yaralanmadı."
             ]
           },
           {
-            "label": "KORE BASINI NEYİ YAZDI?",
+            "label": "KIŞIN DAĞA ÇIKACAKSAN",
             "items": [
-              "Kore basını maçın yanında Türkçe derslerini de yazdı. Oh, röportaja <b>Türkçe selam</b> vererek başladı.",
-              "Her gün çalıştığını, takım arkadaşlarından ve bir uygulamadan yararlandığını anlattı. Seviyesini <b>başlangıç</b> olarak tanımladı.",
-              "Emirhan Topçu'nun kendisine yardım ettiğini, ama arada <b>kötü sözler</b> de öğrettiğini esprili bir dille anlattı."
+              "Gangwon itfaiyesi aynı gün Seonjaryeong çevresine <b>7 kez</b> çıktı ve toplam 9 kişiyi kurtardı.",
+              "Sosyal medyada yayılan kar manzaraları ve kış kampı paylaşımları dağa gidenleri artırdı. Yeterli donanımı olmayanlar <b>üşüyor ya da kayboluyor</b>.",
+              "İtfaiyenin tavsiyesi: Kar ve fırtına uyarısı varsa <b>yürüyüşü ertele</b>. Krampon, kafa lambası, yedek giysi ve powerbank al; tek başına çıkma."
             ]
           }
         ],
-        "reelWhy": "Oh, röportaja Türkçe selam vererek başladı.",
+        "reelWhy": "İtfaiye: Kar ve fırtına uyarısı varsa yürüyüşü ertele.",
         "word": {
-          "ko": "골",
-          "rom": "gol",
-          "mean": "gol",
-          "exKo": "두 골을 넣었어요.",
-          "exTr": "İki gol attı."
+          "ko": "눈",
+          "rom": "nun",
+          "mean": "kar",
+          "exKo": "눈이 많이 왔어요.",
+          "exTr": "Çok kar yağdı."
         },
-        "question": "Oh'a ilk hangi Türkçe kelimeyi öğretirdin?"
+        "question": "Karlı havada dağ yürüyüşüne çıkar mısın?"
       },
       {
-        "id": "261216-harem",
-        "hook": "Netflix'ten ters harem: <em>bir kadın hükümdar</em>, beş erkek",
+        "id": "261218-kpop100m",
+        "hook": "K-pop albümleri yeniden <em>100 milyonu</em> aştı",
         "reel": [
-          "Netflix, yeni Kore dizisi <b>\"Haremin Erkekleri\"</b>ni duyurdu. Başrolde Suzy var.",
-          "Tahta çıkan kadın hükümdar, ülkesini korumak için saraya <b>beş erkek</b> alıyor.",
-          "İlk aşkını <b>Ji Chang-wook</b> oynuyor. Yayın tarihi henüz açıklanmadı."
+          "Circle Chart: Ocak-kasım döneminde <b>100,93 milyon</b> K-pop albümü satıldı.",
+          "Satışlar iki yıldır düşüyordu. 100 milyon sınırı <b>3 yıl sonra</b> yeniden aşıldı.",
+          "Yılın bir numarası BTS: \"Arirang\" <b>4,26 milyon</b> sattı."
         ],
-        "cat": "DİZİ",
-        "photo": "baesuzy.jpg",
+        "cat": "K-POP",
+        "photo": "btsmetlife.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / Netflix",
-        "credit": "Foto: Marie Claire Korea / Wikimedia Commons, CC BY 4.0 · arşiv, Suzy (Busan, Eylül 2025)",
-        "headline": "Haremde <em>beş erkek</em>, tahtta bir kadın: Netflix'in yeni Kore dizisi",
-        "sub": "Suzy kadın hükümdarı, Ji Chang-wook ilk aşkını oynuyor. Yönetmen, Goblin ve Sweet Home'dan tanınan Lee Eung-bok.",
-        "short": "Netflix'ten ters harem dizisi",
+        "source": "Yonhap Haber Ajansı / Circle Chart",
+        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · arşiv, BTS konseri (ABD, 2019)",
+        "headline": "K-pop albüm satışları 3 yıl sonra yeniden <em>100 milyonu</em> aştı",
+        "sub": "Yılın en çok satan albümü BTS'in Arirang'ı oldu. Artışı plaklar ve CD'siz albümler taşıdı.",
+        "short": "K-pop albümleri 100 milyonu aştı",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "Netflix, 16 Aralık'ta çalışma adı <b>\"Haremin Erkekleri\"</b> olan Kore dizisini duyurdu. Hikâye hayalî bir imparatorlukta geçiyor.",
-              "<b>Suzy</b>, tahta çıkan ve ülkesini korumak için beş erkeği hareme alan hükümdarı oynuyor. <b>Ji Chang-wook</b> onun ilk aşkı rolünde.",
-              "Haremdeki beş erkeği Lee Jong-won, Shin Seung-ho, Yoo Jung-hoo, Kim Jin-young ve Kim Dan canlandırıyor."
+              "Kore'nin müzik listesi Circle Chart'a göre bu yıl kasım sonuna kadar <b>100,93 milyon</b> K-pop albümü satıldı.",
+              "Satışlar 2023'te <b>119,08 milyondu</b>. 2024'te 98,37 milyona, 2025'te 92,89 milyona gerilemişti.",
+              "Yılın en çok satanı BTS'in <b>Arirang</b> albümü: 4,26 milyon. Ardından Stray Kids (3,42 milyon) ve Cortis (2,97 milyon) geliyor."
             ]
           },
           {
-            "label": "NEDEN DİKKAT ÇEKİYOR?",
+            "label": "ARTIŞ NEREDEN GELDİ?",
             "items": [
-              "Saray entrikalarında alışılmış düzen <b>tersine dönüyor</b>: seçen kadın, yarışan erkekler.",
-              "Yönetmen <b>Lee Eung-bok</b>, Goblin, Mr. Sunshine ve Sweet Home dizileriyle tanınıyor.",
-              "Dizi, Alphatart'ın aynı adlı <b>web romanından</b> uyarlanıyor. Yayın tarihi henüz açıklanmadı."
+              "<b>Plak</b> satışları bu yıl 1,44 milyona ulaştı: geçen yılın 2,6 katı.",
+              "CD yerine QR kod ya da NFC ile dinlenen <b>\"platform albümleri\"</b> kasım sonuna kadar 19,62 milyon sattı.",
+              "Bir ankette albüm alma nedenlerinde ilk sıra <b>\"koleksiyon yapmak\"</b> oldu. Circle Chart'a göre dinleyici müziği yalnızca dinlemek değil, sahiplenmek de istiyor."
             ]
           }
         ],
-        "reelWhy": "Yönetmen, Goblin ve Sweet Home'dan tanınan Lee Eung-bok.",
+        "reelWhy": "Artışı plaklar ve CD'siz albümler taşıdı.",
         "word": {
-          "ko": "황제",
-          "rom": "hwangje",
-          "mean": "imparator, hükümdar",
-          "exKo": "황제가 됐어요.",
-          "exTr": "Hükümdar oldu."
+          "ko": "음반",
+          "rom": "eumban",
+          "mean": "albüm",
+          "exKo": "음반을 샀어요.",
+          "exTr": "Albüm aldım."
         },
-        "question": "Ters harem dizisini izler misin?"
+        "question": "Bu yıl hangi K-pop albümünü aldın?"
       },
       {
-        "id": "261216-jejunyt",
-        "hook": "New York Times'ın <em>12 favorisinden</em> biri Kore'den: Jeju",
+        "id": "261218-smartglass",
+        "hook": "Akıllı gözlükle <em>gizli çekim</em>? Kore kuralları açıkladı",
         "reel": [
-          "Gazetenin gezi ekibinden <b>12 kişi</b>, bu yıl gittiği en güzel yeri seçti.",
-          "Listede Jeju ile birlikte Oslo, Helsinki ve <b>Cinque Terre</b> de var.",
-          "Önerilen rota: <b>Woljeongri</b> sahili, Bijarim ormanı ve Hallasan Dağı."
+          "Kore, akıllı gözlükler için <b>kişisel veri rehberi</b> yayımladı. Gözlükler ülkede henüz satışa çıkmadı.",
+          "Öneri: Çekim ya da ses kaydı sırasında çevredekilerin fark edeceği <b>bir işaret</b> olsun.",
+          "Tuvalet, hamam, sınav salonu ve mahkemede çekim <b>yasalarla yasak</b>."
         ],
-        "cat": "GEZİ",
-        "photo": "woljeongri.jpg",
+        "cat": "TEKNOLOJİ",
+        "photo": "metaglasses.jpg",
         "pos": "center top",
-        "source": "Yonhap Haber Ajansı / The New York Times",
-        "credit": "Foto: Sgroey / Wikimedia Commons, CC BY-SA 4.0 · arşiv, Jeju Woljeongri sahili (Ağustos 2024)",
-        "headline": "New York Times gezi ekibinin <em>12 favorisi</em> arasında Jeju Adası da var",
-        "sub": "Gazetenin gezi yazarları bu yıl gittikleri en güzel yerleri seçti. Jeju'nun artısı: sezon dışındaki sessizlik.",
-        "short": "NYT'nin favorisi Jeju Adası",
+        "source": "Yonhap Haber Ajansı / PIPC",
+        "credit": "Foto: Kyu3a / Wikimedia Commons, CC BY-SA 4.0 · temsili görsel",
+        "headline": "Kore'den akıllı gözlük rehberi: çekim yapıldığı <em>belli olmalı</em>",
+        "sub": "Kişisel Verileri Koruma Komisyonu üreticiler ve kullanıcılar için rehber yayımladı. Tuvalet ve hamamda çekim yasak.",
+        "short": "Akıllı gözlüğe çekim kuralları",
         "slides": [
           {
             "label": "NE OLDU?",
             "items": [
-              "New York Times'ın gezi ekibinden <b>12 muhabir ve editör</b>, bu yıl bizzat gittikleri favori yerleri yazdı. Altısı ABD'de, altısı başka ülkelerde.",
-              "Jeju'yu öneren muhabir adaya <b>ekimde</b>, sezon dışında gitti. Onu en çok manzara çeşitliliği ve sessizlik etkiledi.",
-              "Listedeki diğer yerler arasında Oslo ve Bergen, Helsinki, Nassau, <b>Cinque Terre</b> ve Wengen var."
+              "Kore Kişisel Verileri Koruma Komisyonu (PIPC) 18 Aralık'ta <b>akıllı gözlük rehberini</b> açıkladı. Rehber, ürünler Kore pazarına çıkmadan önce hazırlandı.",
+              "Üreticilere öneri: Çekim ve ses kaydı sırasında çevredekilerin fark edeceği <b>bir işaret</b> olsun; bu işaretin devre dışı bırakılması da engellensin.",
+              "Yapay zekâ özellikleri yalnızca <b>kullanıcı komut verince</b> çalışsın; istemeden görüntüye giren çevre bulanıklaştırılsın."
             ]
           },
           {
-            "label": "JEJU'DA NEREYE GİTMELİ?",
+            "label": "KULLANIRSAN NEYE DİKKAT?",
             "items": [
-              "<b>Woljeongri</b>: adanın kuzeydoğusunda bir sahil köyü. Siyah bazalt duvarların yanından Jeju Olle yürüyüş yolu geçiyor.",
-              "<b>Bijarim</b>: muhabir bu ormanı yağmurlu ve sisli bir günde gezdi, havasını gizemli buldu.",
-              "<b>Hallasan</b>: patika sık ormandan yüksek çayırlara çıkıyor, uzakta deniz görünüyor. Bu liste, her ocakta çıkan \"52 yer\" listesinden ayrı."
+              "Çekim ya da kayıt yapmadan önce karşındakine <b>haber ver</b> ve isteğine saygı göster. İşareti kurcalama, üstünü örtme.",
+              "<b>Tuvalet ve hamam</b> gibi özel alanlarda, ayrıca sınav salonu, mahkeme ve askerî tesislerde çekim yasalarla yasak.",
+              "Rehber bağlayıcı değil. Mecliste işaretin <b>zorunlu olması</b> ve haber vermeden çekime para cezası görüşülüyor."
             ]
           }
         ],
-        "reelWhy": "Jeju'nun artısı: sezon dışındaki sessizlik.",
+        "reelWhy": "Mecliste işaretin zorunlu olması ve para cezası görüşülüyor.",
         "word": {
-          "ko": "섬",
-          "rom": "seom",
-          "mean": "ada",
-          "exKo": "제주는 섬이에요.",
-          "exTr": "Jeju bir adadır."
+          "ko": "안경",
+          "rom": "angyeong",
+          "mean": "gözlük",
+          "exKo": "안경을 써요.",
+          "exTr": "Gözlük takıyorum."
         },
-        "question": "İlk durağın hangisi: Seul mü, Jeju mu?"
+        "question": "Akıllı gözlükle çekilmek seni rahatsız eder mi?"
       }
     ]
   },
   "es": {
     "brand": "HOY EN COREA",
     "handle": "hoy.encorea",
-    "date": "16 DIC 2026",
+    "date": "18 DIC 2026",
     "srcLabel": "Fuente",
     "swipe": "DESLIZA",
     "wordLabel": "PALABRA DEL DÍA",
@@ -176,136 +176,136 @@ window.NEWS = {
     "digestTap": "Toca para leer",
     "posts": [
       {
-        "id": "261216-oscarlove",
-        "hook": "Corea y España, <em>rivales</em> camino al Óscar",
+        "id": "261218-smartglass",
+        "hook": "¿Grabar a escondidas con <em>gafas inteligentes</em>? Corea pone reglas",
         "reel": [
-          "De <b>104 películas</b>, solo 15 siguen en carrera por el Óscar internacional.",
-          "Corea va con <b>Possible Love</b>, de Lee Chang-dong. España, con La bola negra.",
-          "Las nominadas se anuncian el <b>21 de enero</b>. La gala es el 14 de marzo."
+          "Corea publicó una <b>guía de privacidad</b> para gafas inteligentes antes de que salgan a la venta.",
+          "Recomienda <b>una señal</b> que avise a los demás cuando grabas imagen o sonido.",
+          "En baños, saunas, salas de examen y tribunales, grabar <b>está prohibido por ley</b>."
         ],
-        "cat": "CINE",
-        "photo": "leechangdong.jpg",
+        "cat": "TECNOLOGÍA",
+        "photo": "metaglasses.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Academia de Hollywood",
-        "credit": "Foto: Harald Krichel / Wikimedia Commons, CC BY-SA 4.0 · archivo, Lee Chang-dong en Venecia (septiembre de 2026)",
-        "headline": "Corea y España, entre las <em>15</em> películas que siguen camino al Óscar",
-        "sub": "Possible Love, de Lee Chang-dong, y La bola negra pasaron el primer corte a mejor película internacional.",
-        "short": "Corea y España, camino al Óscar",
+        "source": "Agencia Yonhap / PIPC",
+        "credit": "Foto: Kyu3a / Wikimedia Commons, CC BY-SA 4.0 · imagen ilustrativa",
+        "headline": "Corea publica reglas para las gafas inteligentes: que se note <em>cuando grabas</em>",
+        "sub": "La Comisión de Protección de Datos Personales presentó una guía para fabricantes y usuarios. En baños y saunas, grabar está prohibido.",
+        "short": "Reglas para gafas inteligentes",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "La Academia de Hollywood publicó la preselección a mejor película internacional: <b>15 títulos</b> elegidos entre 104, una cifra récord.",
-              "Corea sigue en carrera con <b>Possible Love</b>, de Lee Chang-dong. España, con <b>La bola negra</b>. También pasaron Japón, Polonia y Rumania.",
-              "Las nominadas se conocerán el <b>21 de enero</b> y la ceremonia será el 14 de marzo."
+              "La Comisión de Protección de Datos Personales de Corea (PIPC) presentó el 18 de diciembre una <b>guía para gafas inteligentes</b>, antes de que salgan a la venta en el país.",
+              "A los fabricantes les recomienda incluir <b>una señal</b> que avise a quienes están cerca cuando se graba imagen o sonido, y evitar que pueda desactivarse.",
+              "Las funciones de IA deberían activarse solo <b>por orden del usuario</b>, y lo que se grabe sin querer alrededor debería ocultarse o difuminarse."
             ]
           },
           {
-            "label": "¿QUÉ PELÍCULA ES?",
+            "label": "¿Y SI USAS UNAS?",
             "items": [
-              "Es el primer largometraje de Lee Chang-dong en <b>ocho años</b>, desde Burning (2018). Ganó el Gran Premio del Jurado en Venecia.",
-              "Cuenta cómo se cruzan las vidas de un obrero despedido y su esposa con las de una documentalista y su marido rico.",
-              "La protagonista <b>Jeon Do-yeon</b> ya ganó el premio de la crítica de Nueva York. Ningún intérprete coreano ha sido nominado al Óscar a mejor actriz."
+              "Avisa <b>antes de grabar</b> y respeta la decisión de la otra persona. No manipules ni tapes la señal.",
+              "En <b>baños y saunas</b>, y también en salas de examen, tribunales e instalaciones militares, grabar está prohibido por ley.",
+              "La guía no es obligatoria. El Parlamento debate hacer <b>obligatoria la señal</b> y multar a quien grabe sin avisar."
             ]
           }
         ],
-        "reelWhy": "Es el primer largometraje de Lee Chang-dong en ocho años.",
+        "reelWhy": "El Parlamento debate multar a quien grabe sin avisar.",
         "word": {
-          "ko": "영화",
-          "rom": "yeonghwa",
-          "mean": "película, cine",
-          "exKo": "한국 영화를 좋아해요.",
-          "exTr": "Me gusta el cine coreano."
+          "ko": "안경",
+          "rom": "angyeong",
+          "mean": "gafas, lentes",
+          "exKo": "안경을 써요.",
+          "exTr": "Uso gafas."
         },
-        "question": "¿Cuál es tu película coreana favorita?"
+        "question": "¿Te molestaría que te graben con unas gafas?"
       },
       {
-        "id": "261216-harem",
-        "hook": "Netflix invierte el harén: <em>una emperatriz</em>, cinco hombres",
+        "id": "261218-moreno",
+        "hook": "Técnico español de Corea: <em>\"Mi capitán es Son\"</em>",
         "reel": [
-          "Netflix anunció una nueva serie coreana con <b>Suzy</b> como protagonista.",
-          "Una emperatriz lleva a <b>cinco hombres</b> a su harén para proteger su imperio.",
-          "<b>Ji Chang-wook</b> es su primer amor. Aún no hay fecha de estreno."
+          "El español <b>Robert Moreno</b> se presentó como seleccionador oficial de Corea del Sur.",
+          "Como interino dirigió seis partidos: <b>3 victorias</b>, 1 empate y 2 derrotas.",
+          "Su meta es ganar la <b>Copa Asiática 2027</b>. Confirmó a Son Heung-min como capitán."
         ],
-        "cat": "SERIES",
-        "photo": "baesuzy.jpg",
+        "cat": "FÚTBOL",
+        "photo": "sonlafc.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / Netflix",
-        "credit": "Foto: Marie Claire Korea / Wikimedia Commons, CC BY 4.0 · archivo, Suzy (Busan, septiembre de 2025)",
-        "headline": "Una emperatriz y <em>cinco hombres</em> en el harén: la nueva serie coreana de Netflix",
-        "sub": "Suzy interpreta a la emperatriz y Ji Chang-wook, a su primer amor. Dirige Lee Eung-bok, de Goblin y Sweet Home.",
-        "short": "El harén al revés de Netflix",
+        "source": "Agencia Yonhap",
+        "credit": "Foto: Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0 · archivo, Son Heung-min con LAFC (octubre de 2026)",
+        "headline": "Robert Moreno asume la selección coreana: <em>\"Mi capitán es Son\"</em>",
+        "sub": "El técnico español, de 49 años, dejó de ser interino. Promete un fútbol valiente y apunta a la Copa Asiática 2027.",
+        "short": "Moreno, seleccionador de Corea",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "Netflix anunció el 16 de diciembre una serie coreana con el título provisional de <b>\"Los hombres del harén\"</b>. La historia ocurre en un imperio imaginario.",
-              "<b>Suzy</b> interpreta a una emperatriz que lleva a cinco hombres a su harén para proteger el país. <b>Ji Chang-wook</b> es su primer amor.",
-              "Los cinco son Lee Jong-won, Shin Seung-ho, Yoo Jung-hoo, Kim Jin-young y Kim Dan."
+              "El español <b>Robert Moreno</b>, de 49 años, dio el 18 de diciembre su rueda de prensa de presentación como seleccionador oficial de Corea del Sur. Fue nombrado el 2 de diciembre.",
+              "Llegó como interino en septiembre y dirigió seis partidos: <b>3 victorias, 1 empate y 2 derrotas</b>. Ganó 3-0 a Ecuador, perdió 1-4 con Uruguay y empató 0-0 con Venezuela.",
+              "Su objetivo es ganar la <b>Copa Asiática 2027</b>. Corea quedó eliminada en la fase de grupos del Mundial de este año."
             ]
           },
           {
-            "label": "¿POR QUÉ LLAMA LA ATENCIÓN?",
+            "label": "¿QUÉ DIJO?",
             "items": [
-              "La historia <b>da la vuelta</b> a las intrigas de palacio de siempre: ella elige y ellos compiten.",
-              "El director, <b>Lee Eung-bok</b>, hizo Goblin, Mr. Sunshine y Sweet Home.",
-              "La serie adapta la <b>novela web</b> del mismo nombre de Alphatart. Aún no hay fecha de estreno."
+              "Sobre el capitán: <b>Son Heung-min seguirá</b>. Aclaró que dentro de un año convocará según el rendimiento, pero que hoy Son es su capitán.",
+              "Definió su fútbol con una palabra: <b>\"valentía\"</b>. Quiere un equipo que domine, que busque siempre el gol y que emocione a quien lo ve.",
+              "También pidió mejorar la <b>presión y la definición</b>, y dijo que esta generación ya debería haber ganado al menos un título."
             ]
           }
         ],
-        "reelWhy": "El director, Lee Eung-bok, hizo Goblin y Sweet Home.",
+        "reelWhy": "Promete un fútbol valiente y apunta a la Copa Asiática 2027.",
         "word": {
-          "ko": "황제",
-          "rom": "hwangje",
-          "mean": "emperador, emperatriz",
-          "exKo": "황제가 됐어요.",
-          "exTr": "Llegó al trono."
+          "ko": "주장",
+          "rom": "jujang",
+          "mean": "capitán",
+          "exKo": "손흥민이 주장이에요.",
+          "exTr": "Son Heung-min es el capitán."
         },
-        "question": "¿Verías esta serie?"
+        "question": "¿Llevará Moreno a Corea al título asiático?"
       },
       {
-        "id": "261216-jejunyt",
-        "hook": "El New York Times eligió <em>12 lugares</em>: uno es Jeju",
+        "id": "261218-kpop100m",
+        "hook": "El K-pop vuelve a vender <em>100 millones</em> de discos",
         "reel": [
-          "<b>Doce</b> periodistas de viajes del diario eligieron su lugar favorito de este año.",
-          "La isla coreana de Jeju aparece junto a Oslo, Helsinki y <b>Cinque Terre</b>.",
-          "La ruta: la playa de <b>Woljeongri</b>, el bosque Bijarim y el monte Hallasan."
+          "Circle Chart: de enero a noviembre se vendieron <b>100,93 millones</b> de álbumes de K-pop.",
+          "Las ventas llevaban dos años cayendo. La cifra no se alcanzaba <b>desde 2023</b>.",
+          "El más vendido del año: <b>Arirang</b>, de BTS, con 4,26 millones."
         ],
-        "cat": "VIAJES",
-        "photo": "woljeongri.jpg",
+        "cat": "K-POP",
+        "photo": "btsmetlife.jpg",
         "pos": "center top",
-        "source": "Agencia Yonhap / The New York Times",
-        "credit": "Foto: Sgroey / Wikimedia Commons, CC BY-SA 4.0 · archivo, playa de Woljeongri, Jeju (agosto de 2024)",
-        "headline": "Jeju, entre los <em>12 lugares</em> favoritos del equipo de viajes del New York Times",
-        "sub": "Los periodistas eligieron los mejores lugares que visitaron este año. Lo mejor de Jeju: la calma fuera de temporada.",
-        "short": "Jeju, favorita del New York Times",
+        "source": "Agencia Yonhap / Circle Chart",
+        "credit": "Foto: I DARE U JK / Wikimedia Commons, CC BY 3.0 · archivo, concierto de BTS (EE. UU., 2019)",
+        "headline": "El K-pop vuelve a superar los <em>100 millones</em> de álbumes tres años después",
+        "sub": "Arirang, de BTS, fue el disco más vendido del año. Los vinilos y los álbumes sin CD impulsaron la subida.",
+        "short": "El K-pop supera 100 millones",
         "slides": [
           {
             "label": "¿QUÉ PASÓ?",
             "items": [
-              "<b>Doce</b> reporteros y editores de viajes del New York Times contaron cuál fue su lugar favorito entre los que visitaron este año. Seis están en Estados Unidos y seis, en otros países.",
-              "La periodista que recomendó Jeju fue en <b>octubre</b>, fuera de temporada. Destacó la variedad de paisajes y la calma.",
-              "En la lista también están Oslo y Bergen, Helsinki, Nasáu, <b>Cinque Terre</b> y Wengen."
+              "Según Circle Chart, la lista musical de Corea, hasta noviembre se vendieron <b>100,93 millones</b> de álbumes de K-pop.",
+              "En 2023 fueron <b>119,08 millones</b>. Después bajaron a 98,37 millones en 2024 y a 92,89 millones en 2025.",
+              "El más vendido del año es <b>Arirang</b>, de BTS: 4,26 millones. Le siguen Stray Kids (3,42 millones) y Cortis (2,97 millones)."
             ]
           },
           {
-            "label": "¿QUÉ VER EN JEJU?",
+            "label": "¿DE DÓNDE VIENE LA SUBIDA?",
             "items": [
-              "<b>Woljeongri</b>: un pueblo costero del noreste. La ruta a pie Jeju Olle pasa junto a muros de basalto negro.",
-              "<b>Bijarim</b>: la periodista recorrió este bosque un día de lluvia y niebla, y le pareció misterioso.",
-              "<b>Hallasan</b>: el sendero sube del bosque cerrado a praderas altas con el mar al fondo. Esta lista es distinta de la de \"52 lugares\" que sale cada enero."
+              "Los <b>vinilos</b> llegaron a 1,44 millones este año: 2,6 veces más que el año pasado.",
+              "Los <b>\"álbumes de plataforma\"</b>, que se escuchan con un código QR o NFC en lugar de un CD, sumaron 19,62 millones hasta noviembre.",
+              "En una encuesta, el primer motivo para comprar un disco fue <b>\"coleccionarlo\"</b>. Para Circle Chart, el público ya no solo quiere escuchar la música, también tenerla."
             ]
           }
         ],
-        "reelWhy": "Lo mejor de Jeju: la calma fuera de temporada.",
+        "reelWhy": "Los vinilos y los álbumes sin CD impulsaron la subida.",
         "word": {
-          "ko": "섬",
-          "rom": "seom",
-          "mean": "isla",
-          "exKo": "제주는 섬이에요.",
-          "exTr": "Jeju es una isla."
+          "ko": "음반",
+          "rom": "eumban",
+          "mean": "álbum, disco",
+          "exKo": "음반을 샀어요.",
+          "exTr": "Compré un álbum."
         },
-        "question": "¿Primero Seúl o primero Jeju?"
+        "question": "¿Qué álbum de K-pop compraste este año?"
       }
     ]
   }
