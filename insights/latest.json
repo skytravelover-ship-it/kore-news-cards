@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T22:01:53+00:00",
+ "collected_at": "2026-12-19T05:17:21+00:00",
  "accounts": {
   "tr": {
    "account": {
@@ -9,8 +9,8 @@
     "media_count": 41
    },
    "account_day": {
-    "reach": 1,
-    "views": 3,
+    "reach": 2,
+    "views": 4,
     "accounts_engaged": 0,
     "total_interactions": 0,
     "profile_views": 0,
@@ -195,15 +195,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 111,
-      "views": 124,
+      "reach": 112,
+      "views": 125,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4530,
-      "ig_reels_video_view_total_time": 507399
+      "ig_reels_avg_watch_time": 4533,
+      "ig_reels_video_view_total_time": 512319
      }
     },
     {
@@ -886,17 +886,38 @@
     "username": "hoy.encorea",
     "followers_count": 2,
     "follows_count": 0,
-    "media_count": 72
+    "media_count": 73
    },
    "account_day": {
-    "reach": 77,
-    "views": 87,
-    "accounts_engaged": 1,
-    "total_interactions": 1,
+    "reach": 236,
+    "views": 275,
+    "accounts_engaged": 3,
+    "total_interactions": 3,
     "profile_views": 0,
     "follows_and_unfollows": null
    },
    "media": [
+    {
+     "id": "17944961907407944",
+     "key": "es/261218-moreno/reel",
+     "type": "VIDEO",
+     "product": "REELS",
+     "timestamp": "2026-12-19T01:04:59+0000",
+     "permalink": "https://www.instagram.com/reel/DhHGyBGldE_/",
+     "like_count": 0,
+     "comments_count": 0,
+     "metrics": {
+      "reach": 106,
+      "views": 119,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3716,
+      "ig_reels_video_view_total_time": 382768
+     }
+    },
     {
      "id": "17948427825385032",
      "key": "es/261218-smartglass/reel",
@@ -907,15 +928,15 @@
      "like_count": 0,
      "comments_count": 0,
      "metrics": {
-      "reach": 8,
-      "views": 8,
+      "reach": 21,
+      "views": 26,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 3562,
-      "ig_reels_video_view_total_time": 28496
+      "ig_reels_avg_watch_time": 5182,
+      "ig_reels_video_view_total_time": 108837
      }
     },
     {
@@ -925,18 +946,18 @@
      "product": "REELS",
      "timestamp": "2026-12-18T13:06:31+0000",
      "permalink": "https://www.instagram.com/reel/DhF0iVJBQjj/",
-     "like_count": 2,
+     "like_count": 3,
      "comments_count": 0,
      "metrics": {
-      "reach": 71,
-      "views": 82,
+      "reach": 110,
+      "views": 132,
       "saved": 0,
       "shares": 0,
-      "likes": 2,
+      "likes": 3,
       "comments": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 5051,
-      "ig_reels_video_view_total_time": 373791
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 5894,
+      "ig_reels_video_view_total_time": 677890
      }
     },
     {
@@ -1924,27 +1945,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 2176,
       "ig_reels_video_view_total_time": 19588
-     }
-    },
-    {
-     "id": "18470730676141813",
-     "key": "es/261113-scarf/carousel",
-     "type": "CAROUSEL_ALBUM",
-     "product": "FEED",
-     "timestamp": "2026-11-14T02:48:14+0000",
-     "permalink": "https://www.instagram.com/p/DftKy4vDQZc/",
-     "like_count": 0,
-     "comments_count": 1,
-     "metrics": {
-      "reach": 2,
-      "views": 4,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 1,
-      "total_interactions": 1,
-      "profile_visits": 0,
-      "follows": 0
      }
     }
    ],
